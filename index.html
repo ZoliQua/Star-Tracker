@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star-Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sky: #1b1f3b;
+    --sky-deep: #141731;
+    --panel: #232850;
+    --line: #343a6b;
+    --text: #eceaf7;
+    --muted: #9a9cc0;
+    --star: #f5c451;
+    --fork: #63d2c6;
+    --issue: #ff8a7a;
+    --pr: #b9a4ff;
+    --display: 'Bricolage Grotesque', system-ui, sans-serif;
+    --body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--sky-deep); }
+  body {
+    margin: 0; color: var(--text); font: 16px/1.55 var(--body);
+    background: radial-gradient(120% 60% at 70% 0%, #2a2f5c 0%, var(--sky) 45%, var(--sky-deep) 100%) no-repeat;
+    min-height: 100vh;
+  }
+  a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: currentColor; }
+  :focus-visible { outline: 2px solid var(--star); outline-offset: 2px; border-radius: 3px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- hero ---------- */
+  header.hero { position: relative; padding: 40px 0 8px; }
+  .brand { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .brand h1 { font: 600 18px/1 var(--display); margin: 0; letter-spacing: .01em; }
+  .brand h1 span { color: var(--star); }
+  .checked { color: var(--muted); font-size: 14px; }
+  .headline {
+    font: 800 clamp(30px, 5vw, 56px)/1.05 var(--display);
+    letter-spacing: -0.02em; margin: 36px 0 12px; max-width: 18ch; text-wrap: balance;
+  }
+  .sub { color: var(--muted); margin: 0 0 8px; max-width: 62ch; }
+  .sky-map { position: relative; height: 320px; margin: 12px -24px 0; }
+  .sky-map svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .sky-map .axis { fill: var(--muted); font: 12px var(--body); }
+  .sky-map circle.s { cursor: pointer; transition: r .2s; }
+  .sky-map g.node:focus { outline: none; }
+  .sky-map g.node:focus circle.s, .sky-map g.node:hover circle.s { stroke: var(--text); stroke-width: 1.5; }
+  .sky-map .halo { fill: none; stroke: var(--star); opacity: 0; }
+  .sky-map .fresh .halo { animation: ping 2.4s ease-out 3; }
+  @keyframes ping { 0% { opacity: .9; r: 4; } 100% { opacity: 0; r: 34; } }
+  .tip {
+    position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line);
+    padding: 8px 12px; border-radius: 8px; font-size: 14px; white-space: nowrap; transform: translate(-50%, -120%);
+    display: none; z-index: 3;
+  }
+  .tip b { font-family: var(--display); font-weight: 600; }
+  .legend { display: flex; gap: 20px; color: var(--muted); font-size: 13px; padding: 0 0 8px; flex-wrap: wrap; }
+
+  /* ---------- totals strip ---------- */
+  .totals { display: flex; gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 16px 0 40px; flex-wrap: wrap; }
+  .totals div { flex: 1 1 140px; padding: 14px 18px; border-right: 1px solid var(--line); }
+  .totals div:last-child { border-right: 0; }
+  .totals strong { display: block; font: 600 26px/1.1 var(--display); }
+  .totals small { color: var(--muted); font-size: 14px; }
+  .totals em { font-style: normal; font-size: 13px; margin-left: 6px; color: var(--fork); }
+  .totals em.neg { color: var(--issue); }
+
+  /* ---------- sections ---------- */
+  main { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  h2 { font: 600 24px/1.2 var(--display); margin: 0 0 6px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+  section { min-width: 0; }
+
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; }
+  .chip {
+    font: 14px var(--body); color: var(--text); background: transparent; border: 1px solid var(--line);
+    border-radius: 999px; padding: 4px 12px; cursor: pointer;
+  }
+  .chip[aria-pressed="true"] { background: var(--panel); border-color: var(--c, var(--text)); color: var(--c, var(--text)); }
+  select, input[type=search] {
+    font: 14px var(--body); color: var(--text); background: var(--sky-deep); border: 1px solid var(--line);
+    border-radius: 8px; padding: 5px 10px;
+  }
+  label.toggle { font-size: 14px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+
+  .day { font: 600 14px var(--display); color: var(--muted); margin: 22px 0 6px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+  .day:first-child { margin-top: 0; }
+  ol.feed { list-style: none; margin: 0; padding: 0; }
+  ol.feed li { display: grid; grid-template-columns: 22px 1fr auto; gap: 10px; padding: 8px 0; align-items: start; }
+  ol.feed li + li { border-top: 1px solid color-mix(in srgb, var(--line) 50%, transparent); }
+  .ico { width: 22px; height: 22px; display: grid; place-items: center; color: var(--c); }
+  .ico svg { width: 16px; height: 16px; }
+  .ev-text { min-width: 0; overflow-wrap: anywhere; }
+  .ev-text .repo { color: var(--muted); }
+  .ev-time { color: var(--muted); font-size: 13px; white-space: nowrap; }
+  .baseline-tag { font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 6px; }
+  .commits { margin: 6px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--muted); }
+  .commits li { padding: 1px 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .commits code { color: var(--fork); font-size: 12px; margin-right: 6px; }
+  .more { margin-top: 12px; }
+  .empty { color: var(--muted); padding: 20px 0; }
+
+  .fork-card { border-left: 3px solid var(--fork); padding: 4px 0 4px 14px; margin-bottom: 22px; }
+  .fork-card h3 { font: 600 17px/1.3 var(--display); margin: 0; overflow-wrap: anywhere; }
+  .fork-card .meta { color: var(--muted); font-size: 14px; margin: 2px 0 4px; }
+  .fork-card .meta b { color: var(--fork); font-weight: 700; }
+
+  /* ---------- table ---------- */
+  .repos { margin: 56px 0 24px; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { padding: 9px 10px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; white-space: normal; }
+  th { font: 600 14px var(--display); color: var(--muted); }
+  th button { all: unset; cursor: pointer; }
+  th button:focus-visible { outline: 2px solid var(--star); }
+  th[aria-sort] button { color: var(--text); }
+  td .desc { display: block; color: var(--muted); font-size: 13px; max-width: 46ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  td.zero { color: color-mix(in srgb, var(--muted) 55%, transparent); }
+  .up { color: var(--fork); font-size: 13px; margin-left: 4px; }
+  footer { color: var(--muted); font-size: 13px; padding: 24px 0 48px; }
+
+  @media (prefers-reduced-motion: reduce) { .sky-map .fresh .halo { animation: none; opacity: .6; r: 14; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <h1><span>★</span> Star-Tracker</h1>
+      <span class="checked" id="checked">Betöltés…</span>
+    </div>
+    <p class="headline" id="headline">&nbsp;</p>
+    <p class="sub" id="sub"></p>
+  </div>
+  <div class="wrap"><div class="sky-map" id="sky" aria-label="Repók égtérképe"><div class="tip" id="tip"></div></div>
+    <div class="legend"><span>Vízszintesen: mennyi ideje volt az utolsó push</span><span>Méret: starok száma</span><span style="color:var(--star)">Felvillanás: változás az elmúlt 24 órában</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="totals" id="totals"></div>
+
+  <main>
+    <section aria-labelledby="feed-h">
+      <h2 id="feed-h">Változásnapló</h2>
+      <p class="hint">Minden ellenőrzés összeveti a repókat az előzővel. Az „előzmény” jelölésű sorok az első felmérésből származnak.</p>
+      <div class="filters" id="type-filters"></div>
+      <div class="filters">
+        <select id="repo-filter" aria-label="Repo szűrése"><option value="">Minden repo</option></select>
+        <label class="toggle"><input type="checkbox" id="show-baseline" checked> Előzmények mutatása</label>
+      </div>
+      <div id="feed"></div>
+    </section>
+
+    <section aria-labelledby="forks-h">
+      <h2 id="forks-h">Forkok saját fejlesztéssel</h2>
+      <p class="hint">Olyan forkok, amelyekben van a te ágadon nem szereplő commit. Legfrissebb push elöl.</p>
+      <div id="forks"></div>
+    </section>
+  </main>
+
+  <section class="repos" aria-labelledby="repos-h">
+    <h2 id="repos-h">Repók</h2>
+    <div class="filters"><input type="search" id="repo-search" placeholder="Keresés név vagy leírás alapján" aria-label="Repók keresése" size="34"></div>
+    <div class="table-wrap"><table id="repo-table"></table></div>
+  </section>
+
+  <footer id="footer"></footer>
+</div>
+
+<script>
+const TYPES = {
+  star:          { label: 'Új star',        c: 'var(--star)',  icon: 'star' },
+  unstar:        { label: 'Star visszavonva', c: 'var(--muted)', icon: 'star' },
+  fork:          { label: 'Új fork',        c: 'var(--fork)',  icon: 'fork' },
+  fork_progress: { label: 'Fork fejlesztés', c: 'var(--fork)',  icon: 'commit' },
+  fork_deleted:  { label: 'Fork törölve',   c: 'var(--muted)', icon: 'fork' },
+  issue_opened:  { label: 'Új issue',       c: 'var(--issue)', icon: 'issue' },
+  issue_closed:  { label: 'Issue lezárva',  c: 'var(--muted)', icon: 'issue' },
+  pr_opened:     { label: 'Új PR',          c: 'var(--pr)',    icon: 'pr' },
+  pr_merged:     { label: 'PR merge-elve',  c: 'var(--pr)',    icon: 'pr' },
+  pr_closed:     { label: 'PR lezárva',     c: 'var(--muted)', icon: 'pr' },
+  repo_removed:  { label: 'Repo eltűnt',    c: 'var(--muted)', icon: 'issue' },
+};
+const FILTER_GROUPS = [
+  ['Starok', ['star', 'unstar'], 'var(--star)'],
+  ['Forkok', ['fork', 'fork_deleted'], 'var(--fork)'],
+  ['Fork fejlesztés', ['fork_progress'], 'var(--fork)'],
+  ['Issue-k', ['issue_opened', 'issue_closed'], 'var(--issue)'],
+  ['PR-ek', ['pr_opened', 'pr_merged', 'pr_closed'], 'var(--pr)'],
+];
+const ICONS = {
+  star: '<path d="M8 1.5l1.9 4.1 4.5.5-3.4 3 1 4.4L8 11.3l-4 2.2 1-4.4-3.4-3 4.5-.5z" fill="currentColor"/>',
+  fork: '<g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="4" cy="3" r="1.6"/><circle cx="12" cy="3" r="1.6"/><circle cx="8" cy="13" r="1.6"/><path d="M4 4.6v1.4c0 1.4 1 2 2.4 2H8m4-3.4v1.4c0 1.4-1 2-2.4 2H8v3.4"/></g>',
+  commit: '<g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="2.6"/><path d="M1 8h4.4M10.6 8H15"/></g>',
+  issue: '<g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6"/><circle cx="8" cy="8" r="1" fill="currentColor"/></g>',
+  pr: '<g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="4" cy="3" r="1.6"/><circle cx="4" cy="13" r="1.6"/><circle cx="12" cy="13" r="1.6"/><path d="M4 4.6v6.8M12 11.4V6c0-1.4-.8-2.2-2.2-2.2H7.5m1.5-1.6L7.4 3.8 9 5.4"/></g>',
+};
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmtDate = new Intl.DateTimeFormat('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' });
+const fmtTime = new Intl.DateTimeFormat('hu-HU', { hour: '2-digit', minute: '2-digit' });
+const fmtFull = new Intl.DateTimeFormat('hu-HU', { dateStyle: 'medium', timeStyle: 'short' });
+const rtf = new Intl.RelativeTimeFormat('hu', { numeric: 'auto' });
+function ago(iso) {
+  const s = (new Date(iso) - Date.now()) / 1000;
+  const units = [['year', 31536000], ['month', 2592000], ['week', 604800], ['day', 86400], ['hour', 3600], ['minute', 60]];
+  for (const [u, n] of units) if (Math.abs(s) >= n) return rtf.format(Math.round(s / n), u);
+  return 'épp most';
+}
+const DAY = 864e5;
+const short = (full) => full.split('/')[1];
+
+let STATE, EVENTS, HISTORY;
+const ui = { types: new Set(FILTER_GROUPS.flatMap((g) => g[1])), repo: '', baseline: true, limit: 60, sort: ['stars', -1], q: '' };
+
+async function load() {
+  const get = (f) => fetch(`data/${f}?t=${Date.now()}`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
+  try {
+    [STATE, EVENTS, HISTORY] = await Promise.all([get('state.json'), get('events.json'), get('history.json')]);
+  } catch (e) {
+    document.getElementById('headline').textContent = 'Még nincs adat.';
+    document.getElementById('sub').textContent = 'Futtasd le a „Repo check” workflow-t a GitHub Actions fülön, vagy helyben: node scripts/check.mjs';
+    document.getElementById('checked').textContent = '';
+    return;
+  }
+  ui.repo = new URLSearchParams(location.search).get('repo') || '';
+  renderHero(); renderTotals(); renderFilters(); renderFeed(); renderForks(); renderTable();
+  document.getElementById('footer').innerHTML =
+    `${STATE.totals.repos} repo, ${STATE.requests} API-hívás az utolsó ellenőrzésnél. Ellenőrzés naponta 6:00-kor és 18:00-kor.` +
+    (STATE.failures?.length ? ` Sikertelen: ${STATE.failures.map(esc).join(', ')}.` : '');
+}
+
+function recentEvents() {
+  const since = new Date(STATE.generatedAt) - DAY;
+  return EVENTS.filter((e) => !e.baseline && new Date(e.detected) >= since);
+}
+
+function renderHero() {
+  const at = new Date(STATE.generatedAt);
+  document.getElementById('checked').textContent = `Utolsó ellenőrzés: ${fmtFull.format(at)} (${ago(at)})`;
+  const recent = recentEvents();
+  const c = (types) => recent.filter((e) => types.includes(e.type)).length;
+  const parts = [
+    [c(['star']), 'új star'], [c(['fork']), 'új fork'], [c(['fork_progress']), 'fork fejlődött'],
+    [c(['issue_opened']), 'új issue'], [c(['pr_opened']), 'új PR'], [c(['pr_merged']), 'merge-elt PR'],
+  ].filter(([n]) => n > 0).map(([n, w]) => `${n} ${w}`);
+  const h = document.getElementById('headline');
+  const sub = document.getElementById('sub');
+  if (parts.length) {
+    const list = parts.length > 1 ? parts.slice(0, -1).join(', ') + ' és ' + parts.at(-1) : parts[0];
+    h.textContent = `Az elmúlt egy napban: ${list}.`;
+    const lost = c(['unstar']);
+    sub.textContent = lost ? `${lost} star visszavonva. A részletek lent a változásnaplóban.` : 'A részletek lent a változásnaplóban.';
+  } else {
+    h.textContent = 'Az elmúlt egy napban nem változott semmi.';
+    const last = EVENTS.find((e) => !e.baseline) || EVENTS[0];
+    sub.textContent = last ? `Az utolsó esemény ${ago(last.at)} volt: ${TYPES[last.type]?.label.toLowerCase()}, ${short(last.repo)}.` : '';
+  }
+  renderSky(new Set(recent.map((e) => e.repo)));
+}
+
+function hash(s) {
+  let h = 2166136261;
+  for (const ch of s) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+  h ^= h >>> 16; h = Math.imul(h, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); h ^= h >>> 16;
+  return (h >>> 0) / 4294967295;
+}
+
+function renderSky(freshRepos) {
+  const box = document.getElementById('sky');
+  const W = box.clientWidth || 1000, H = box.clientHeight, pad = 34;
+  const repos = Object.values(STATE.repos);
+  const now = +new Date(STATE.generatedAt);
+  const daysAgo = (t) => Math.max(0, (now - t) / DAY);
+  const maxDays = Math.max(30, ...repos.map((r) => daysAgo(+new Date(r.pushed_at))));
+  // log scale of "days since push": right edge = now, left edge = the oldest push
+  const x = (t) => W - pad - (Math.log1p(daysAgo(t)) / Math.log1p(maxDays)) * (W - pad * 2.6);
+  const maxStars = Math.max(1, ...repos.map((r) => r.stars));
+  const rad = (n) => 2 + Math.sqrt(n / maxStars) * 16;
+
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="list">`;
+  // background dust
+  for (let i = 0; i < 90; i++) {
+    const a = hash('d' + i), b = hash('e' + i);
+    svg += `<circle cx="${(a * W).toFixed(1)}" cy="${(b * (H - 24)).toFixed(1)}" r="${(0.4 + hash('f' + i)).toFixed(2)}" fill="#fff" opacity="${(0.08 + hash('g' + i) * 0.25).toFixed(2)}"/>`;
+  }
+  const ticks = [[0, 'ma'], [7, '1 hete'], [30, '1 hónapja'], [182, 'fél éve'], [365, '1 éve'], [730, '2 éve'], [1825, '5 éve']];
+  for (const [d, label] of ticks) {
+    if (d > maxDays) continue;
+    const xx = x(now - d * DAY);
+    svg += `<line x1="${xx}" x2="${xx}" y1="10" y2="${H - 26}" stroke="var(--line)" stroke-dasharray="2 5"/><text class="axis" x="${xx}" y="${H - 8}" text-anchor="middle">${label}</text>`;
+  }
+  const sorted = repos.slice().sort((a, b) => a.stars - b.stars);
+  for (const r of sorted) {
+    const cx = x(+new Date(r.pushed_at)), cy = 16 + hash(r.name) * (H - 60);
+    const fresh = freshRepos.has(r.full_name);
+    const color = r.stars ? 'var(--star)' : 'var(--muted)';
+    const active = Object.values(r.forks).some((f) => f.ahead_by > 0);
+    svg += `<g class="node${fresh ? ' fresh' : ''}" tabindex="0" role="listitem" data-repo="${esc(r.full_name)}" aria-label="${esc(r.name)}: ${r.stars} star">
+      <circle class="halo" cx="${cx}" cy="${cy}" r="4" stroke-width="2"/>
+      ${active ? `<circle cx="${cx}" cy="${cy}" r="${rad(r.stars) + 4}" fill="none" stroke="var(--fork)" stroke-width="1" opacity=".7"/>` : ''}
+      <circle class="s" cx="${cx}" cy="${cy}" r="${rad(r.stars)}" fill="${color}" opacity="${r.stars ? 0.95 : 0.45}"/>
+    </g>`;
+  }
+  // labels for the brightest repos, skipping any that would collide
+  const boxes = [];
+  for (const r of sorted.slice().reverse()) {
+    if (r.stars < maxStars * 0.08 || boxes.length >= 8) continue;
+    const cx = x(+new Date(r.pushed_at)), cy = 16 + hash(r.name) * (H - 60), rr = rad(r.stars);
+    const w = r.name.length * 6.8, h = 16;
+    const tries = [[cx + rr + 6, 'start', cx + rr + 6], [cx - rr - 6, 'end', cx - rr - 6 - w]];
+    for (const [tx, anchor, left] of tries) {
+      const box = [left - 2, cy - 10, left + w + 2, cy + h - 10];
+      if (box[0] < 0 || box[2] > W) continue;
+      if (boxes.some((o) => box[0] < o[2] && box[2] > o[0] && box[1] < o[3] && box[3] > o[1])) continue;
+      boxes.push(box);
+      svg += `<text x="${tx}" y="${cy + 4}" text-anchor="${anchor}" fill="var(--text)" font-size="12" font-family="var(--body)" pointer-events="none">${esc(r.name)}</text>`;
+      break;
+    }
+  }
+  svg += '</svg>';
+  const tip = document.getElementById('tip');
+  box.innerHTML = svg; box.appendChild(tip);
+
+  const show = (g) => {
+    const r = STATE.repos[g.dataset.repo];
+    const c = g.querySelector('circle.s');
+    tip.innerHTML = `<b>${esc(r.name)}</b><br>${r.stars} star, ${Object.keys(r.forks).length} fork, ${Object.keys(r.issues).length} issue, ${Object.keys(r.prs).length} PR<br><span style="color:var(--muted)">push ${ago(r.pushed_at)}</span>`;
+    tip.style.left = c.getAttribute('cx') + 'px';
+    tip.style.top = c.getAttribute('cy') - 10 + 'px';
+    tip.style.display = 'block';
+  };
+  box.querySelectorAll('g.node').forEach((g) => {
+    g.addEventListener('mouseenter', () => show(g));
+    g.addEventListener('focus', () => show(g));
+    g.addEventListener('mouseleave', () => (tip.style.display = 'none'));
+    g.addEventListener('blur', () => (tip.style.display = 'none'));
+    const pick = () => { ui.repo = g.dataset.repo; ui.limit = 60; syncRepoSelect(); renderFeed(); document.getElementById('feed-h').scrollIntoView({ behavior: 'smooth' }); };
+    g.addEventListener('click', pick);
+    g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+  });
+}
+
+function historyAt(msAgo) {
+  const target = new Date(STATE.generatedAt) - msAgo;
+  let best = null;
+  for (const h of HISTORY) if (new Date(h.at) <= target) best = h;
+  return best;
+}
+
+function renderTotals() {
+  const t = STATE.totals, week = historyAt(7 * DAY);
+  const delta = (k) => {
+    if (!week) return '';
+    const d = t[k] - week[k];
+    return d ? `<em class="${d < 0 ? 'neg' : ''}" title="az elmúlt 7 napban">${d > 0 ? '+' : ''}${d}</em>` : '';
+  };
+  const cell = (k, label) => `<div><strong>${t[k]}${delta(k)}</strong><small>${label}</small></div>`;
+  document.getElementById('totals').innerHTML =
+    cell('stars', 'star összesen') + cell('forks', 'fork') + cell('activeForks', 'fork saját committal') +
+    cell('issues', 'nyitott issue') + cell('prs', 'nyitott PR') + cell('repos', 'figyelt repo');
+}
+
+function syncRepoSelect() { document.getElementById('repo-filter').value = ui.repo; }
+
+function renderFilters() {
+  const wrap = document.getElementById('type-filters');
+  wrap.innerHTML = FILTER_GROUPS.map(([label, types, c], i) =>
+    `<button class="chip" style="--c:${c}" data-i="${i}" aria-pressed="${types.every((t) => ui.types.has(t))}">${label}</button>`).join('');
+  wrap.onclick = (e) => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    const types = FILTER_GROUPS[b.dataset.i][1];
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    types.forEach((t) => (on ? ui.types.add(t) : ui.types.delete(t)));
+    b.setAttribute('aria-pressed', on); ui.limit = 60; renderFeed();
+  };
+  const sel = document.getElementById('repo-filter');
+  const names = Object.keys(STATE.repos).sort((a, b) => a.localeCompare(b));
+  sel.innerHTML += names.map((n) => `<option value="${esc(n)}">${esc(short(n))}</option>`).join('');
+  syncRepoSelect();
+  sel.onchange = () => { ui.repo = sel.value; ui.limit = 60; renderFeed(); };
+  const bl = document.getElementById('show-baseline');
+  bl.onchange = () => { ui.baseline = bl.checked; ui.limit = 60; renderFeed(); };
+}
+
+function eventLine(e) {
+  const T = TYPES[e.type] || { label: e.type, c: 'var(--muted)', icon: 'issue' };
+  const who = e.actor ? `<a href="https://github.com/${esc(e.actor)}">${esc(e.actor)}</a>` : '';
+  const repo = `<a class="repo" href="https://github.com/${esc(e.repo)}">${esc(short(e.repo))}</a>`;
+  const title = e.url && e.title ? `<a href="${esc(e.url)}">${e.number ? '#' + e.number + ' ' : ''}${esc(e.title)}</a>` : esc(e.title || '');
+  let text;
+  switch (e.type) {
+    case 'star': text = `${who} starolta: ${repo}`; break;
+    case 'unstar': text = `${who} visszavonta a starját: ${repo}`; break;
+    case 'fork': text = `${who} forkolta: ${repo}`; break;
+    case 'fork_deleted': text = `${who} törölte a forkját: ${repo}`; break;
+    case 'fork_progress':
+      text = `<a href="${esc(e.url)}">${esc(e.title)}</a> ${e.ahead_by} committal jár előrébb` +
+        (e.new_commits > 0 && !e.baseline ? ` (${e.new_commits} új)` : '') + ` – ${repo}` +
+        (e.commits?.length ? `<ul class="commits">${e.commits.slice(0, 3).map((c) => `<li><code>${esc(c.sha)}</code><a href="${esc(c.url)}">${esc(c.message)}</a></li>`).join('')}</ul>` : '');
+      break;
+    case 'issue_opened': text = `${who} új issue-t nyitott: ${title} – ${repo}`; break;
+    case 'issue_closed': text = `Lezárva: ${title} – ${repo}`; break;
+    case 'pr_opened': text = `${who} PR-t nyitott: ${title} – ${repo}`; break;
+    case 'pr_merged': text = `Merge-elve: ${title} – ${repo}`; break;
+    case 'pr_closed': text = `PR lezárva merge nélkül: ${title} – ${repo}`; break;
+    case 'repo_removed': text = `${repo} már nem látható (törölve, átnevezve vagy priváttá téve)`; break;
+    default: text = `${T.label}: ${repo}`;
+  }
+  return `<li style="--c:${T.c}"><span class="ico" title="${T.label}"><svg viewBox="0 0 16 16" aria-hidden="true">${ICONS[T.icon]}</svg></span>
+    <span class="ev-text">${text}${e.baseline ? '<span class="baseline-tag">előzmény</span>' : ''}</span>
+    <time class="ev-time" datetime="${esc(e.at)}" title="${fmtFull.format(new Date(e.at))}">${fmtTime.format(new Date(e.at))}</time></li>`;
+}
+
+function renderFeed() {
+  const list = EVENTS.filter((e) => ui.types.has(e.type) && (!ui.repo || e.repo === ui.repo) && (ui.baseline || !e.baseline))
+    .sort((a, b) => b.at.localeCompare(a.at));
+  const el = document.getElementById('feed');
+  if (!list.length) {
+    el.innerHTML = `<p class="empty">${EVENTS.some((e) => !e.baseline) || ui.baseline ? 'Ehhez a szűréshez nincs esemény.' : 'Még nincs új esemény az első felmérés óta. A következő ellenőrzés után itt jelennek meg a változások.'}</p>`;
+    return;
+  }
+  let html = '', day = '';
+  for (const e of list.slice(0, ui.limit)) {
+    const d = fmtDate.format(new Date(e.at));
+    if (d !== day) { if (day) html += '</ol>'; html += `<h3 class="day">${d}</h3><ol class="feed">`; day = d; }
+    html += eventLine(e);
+  }
+  html += '</ol>';
+  if (list.length > ui.limit) html += `<button class="chip more" id="more">Továbbiak mutatása (${list.length - ui.limit} van még)</button>`;
+  el.innerHTML = html;
+  document.getElementById('more')?.addEventListener('click', () => { ui.limit += 100; renderFeed(); });
+}
+
+function renderForks() {
+  const rows = [];
+  for (const r of Object.values(STATE.repos)) for (const [name, f] of Object.entries(r.forks)) if (f.ahead_by > 0) rows.push({ repo: r, name, f });
+  rows.sort((a, b) => b.f.pushed_at.localeCompare(a.f.pushed_at));
+  const el = document.getElementById('forks');
+  if (!rows.length) { el.innerHTML = '<p class="empty">Egyik forkban sincs saját commit.</p>'; return; }
+  el.innerHTML = rows.map(({ repo, name, f }) => `<article class="fork-card">
+      <h3><a href="${esc(f.url)}">${esc(name)}</a></h3>
+      <p class="meta"><b>${f.ahead_by} committal előrébb</b>${f.behind_by ? `, ${f.behind_by} committal le van maradva` : ''}. Forrás: ${esc(repo.name)}, push ${ago(f.pushed_at)}.
+        <a href="${esc(repo.url)}/compare/${esc(repo.default_branch || 'HEAD')}...${esc(f.owner)}:${esc(name.split('/')[1])}:${esc(f.branch)}">Összehasonlítás</a></p>
+      <ul class="commits">${f.commits.slice(0, 4).map((c) => `<li><code>${esc(c.sha)}</code><a href="${esc(c.url)}" title="${esc(c.message)}">${esc(c.message)}</a></li>`).join('')}</ul>
+    </article>`).join('');
+}
+
+function renderTable() {
+  const week = historyAt(7 * DAY);
+  const cols = [
+    ['name', 'Repo', 1], ['stars', 'Star', -1], ['forks', 'Fork', -1], ['active', 'Fejlődő fork', -1],
+    ['issues', 'Issue', -1], ['prs', 'PR', -1], ['pushed', 'Utolsó push', -1],
+  ];
+  const rows = Object.values(STATE.repos).map((r) => ({
+    r, name: r.name.toLowerCase(), stars: r.stars, forks: Object.keys(r.forks).length,
+    active: Object.values(r.forks).filter((f) => f.ahead_by > 0).length,
+    issues: Object.keys(r.issues).length, prs: Object.keys(r.prs).length, pushed: r.pushed_at,
+    starDelta: week?.perRepo?.[r.name] ? r.stars - week.perRepo[r.name][0] : 0,
+  })).filter((x) => !ui.q || x.name.includes(ui.q) || (x.r.description || '').toLowerCase().includes(ui.q));
+  const [k, dir] = ui.sort;
+  rows.sort((a, b) => (a[k] > b[k] ? 1 : a[k] < b[k] ? -1 : 0) * dir || b.stars - a.stars);
+  const num = (n, extra = '') => `<td class="${n ? '' : 'zero'}">${n}${extra}</td>`;
+  document.getElementById('repo-table').innerHTML =
+    `<thead><tr>${cols.map(([key, label]) => `<th ${key === k ? `aria-sort="${dir > 0 ? 'ascending' : 'descending'}"` : ''}><button data-k="${key}">${label}${key === k ? (dir > 0 ? ' ↑' : ' ↓') : ''}</button></th>`).join('')}</tr></thead>
+    <tbody>${rows.map((x) => `<tr>
+      <td><a href="${esc(x.r.url)}">${esc(x.r.name)}</a>${x.r.archived ? ' <span class="baseline-tag">archivált</span>' : ''}${x.r.fork ? ' <span class="baseline-tag">fork</span>' : ''}<span class="desc">${esc(x.r.description || '')}</span></td>
+      ${num(x.stars, x.starDelta > 0 ? `<span class="up" title="az elmúlt 7 napban">+${x.starDelta}</span>` : '')}${num(x.forks)}${num(x.active)}
+      ${num(x.issues)}${num(x.prs)}<td title="${fmtFull.format(new Date(x.pushed))}">${ago(x.pushed)}</td></tr>`).join('')}</tbody>`;
+  document.querySelectorAll('#repo-table th button').forEach((b) => (b.onclick = () => {
+    const key = b.dataset.k, def = cols.find((c) => c[0] === key)[2];
+    ui.sort = ui.sort[0] === key ? [key, -ui.sort[1]] : [key, def];
+    renderTable();
+    document.querySelector(`#repo-table th button[data-k="${key}"]`).focus();
+  }));
+}
+
+document.getElementById('repo-search').addEventListener('input', (e) => { ui.q = e.target.value.trim().toLowerCase(); renderTable(); });
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => STATE && renderSky(new Set(recentEvents().map((e) => e.repo))), 150); });
+load();
+</script>
+</body>
+</html>

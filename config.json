@@ -1,0 +1,9 @@
+{
+  "owner": "ZoliQua",
+  "includePrivate": false,
+  "includeForks": true,
+  "includeArchived": true,
+  "exclude": [],
+  "maxEvents": 5000,
+  "maxHistory": 1500
+}

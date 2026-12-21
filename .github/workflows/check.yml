@@ -1,0 +1,56 @@
+name: Repo check
+
+on:
+  schedule:
+    # 05:00 and 17:00 UTC = 06:00 and 18:00 in Budapest (winter time)
+    - cron: '0 5,17 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['index.html', 'assets/**', 'config.json', 'scripts/**']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: repo-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Snapshot repos and detect changes
+        if: github.event_name != 'push'
+        env:
+          # GH_PAT (optional secret) also sees private repos; GITHUB_TOKEN sees public ones.
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/check.mjs
+
+      - name: Commit data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name  "star-tracker[bot]"
+          git config user.email "star-tracker@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: check $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
