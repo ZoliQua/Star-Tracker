@@ -14,8 +14,13 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
 const API = 'https://api.github.com';
-const TOKEN = process.env.GH_PAT || process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
+const TOKEN = process.env.GH_PAT?.trim() || process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
 
+if (process.env.GITHUB_ACTIONS && !process.env.GH_PAT?.trim()) {
+  console.error('GH_PAT secret is missing or empty. GITHUB_TOKEN cannot read other repos\' stargazers.\n' +
+    'Set it at Settings → Secrets and variables → Actions → GH_PAT (a fine-grained token with public read-only access).');
+  process.exit(1);
+}
 if (!TOKEN) {
   console.error('Missing token: set GITHUB_TOKEN (or GH_PAT).');
   process.exit(1);
