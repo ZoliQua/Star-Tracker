@@ -318,7 +318,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
 }
 if (starFailures.length) {
   console.error(`Stargazers could not be read for ${starFailures.length} repo(s). ` +
-    'With a fine-grained token, add Account permissions → Starring: Read-only.');
+    'A fine-grained token needs Repository access: All repositories (Metadata read-only); or use a classic token with no scopes.');
   process.exitCode = 1;
 }
 if (failures.length) {
