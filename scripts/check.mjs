@@ -71,7 +71,8 @@ async function readJson(name, fallback) {
 // ---------- collect ----------
 
 async function listRepos() {
-  const me = (await gh('/user', { allow404: true }))?.data?.login;
+  // GITHUB_TOKEN in Actions cannot read /user (403); then only public repos are listed.
+  const me = await gh('/user').then((r) => r.data.login, () => null);
   const owner = config.owner || me;
   // /user/repos sees private repos, but only with a personal token of the owner.
   const repos = me && me.toLowerCase() === owner.toLowerCase()
