@@ -75,6 +75,32 @@ async function readJson(name, fallback) {
 
 // ---------- collect ----------
 
+async function graphqlStargazers(fullName) {
+  const [owner, name] = fullName.split('/');
+  const out = [];
+  let after = null;
+  for (;;) {
+    requests++;
+    const res = await fetch(API + '/graphql', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json', 'User-Agent': 'star-tracker' },
+      body: JSON.stringify({
+        query: `query($owner:String!,$name:String!,$after:String){repository(owner:$owner,name:$name){
+          stargazers(first:100,after:$after){pageInfo{hasNextPage endCursor} edges{starredAt node{login}}}}}`,
+        variables: { owner, name, after },
+      }),
+    });
+    const body = await res.json().catch(() => ({}));
+    if (!res.ok || body.errors) {
+      throw new Error(`GraphQL ${res.status}: ${JSON.stringify(body.errors || body).slice(0, 160)}`);
+    }
+    const page = body.data.repository.stargazers;
+    out.push(...page.edges.map((e) => ({ user: { login: e.node.login }, starred_at: e.starredAt })));
+    if (!page.pageInfo.hasNextPage) return out;
+    after = page.pageInfo.endCursor;
+  }
+}
+
 async function listRepos() {
   // GITHUB_TOKEN in Actions cannot read /user (403); then only public repos are listed.
   const me = await gh('/user').then((r) => r.data.login, () => null);
@@ -135,8 +161,8 @@ async function snapshotRepo(repo, prev) {
     repo.stargazers_count
       ? paginate(`/repos/${repo.full_name}/stargazers`, { accept: 'application/vnd.github.star+json' })
         // some tokens reject the timestamped media type; the plain list still works
-        .catch(() => paginate(`/repos/${repo.full_name}/stargazers`)
-          .then((list) => list.map((user) => ({ user, starred_at: null }))))
+        // fine-grained tokens are refused by the REST stargazers endpoint; GraphQL works
+        .catch(() => graphqlStargazers(repo.full_name))
         .catch((err) => { starError = err; return null; })
       : [],
     repo.forks_count ? paginate(`/repos/${repo.full_name}/forks?sort=newest`) : [],
