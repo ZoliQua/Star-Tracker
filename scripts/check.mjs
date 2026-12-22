@@ -134,6 +134,9 @@ async function snapshotRepo(repo, prev) {
   const [stargazers, forks, issuesAndPrs, pulls] = await Promise.all([
     repo.stargazers_count
       ? paginate(`/repos/${repo.full_name}/stargazers`, { accept: 'application/vnd.github.star+json' })
+        // some tokens reject the timestamped media type; the plain list still works
+        .catch(() => paginate(`/repos/${repo.full_name}/stargazers`)
+          .then((list) => list.map((user) => ({ user, starred_at: null }))))
         .catch((err) => { starError = err; return null; })
       : [],
     repo.forks_count ? paginate(`/repos/${repo.full_name}/forks?sort=newest`) : [],
@@ -190,7 +193,7 @@ function diffRepo(prev, cur, now) {
   const p = prev || { stargazers: {}, forks: {}, issues: {}, prs: {} };
 
   for (const [login, at] of Object.entries(cur.stargazers)) {
-    if (!(login in p.stargazers)) ev('star', at, { actor: login, url: `https://github.com/${login}` });
+    if (!(login in p.stargazers)) ev('star', at || now, { actor: login, url: `https://github.com/${login}` });
   }
   for (const login of Object.keys(p.stargazers)) {
     if (!(login in cur.stargazers)) ev('unstar', now, { actor: login, url: `https://github.com/${login}` });
