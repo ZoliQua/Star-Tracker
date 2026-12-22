@@ -347,7 +347,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
 }
 if (starFailures.length) {
   console.error(`Stargazers could not be read for ${starFailures.length} repo(s). ` +
-    'A fine-grained token needs Repository access: All repositories (Metadata read-only); or use a classic token with no scopes.');
+    'Fine-grained tokens cannot list stargazers: use a classic token (no scopes needed) as GH_PAT.');
   process.exitCode = 1;
 }
 if (failures.length) {
