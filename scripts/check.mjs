@@ -130,14 +130,21 @@ async function forkProgress(repo, fork, prev) {
 }
 
 async function snapshotRepo(repo, prev) {
+  let starError = null;
   const [stargazers, forks, issuesAndPrs, pulls] = await Promise.all([
     repo.stargazers_count
       ? paginate(`/repos/${repo.full_name}/stargazers`, { accept: 'application/vnd.github.star+json' })
+        .catch((err) => { starError = err; return null; })
       : [],
     repo.forks_count ? paginate(`/repos/${repo.full_name}/forks?sort=newest`) : [],
     paginate(`/repos/${repo.full_name}/issues?state=open`),
     paginate(`/repos/${repo.full_name}/pulls?state=open`),
   ]);
+
+  // Without the stargazer list keep the previous one, so nobody looks like they unstarred.
+  const starMap = stargazers
+    ? Object.fromEntries(stargazers.map((s) => [s.user.login, s.starred_at]))
+    : prev?.stargazers ?? {};
 
   const forkMap = {};
   for (const f of forks) {
@@ -165,8 +172,9 @@ async function snapshotRepo(repo, prev) {
     archived: repo.archived,
     pushed_at: repo.pushed_at,
     default_branch: repo.default_branch,
-    stars: stargazers.length || repo.stargazers_count,
-    stargazers: Object.fromEntries(stargazers.map((s) => [s.user.login, s.starred_at])),
+    stars: stargazers ? stargazers.length : repo.stargazers_count,
+    stargazers: starMap,
+    starError: starError ? String(starError.message).slice(0, 160) : undefined,
     forks: forkMap,
     issues,
     prs,
@@ -241,12 +249,17 @@ console.log(`Checking ${repos.length} repos…`);
 const state = { generatedAt: now, owner: config.owner, repos: {} };
 const newEvents = [];
 const failures = [];
+const starFailures = [];
 
 for (const repo of repos) {
   try {
     const prev = prevState.repos[repo.full_name];
     const cur = await snapshotRepo(repo, prev);
     state.repos[repo.full_name] = cur;
+    if (cur.starError) {
+      starFailures.push(repo.full_name);
+      console.warn(`  ! ${repo.full_name}: stargazers unavailable (${cur.starError})`);
+    }
     newEvents.push(...diffRepo(prev, cur, now));
   } catch (err) {
     failures.push(repo.full_name);
@@ -280,6 +293,7 @@ for (const r of Object.values(state.repos)) {
 }
 state.totals = totals;
 state.failures = failures;
+state.starFailures = starFailures;
 state.requests = requests;
 history.push({ at: now, ...totals, perRepo });
 
@@ -301,6 +315,11 @@ if (process.env.GITHUB_STEP_SUMMARY) {
   for (const e of fresh) lines.push(`- **${e.type}** ${e.repo} ${e.actor ? '@' + e.actor : ''} ${e.title || ''}`);
   if (!fresh.length) lines.push('_Nincs új változás._');
   await writeFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n', { flag: 'a' });
+}
+if (starFailures.length) {
+  console.error(`Stargazers could not be read for ${starFailures.length} repo(s). ` +
+    'With a fine-grained token, add Account permissions → Starring: Read-only.');
+  process.exitCode = 1;
 }
 if (failures.length) {
   console.error(`${failures.length} repo check(s) failed; their previous snapshot was kept.`);
