@@ -297,4 +297,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
   if (!fresh.length) lines.push('_Nincs új változás._');
   await writeFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n', { flag: 'a' });
 }
-if (failures.length) process.exitCode = failures.length === repos.length ? 1 : 0;
+if (failures.length) {
+  console.error(`${failures.length} repo check(s) failed; their previous snapshot was kept.`);
+  process.exitCode = 1; // red run => GitHub emails the owner
+}
