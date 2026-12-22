@@ -22,8 +22,9 @@ Figyeli a GitHub-repóidat napi két alkalommal (6:00 és 18:00, budapesti idő 
 
 1. Hozz létre egy GitHub-repót, és töltsd fel ezt a mappát (`main` branch).
 2. **Settings → Pages → Source: GitHub Actions.**
-3. **Kötelező:** hozz létre egy **klasszikus** tokent (https://github.com/settings/tokens/new) jogosultság (scope) nélkül, és add hozzá a repo secretjeihez `GH_PAT` néven (Settings → Secrets and variables → Actions). Fine-grained token nem jó: a GitHub annak egyik API-n (REST, GraphQL) sem adja ki a stargazer-listát. A beépített `GITHUB_TOKEN` pedig csak a saját repót látja.
-   A **privát repókhoz** a tokennek `repo` scope kell, a `config.json`-ban pedig `"includePrivate": true`. Figyelem: a Pages-oldal nyilvános, így a privát repók adatai is látszani fognak rajta.
+3. **Kötelező:** hozz létre egy **klasszikus** tokent (https://github.com/settings/tokens/new) **`public_repo`** scope-pal, és add hozzá a repo secretjeihez `GH_PAT` néven (Settings → Secrets and variables → Actions).
+   Miért ez kell: a GitHub a stargazer-listát csak a repó tulajdonosának adja ki, írási joggal rendelkező tokennel. Scope nélküli klasszikus tokenre 404 jön, fine-grained tokenre 403, a beépített `GITHUB_TOKEN` pedig csak a saját repót látja. A script csak olvas, írni nem fog.
+   A **privát repókhoz** `repo` scope kell, a `config.json`-ban pedig `"includePrivate": true`. Figyelem: a Pages-oldal nyilvános, így a privát repók adatai is látszani fognak rajta.
 4. **Actions → Repo check → Run workflow:** ez lefuttatja az első ellenőrzést, és élesíti az oldalt.
 
 ## Helyi futtatás

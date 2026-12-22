@@ -170,8 +170,14 @@ async function snapshotRepo(repo, prev) {
     paginate(`/repos/${repo.full_name}/pulls?state=open`),
   ]);
 
+  // GitHub only lists stargazers to the owner's token with repo write access; others
+  // get 404 (REST) or an empty list (GraphQL). Never trust an empty list for a starred repo.
+  if (stargazers && stargazers.length === 0 && repo.stargazers_count > 0) {
+    starError = new Error(`empty stargazer list but stargazers_count=${repo.stargazers_count}`);
+  }
+  const starOk = stargazers && !starError;
   // Without the stargazer list keep the previous one, so nobody looks like they unstarred.
-  const starMap = stargazers
+  const starMap = starOk
     ? Object.fromEntries(stargazers.map((s) => [s.user.login, s.starred_at]))
     : prev?.stargazers ?? {};
 
@@ -201,7 +207,7 @@ async function snapshotRepo(repo, prev) {
     archived: repo.archived,
     pushed_at: repo.pushed_at,
     default_branch: repo.default_branch,
-    stars: stargazers ? stargazers.length : repo.stargazers_count,
+    stars: starOk ? stargazers.length : repo.stargazers_count,
     stargazers: starMap,
     starError: starError ? String(starError.message).slice(0, 160) : undefined,
     forks: forkMap,
@@ -347,7 +353,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
 }
 if (starFailures.length) {
   console.error(`Stargazers could not be read for ${starFailures.length} repo(s). ` +
-    'Fine-grained tokens cannot list stargazers: use a classic token (no scopes needed) as GH_PAT.');
+    'GitHub lists stargazers only to the owner: GH_PAT must be a classic token with the public_repo (or repo) scope.');
   process.exitCode = 1;
 }
 if (failures.length) {
