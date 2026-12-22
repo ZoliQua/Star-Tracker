@@ -6,11 +6,10 @@ jobs:
     steps:
       - env:
           T: ${{ secrets.GH_PAT }}
+        shell: bash {0}
         run: |
-          h() { curl -s -D /tmp/h -o /tmp/b -w "%{http_code}" -H "Authorization: Bearer $T" -H "Accept: $2" "https://api.github.com$1"; echo; grep -i -E "x-oauth-scopes|x-github-sso|x-ratelimit-limit" /tmp/h; head -c 300 /tmp/b; echo; }
-          echo "token prefix: ${T:0:4} length: ${#T}"
-          echo "--- /user"; h /user application/vnd.github+json
-          echo "--- repo"; h /repos/ZoliQua/React-Advanced-Odontogram application/vnd.github+json | grep -o '"stargazers_count":[0-9]*' ; 
-          echo "--- user/repos"; h "/user/repos?affiliation=owner&per_page=3" application/vnd.github+json | head -c 0; grep -o '"stargazers_count":[0-9]*' /tmp/b | head -3
-          echo "--- stargazers star+json"; h "/repos/ZoliQua/React-Advanced-Odontogram/stargazers?per_page=2" application/vnd.github.star+json
-          echo "--- stargazers plain"; h "/repos/ZoliQua/React-Advanced-Odontogram/stargazers?per_page=2" application/vnd.github+json
+          h() { curl -s -o /tmp/b -w "status=%{http_code}\n" -H "Authorization: Bearer $T" -H "Accept: $2" "https://api.github.com$1"; }
+          echo "--- repo"; h /repos/ZoliQua/React-Advanced-Odontogram application/vnd.github+json; grep -o '"stargazers_count": *[0-9]*' /tmp/b
+          echo "--- user/repos"; h "/user/repos?affiliation=owner&per_page=100" application/vnd.github+json; grep -o '"stargazers_count": *[0-9]*' /tmp/b | sort | uniq -c
+          echo "--- stargazers star+json"; h "/repos/ZoliQua/React-Advanced-Odontogram/stargazers?per_page=2" application/vnd.github.star+json; head -c 400 /tmp/b; echo
+          echo "--- stargazers plain"; h "/repos/ZoliQua/React-Advanced-Odontogram/stargazers?per_page=2" application/vnd.github+json; head -c 200 /tmp/b; echo
