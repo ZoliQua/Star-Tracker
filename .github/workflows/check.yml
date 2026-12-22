@@ -34,7 +34,7 @@ jobs:
       - name: Snapshot repos and detect changes
         if: github.event_name != 'push'
         env:
-          # GH_PAT (optional secret) also sees private repos; GITHUB_TOKEN sees public ones.
+          # GH_PAT is required: GITHUB_TOKEN can only read this repo, not the stargazers of the others.
           GH_PAT: ${{ secrets.GH_PAT }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/check.mjs

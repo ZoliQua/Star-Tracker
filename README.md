@@ -22,7 +22,8 @@ Figyeli a GitHub-repóidat napi két alkalommal (6:00 és 18:00, budapesti idő 
 
 1. Hozz létre egy GitHub-repót, és töltsd fel ezt a mappát (`main` branch).
 2. **Settings → Pages → Source: GitHub Actions.**
-3. Opcionális: ha a **privát repóidat** is figyelni szeretnéd, hozz létre egy fine-grained tokent (*Repository access: All repositories*, *Metadata, Issues, Pull requests: read*), add hozzá `GH_PAT` néven a repo secretjeihez, és a `config.json`-ban állítsd be: `"includePrivate": true`. Figyelem: a Pages-oldal nyilvános, így a privát repók adatai is látszani fognak rajta.
+3. **Kötelező:** hozz létre egy fine-grained tokent (github.com → Settings → Developer settings → Fine-grained tokens), *Repository access: Public repositories (read-only)*, más jogosultság nem kell. Add hozzá a repo secretjeihez `GH_PAT` néven: `gh secret set GH_PAT -R <owner>/Star-Tracker`. A beépített `GITHUB_TOKEN` csak a saját repót látja, más repók stargazer-listáját nem.
+   A **privát repókhoz** a tokennek *All repositories* hozzáférés, valamint *Metadata, Issues, Pull requests: read* jogosultság kell, a `config.json`-ban pedig `"includePrivate": true`. Figyelem: a Pages-oldal nyilvános, így a privát repók adatai is látszani fognak rajta.
 4. **Actions → Repo check → Run workflow:** ez lefuttatja az első ellenőrzést, és élesíti az oldalt.
 
 ## Helyi futtatás
