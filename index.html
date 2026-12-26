@@ -6,6 +6,9 @@
 <title>Star-Tracker</title>
 <meta name="description" content="Twice-daily watch over stars, forks, fork progress, issues and pull requests across ZoliQua's GitHub repositories.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M8 1.5l1.9 4.1 4.5.5-3.4 3 1 4.4L8 11.3l-4 2.2 1-4.4-3.4-3 4.5-.5z' fill='%23f5c451'/></svg>">
+<link rel="alternate" type="application/rss+xml" title="Star-Tracker (English)" href="api/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="Star-Tracker (Deutsch)" href="api/rss.de.xml">
+<link rel="alternate" type="application/rss+xml" title="Star-Tracker (Magyar)" href="api/rss.hu.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -137,7 +140,7 @@
   .more { margin-top: 12px; }
   .empty { color: var(--muted); padding: 20px 0; }
 
-  .fork-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 28px 40px; }
+  .fork-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 28px 40px; }
   .fork-card { border-left: 3px solid var(--fork); padding: 4px 0 4px 14px; min-width: 0; }
   .fork-card h3 { font: 600 17px/1.3 var(--display); margin: 0; overflow-wrap: anywhere; }
   .fork-card .meta { color: var(--muted); font-size: 14px; margin: 2px 0 4px; }
@@ -172,6 +175,34 @@
   .task-list .t-meta { color: var(--muted); font-size: 14px; }
 
   .json-links a { margin-right: 14px; white-space: nowrap; }
+
+  /* ---------- charts ---------- */
+  .chart { position: relative; height: 260px; margin: 4px 0 8px; }
+  .chart svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .chart .axis { fill: var(--muted); font: 12px var(--body); }
+  .chart .tip { transform: translate(-50%, calc(-100% - 12px)); }
+  .chart .tip i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; }
+  .chart-key { display: flex; gap: 18px; font-size: 14px; color: var(--muted); flex-wrap: wrap; }
+  .chart-key i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .chart-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px 48px; margin-bottom: 40px; }
+  .chart-pair h3, .block h3 { font: 600 18px/1.3 var(--display); margin: 0 0 4px; }
+  .block { margin: 0 0 48px; }
+  svg.spark { width: 132px; height: 28px; vertical-align: middle; overflow: visible; }
+  .lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px 48px; margin-bottom: 48px; }
+  .bar-list { list-style: none; margin: 0; padding: 0; font-size: 15px; }
+  .bar-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .bar-list li > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bar-list .bar { grid-column: 1 / -1; height: 3px; border-radius: 2px; background: var(--c, var(--fork)); opacity: .75; }
+  .bar-list .num { color: var(--muted); font-size: 14px; white-space: nowrap; }
+
+  .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 20px 36px; margin: 0 0 36px; }
+  .person { display: grid; grid-template-columns: 48px 1fr; gap: 12px; align-items: start; }
+  .person img { width: 48px; height: 48px; border-radius: 50%; background: var(--panel); }
+  .person .p-name { font: 600 17px/1.25 var(--display); overflow-wrap: anywhere; }
+  .person .p-meta { color: var(--muted); font-size: 14px; }
+  .person .p-meta b { color: var(--star); font-weight: 700; }
+  .person .p-bio { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .person .p-repos { font-size: 14px; margin-top: 2px; }
   footer { color: var(--muted); font-size: 13px; padding: 24px 0 48px; border-top: 1px solid var(--line); margin-top: 32px; }
 
   @media (prefers-reduced-motion: reduce) { .sky-map .fresh .halo { animation: none; opacity: .6; r: 14; } }
@@ -231,6 +262,9 @@
   <section class="panel" role="tabpanel" id="p-stars" aria-labelledby="t-stars" hidden>
     <h2 data-i18n="starsTitle"></h2>
     <p class="hint" data-i18n="starsHint"></p>
+    <h3 class="side" data-i18n="notableTitle"></h3>
+    <p class="hint" id="notable-hint"></p>
+    <div class="people" id="notable"></div>
     <h3 class="side" data-i18n="fansTitle"></h3>
     <div class="fans" id="fans"></div>
     <div class="filters">
@@ -266,6 +300,43 @@
     <div class="filters"><select id="task-repo"></select></div>
     <p class="hint" id="task-json"></p>
     <ul class="task-list" id="tasks"></ul>
+  </section>
+
+  <!-- Growth -->
+  <section class="panel" role="tabpanel" id="p-growth" aria-labelledby="t-growth" hidden>
+    <h2 data-i18n="growthTitle"></h2>
+    <p class="hint" data-i18n="growthHint"></p>
+    <div class="filters" id="growth-range" role="group"></div>
+    <div class="chart-key" id="growth-key"></div>
+    <div class="chart" id="growth-chart"></div>
+    <div class="block" style="margin-top:40px">
+      <h3 data-i18n="fastestTitle"></h3>
+      <p class="hint" data-i18n="fastestHint"></p>
+      <div class="table-wrap"><table id="growth-table"></table></div>
+    </div>
+  </section>
+
+  <!-- Traffic -->
+  <section class="panel" role="tabpanel" id="p-traffic" aria-labelledby="t-traffic" hidden>
+    <h2 data-i18n="trafficTitle"></h2>
+    <p class="hint" id="traffic-hint"></p>
+    <div class="chart-pair">
+      <div><h3 data-i18n="viewsChart"></h3><div class="chart-key" id="views-key"></div><div class="chart" id="views-chart"></div></div>
+      <div><h3 data-i18n="clonesChart"></h3><div class="chart-key" id="clones-key"></div><div class="chart" id="clones-chart"></div></div>
+    </div>
+    <div class="lists">
+      <div><h3 class="side" data-i18n="referrersTitle"></h3><ul class="bar-list" id="referrers"></ul></div>
+      <div><h3 class="side" data-i18n="pathsTitle"></h3><ul class="bar-list" id="paths"></ul></div>
+    </div>
+    <div class="block">
+      <h3 data-i18n="trafficRepos"></h3>
+      <div class="table-wrap"><table id="traffic-table"></table></div>
+    </div>
+    <div class="block">
+      <h3 data-i18n="releasesTitle"></h3>
+      <p class="hint" data-i18n="releasesHint"></p>
+      <div class="table-wrap"><table id="release-table"></table></div>
+    </div>
   </section>
 
   <footer id="footer"></footer>
@@ -336,7 +407,7 @@ const I18N = {
     starsTitle: 'Stars', starsHint: 'Everyone who starred one of the repositories, newest first.',
     fansTitle: 'Returning supporters', noFans: 'Nobody has starred more than one repository yet.',
     fanCount: (n) => `${n} repos`,
-    userSearch: 'Search by user', starCols: { user: 'User', repo: 'Repository', at: 'Starred' },
+    userSearch: 'Search by user', starCols: { user: 'User', repo: 'Repository', at: 'Starred', followers: 'Followers' },
     forksTitle: 'Forks', forksHint: 'All forks of the repositories. “Ahead” counts commits in the fork that are not on your default branch.',
     forkSearch: 'Search by fork or owner',
     forkCols: { fork: 'Fork', repo: 'Source', created: 'Created', pushed: 'Last push', ahead: 'Ahead', behind: 'Behind', stars: 'Stars' },
@@ -353,6 +424,27 @@ const I18N = {
     failed: (l) => ` Failed: ${l}.`,
     source: 'Source code on GitHub',
     jsonHint: 'For automations (for example a Claude routine):', jsonFeed: 'Download feed.json', jsonTasks: 'Download tasks.json', jsonDocs: 'Format',
+    tabs2: { growth: 'Growth', traffic: 'Traffic' },
+    growthTitle: 'Growth', growthHint: 'Stars and forks over time, rebuilt from the dates GitHub records for each star and fork. Removed stars are not counted.',
+    ranges: { m3: '3 months', y1: '1 year', all: 'All time' },
+    seriesStars: 'Stars', seriesForks: 'Forks',
+    fastestTitle: 'Fastest growing', fastestHint: 'Repositories ranked by stars gained in the last 30 days, then in the last 90 days.',
+    growthCols: { name: 'Repository', d30: '30 days', d90: '90 days', total: 'Stars', trend: 'Last 12 months' },
+    noGrowth: 'No repository gained stars in the last 90 days.',
+    trafficTitle: 'Traffic', trafficHint: (since) => `Views and clones of the repositories. GitHub keeps only the last 14 days; Star-Tracker stores every day it has seen since ${since}.`,
+    viewsChart: 'Daily views', clonesChart: 'Daily clones',
+    seriesViews: 'Views', seriesVisitors: 'Unique visitors', seriesClones: 'Clones', seriesCloners: 'Unique cloners',
+    referrersTitle: 'Where visitors come from (14 days)', pathsTitle: 'Most visited pages (14 days)',
+    trafficRepos: 'Per repository',
+    trafficCols: { name: 'Repository', views: 'Views 14d', visitors: 'Visitors 14d', clones: 'Clones 14d', cloners: 'Cloners 14d', total: 'Views since tracking' },
+    noTraffic: 'No traffic data yet. It appears after the next check.',
+    releasesTitle: 'Release downloads', releasesHint: 'Download counts of files attached to releases. Source code archives are not counted by GitHub.',
+    relCols: { name: 'Repository', latest: 'Latest release', count: 'Releases', downloads: 'Downloads' },
+    noReleases: 'None of the repositories has a release yet.',
+    notableTitle: 'Notable stargazers', notableHint: (n) => `People with at least ${n} followers on GitHub who starred a repository, most followed first.`,
+    noNotable: 'No stargazer has that many followers yet.',
+    followers: (n) => `${n.toLocaleString('en')} followers`, reposCount: (n) => `${n} repos`, notableTag: 'notable',
+    rss: 'RSS feed',
   },
   de: {
     loading: 'Wird geladen…',
@@ -416,7 +508,7 @@ const I18N = {
     starsTitle: 'Sterne', starsHint: 'Alle, die einem der Repositories einen Stern gegeben haben, neueste zuerst.',
     fansTitle: 'Wiederkehrende Unterstützer', noFans: 'Noch hat niemand mehr als einem Repository einen Stern gegeben.',
     fanCount: (n) => `${n} Repos`,
-    userSearch: 'Nach Benutzer suchen', starCols: { user: 'Benutzer', repo: 'Repository', at: 'Stern vergeben' },
+    userSearch: 'Nach Benutzer suchen', starCols: { user: 'Benutzer', repo: 'Repository', at: 'Stern vergeben', followers: 'Follower' },
     forksTitle: 'Forks', forksHint: 'Alle Forks der Repositories. „Voraus“ zählt Commits im Fork, die nicht auf deinem Standard-Branch sind.',
     forkSearch: 'Nach Fork oder Besitzer suchen',
     forkCols: { fork: 'Fork', repo: 'Quelle', created: 'Erstellt', pushed: 'Letzter Push', ahead: 'Voraus', behind: 'Zurück', stars: 'Sterne' },
@@ -433,6 +525,27 @@ const I18N = {
     failed: (l) => ` Fehlgeschlagen: ${l}.`,
     source: 'Quellcode auf GitHub',
     jsonHint: 'Für Automatisierungen (zum Beispiel eine Claude-Routine):', jsonFeed: 'feed.json herunterladen', jsonTasks: 'tasks.json herunterladen', jsonDocs: 'Format',
+    tabs2: { growth: 'Wachstum', traffic: 'Besucher' },
+    growthTitle: 'Wachstum', growthHint: 'Sterne und Forks im Zeitverlauf, rekonstruiert aus den Daten, die GitHub für jeden Stern und Fork speichert. Entfernte Sterne zählen nicht.',
+    ranges: { m3: '3 Monate', y1: '1 Jahr', all: 'Gesamt' },
+    seriesStars: 'Sterne', seriesForks: 'Forks',
+    fastestTitle: 'Am schnellsten wachsend', fastestHint: 'Repositories nach neuen Sternen in den letzten 30 Tagen, dann in den letzten 90 Tagen.',
+    growthCols: { name: 'Repository', d30: '30 Tage', d90: '90 Tage', total: 'Sterne', trend: 'Letzte 12 Monate' },
+    noGrowth: 'Kein Repository hat in den letzten 90 Tagen Sterne bekommen.',
+    trafficTitle: 'Besucher', trafficHint: (since) => `Aufrufe und Klone der Repositories. GitHub speichert nur die letzten 14 Tage; Star-Tracker bewahrt jeden gesehenen Tag seit ${since} auf.`,
+    viewsChart: 'Aufrufe pro Tag', clonesChart: 'Klone pro Tag',
+    seriesViews: 'Aufrufe', seriesVisitors: 'Eindeutige Besucher', seriesClones: 'Klone', seriesCloners: 'Eindeutige Kloner',
+    referrersTitle: 'Woher die Besucher kommen (14 Tage)', pathsTitle: 'Meistbesuchte Seiten (14 Tage)',
+    trafficRepos: 'Pro Repository',
+    trafficCols: { name: 'Repository', views: 'Aufrufe 14 T.', visitors: 'Besucher 14 T.', clones: 'Klone 14 T.', cloners: 'Kloner 14 T.', total: 'Aufrufe seit Beginn' },
+    noTraffic: 'Noch keine Besucherdaten. Sie erscheinen nach der nächsten Prüfung.',
+    releasesTitle: 'Release-Downloads', releasesHint: 'Downloads der an Releases angehängten Dateien. Quellcode-Archive zählt GitHub nicht.',
+    relCols: { name: 'Repository', latest: 'Neuestes Release', count: 'Releases', downloads: 'Downloads' },
+    noReleases: 'Noch keines der Repositories hat ein Release.',
+    notableTitle: 'Bemerkenswerte Stargazer', notableHint: (n) => `Personen mit mindestens ${n} Followern auf GitHub, die einem Repository einen Stern gegeben haben, meistgefolgte zuerst.`,
+    noNotable: 'Noch hat kein Stargazer so viele Follower.',
+    followers: (n) => `${n.toLocaleString('de')} Follower`, reposCount: (n) => `${n} Repos`, notableTag: 'bemerkenswert',
+    rss: 'RSS-Feed',
   },
   hu: {
     loading: 'Betöltés…',
@@ -492,7 +605,7 @@ const I18N = {
     starsTitle: 'Starok', starsHint: 'Mindenki, aki starolta valamelyik repót, a legfrissebb elöl.',
     fansTitle: 'Visszatérő támogatók', noFans: 'Még senki nem starolt egynél több repót.',
     fanCount: (n) => `${n} repó`,
-    userSearch: 'Keresés felhasználóra', starCols: { user: 'Felhasználó', repo: 'Repó', at: 'Starolta' },
+    userSearch: 'Keresés felhasználóra', starCols: { user: 'Felhasználó', repo: 'Repó', at: 'Starolta', followers: 'Követő' },
     forksTitle: 'Forkok', forksHint: 'A repók összes forkja. Az „előrébb” azokat a commitokat számolja, amelyek a te alapértelmezett ágadon nincsenek meg.',
     forkSearch: 'Keresés forkra vagy tulajdonosra',
     forkCols: { fork: 'Fork', repo: 'Forrás', created: 'Létrehozva', pushed: 'Utolsó push', ahead: 'Előrébb', behind: 'Lemaradva', stars: 'Star' },
@@ -509,18 +622,42 @@ const I18N = {
     failed: (l) => ` Sikertelen: ${l}.`,
     source: 'Forráskód a GitHubon',
     jsonHint: 'Automatizáláshoz (például egy Claude-rutinhoz):', jsonFeed: 'feed.json letöltése', jsonTasks: 'tasks.json letöltése', jsonDocs: 'Formátum',
+    tabs2: { growth: 'Növekedés', traffic: 'Látogatottság' },
+    growthTitle: 'Növekedés', growthHint: 'Starok és forkok időben, abból a dátumból visszaépítve, amelyet a GitHub minden starhoz és forkhoz eltárol. A visszavont starok nem számítanak bele.',
+    ranges: { m3: '3 hónap', y1: '1 év', all: 'Teljes idő' },
+    seriesStars: 'Starok', seriesForks: 'Forkok',
+    fastestTitle: 'Leggyorsabban növők', fastestHint: 'A repók sorrendje az elmúlt 30 nap, majd az elmúlt 90 nap új starjai alapján.',
+    growthCols: { name: 'Repó', d30: '30 nap', d90: '90 nap', total: 'Star', trend: 'Elmúlt 12 hónap' },
+    noGrowth: 'Az elmúlt 90 napban egyik repó sem kapott star-t.',
+    trafficTitle: 'Látogatottság', trafficHint: (since) => `A repók megtekintései és klónozásai. A GitHub csak az utolsó 14 napot őrzi meg; a Star-Tracker ${since} óta minden napot eltárol.`,
+    viewsChart: 'Napi megtekintések', clonesChart: 'Napi klónozások',
+    seriesViews: 'Megtekintés', seriesVisitors: 'Egyedi látogató', seriesClones: 'Klónozás', seriesCloners: 'Egyedi klónozó',
+    referrersTitle: 'Honnan érkeznek a látogatók (14 nap)', pathsTitle: 'Legnézettebb oldalak (14 nap)',
+    trafficRepos: 'Repónként',
+    trafficCols: { name: 'Repó', views: 'Megtekintés 14 n.', visitors: 'Látogató 14 n.', clones: 'Klón 14 n.', cloners: 'Klónozó 14 n.', total: 'Megtekintés a mérés óta' },
+    noTraffic: 'Még nincs látogatottsági adat. A következő ellenőrzés után jelenik meg.',
+    releasesTitle: 'Release letöltések', releasesHint: 'A release-ekhez csatolt fájlok letöltésszáma. A forráskód-archívumokat a GitHub nem számolja.',
+    relCols: { name: 'Repó', latest: 'Legutóbbi release', count: 'Release-ek', downloads: 'Letöltés' },
+    noReleases: 'Egyik repónak sincs még release-e.',
+    notableTitle: 'Kiemelt stargazerek', notableHint: (n) => `Akiknek legalább ${n} követőjük van a GitHubon, és staroltak valamelyik repót. A legtöbb követő elöl.`,
+    noNotable: 'Még egyik stargazernek sincs ennyi követője.',
+    followers: (n) => `${n.toLocaleString('hu')} követő`, reposCount: (n) => `${n} repó`, notableTag: 'kiemelt',
+    rss: 'RSS feed',
   },
 };
 const LANGS = Object.keys(I18N);
 let lang = localStorage.getItem('lang');
 if (!LANGS.includes(lang)) lang = (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2)).find((l) => LANGS.includes(l)) || 'en';
 let t = I18N[lang];
-let fmtDate, fmtTime, fmtFull, fmtDay, rtf;
+let fmtDate, fmtTime, fmtFull, fmtDay, fmtMonth, fmtShortDay, fmtNum, rtf;
 function setFormatters() {
   const loc = { en: 'en-GB', de: 'de-DE', hu: 'hu-HU' }[lang];
   fmtDate = new Intl.DateTimeFormat(loc, { year: 'numeric', month: 'long', day: 'numeric' });
   fmtDay = new Intl.DateTimeFormat(loc, { year: 'numeric', month: 'short', day: 'numeric' });
   fmtTime = new Intl.DateTimeFormat(loc, { hour: '2-digit', minute: '2-digit' });
+  fmtMonth = new Intl.DateTimeFormat(loc, { year: 'numeric', month: 'short' });
+  fmtShortDay = new Intl.DateTimeFormat(loc, { month: 'short', day: 'numeric' });
+  fmtNum = new Intl.NumberFormat(loc);
   fmtFull = new Intl.DateTimeFormat(loc, { dateStyle: 'medium', timeStyle: 'short' });
   rtf = new Intl.RelativeTimeFormat(lang, { numeric: 'auto' });
 }
@@ -564,15 +701,16 @@ function repoOptions(sel, value) {
   sel.value = value; sel.setAttribute('aria-label', t.filterRepo);
 }
 
-const jsonLinks = () => `<span class="json-links">${esc(t.jsonHint)} <a href="api/feed.json" download>${esc(t.jsonFeed)}</a><a href="api/tasks.json" download>${esc(t.jsonTasks)}</a><a href="https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md">${esc(t.jsonDocs)}</a></span>`;
+const jsonLinks = () => `<span class="json-links">${esc(t.jsonHint)} <a href="api/feed.json" download>${esc(t.jsonFeed)}</a> <a href="api/tasks.json" download>${esc(t.jsonTasks)}</a> <a href="https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md">${esc(t.jsonDocs)}</a> <a href="api/${lang === 'en' ? 'rss.xml' : `rss.${lang}.xml`}">${esc(t.rss)}</a></span>`;
 
 // ---------------------------------------------------------------- state
-let STATE, EVENTS, HISTORY, STARS = [], FORKS = [], TASKS = [];
-const TAB_IDS = ['overview', 'stars', 'forks', 'active', 'tasks'];
+let STATE, EVENTS, HISTORY, TRAFFIC = { repos: {} }, USERS = {}, STARS = [], FORKS = [], TASKS = [];
+const NOTABLE_MIN = 100; // keep in step with notableFollowers in config.json
+const TAB_IDS = ['overview', 'stars', 'forks', 'active', 'tasks', 'growth', 'traffic'];
 const ui = {
   tab: 'overview', types: new Set(FILTER_GROUPS.flatMap((g) => g[0])), repo: '', baseline: true, limit: 60,
   sort: ['stars', -1], q: '', starQ: '', starRepo: '', starLimit: 100, forkQ: '', forkRepo: '', forkSort: ['pushed', -1],
-  taskKind: 'all', taskRepo: '',
+  taskKind: 'all', taskRepo: '', range: 'y1', trafficSort: ['views', -1], trafficLimit: 15,
 };
 
 function derive() {
@@ -592,6 +730,8 @@ async function load() {
   const get = (f) => fetch(`data/${f}?t=${Date.now()}`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
   try {
     [STATE, EVENTS, HISTORY] = await Promise.all([get('state.json'), get('events.json'), get('history.json')]);
+    // optional files: older data folders do not have them
+    [TRAFFIC, USERS] = await Promise.all([get('traffic.json').catch(() => ({ repos: {} })), get('users.json').catch(() => ({}))]);
   } catch (e) {
     $('headline').textContent = t.noData; $('sub').textContent = t.noDataHint; $('checked').textContent = '';
     return;
@@ -618,7 +758,7 @@ function applyStatic() {
 function renderAll() {
   applyStatic();
   renderTabs(); renderHero(); renderTotals(); renderFilters(); renderFeed(); renderSide(); renderTable();
-  renderStars(); renderForkTable(); renderActive(); renderTasks();
+  renderStars(); renderForkTable(); renderActive(); renderTasks(); renderGrowth(); renderTraffic();
   $('footer').innerHTML = esc(t.footer(STATE.totals.repos, STATE.requests)) +
     (STATE.failures?.length ? esc(t.failed(STATE.failures.join(', '))) : '') +
     ` <a href="https://github.com/ZoliQua/Star-Tracker">${esc(t.source)}</a><br>` + jsonLinks();
@@ -632,9 +772,9 @@ function renderTabs() {
     stars: STATE.totals.stars, forks: STATE.totals.forks, active: STATE.totals.activeForks,
     tasks: STATE.totals.issues + STATE.totals.prs,
   };
-  const colors = { stars: 'var(--star)', forks: 'var(--fork)', active: 'var(--fork)', tasks: 'var(--pr)' };
+  const colors = { stars: 'var(--star)', forks: 'var(--fork)', active: 'var(--fork)', tasks: 'var(--pr)', growth: 'var(--star)', traffic: 'var(--pr)' };
   $('tabs').innerHTML = TAB_IDS.map((id) => `<button role="tab" id="t-${id}" aria-controls="p-${id}" data-tab="${id}"
-      style="${colors[id] ? `--c:${colors[id]}` : ''}">${esc(t.tabs[id])}${counts[id] != null ? `<span class="n">${counts[id]}</span>` : ''}</button>`).join('');
+      style="${colors[id] ? `--c:${colors[id]}` : ''}">${esc(t.tabs[id] || t.tabs2[id])}${counts[id] != null ? `<span class="n">${counts[id]}</span>` : ''}</button>`).join('');
 }
 function showTab(id, push = true) {
   ui.tab = id;
@@ -645,6 +785,8 @@ function showTab(id, push = true) {
   });
   if (push) history.replaceState(null, '', id === 'overview' ? location.pathname + location.search : '#' + id);
   if (id === 'overview') renderSky();
+  if (id === 'growth') renderGrowthChart();
+  if (id === 'traffic') renderTrafficCharts();
 }
 $('tabs').addEventListener('click', (e) => { const b = e.target.closest('[role=tab]'); if (b) { showTab(b.dataset.tab); window.scrollTo({ top: 0 }); } });
 $('tabs').addEventListener('keydown', (e) => {
@@ -811,7 +953,7 @@ function eventLine(e) {
     default: text = `${esc(e.type)}: ${repo}`;
   }
   return `<li>${icon(ic, c, t.types[e.type])}
-    <span class="ev-text">${text}${e.baseline ? `<span class="tag">${esc(t.history)}</span>` : ''}</span>
+    <span class="ev-text">${text}${e.notable ? `<span class="tag" style="color:var(--star);border-color:var(--star)">${esc(t.notableTag)} · ${esc(t.followers(e.notable))}</span>` : ''}${e.baseline ? `<span class="tag">${esc(t.history)}</span>` : ''}</span>
     <time class="ev-time" datetime="${esc(e.at)}" title="${fmtFull.format(new Date(e.at))}">${fmtTime.format(new Date(e.at))}</time></li>`;
 }
 
@@ -888,6 +1030,19 @@ $('repo-search').addEventListener('input', (e) => { ui.q = e.target.value.trim()
 function renderStars() {
   const byUser = {};
   for (const s of STARS) (byUser[s.login] ||= []).push(s.repo.name);
+  $('notable-hint').textContent = t.notableHint(NOTABLE_MIN);
+  const notable = Object.keys(byUser).filter((l) => l.toLowerCase() !== (STATE.owner || '').toLowerCase() && (USERS[l]?.followers ?? 0) >= NOTABLE_MIN)
+    .sort((a, b) => USERS[b].followers - USERS[a].followers);
+  $('notable').innerHTML = notable.length ? notable.map((login) => {
+    const u = USERS[login];
+    const meta = [u.name && u.name !== login ? u.name : '', u.company || ''].filter(Boolean).map(esc).join(', ');
+    return `<div class="person">${avatar(login, 96)}<div>
+      <div class="p-name">${user(login)}</div>
+      <div class="p-meta"><b>${esc(t.followers(u.followers))}</b>${meta ? ` · ${meta}` : ''} · ${esc(t.reposCount(u.public_repos))}</div>
+      ${u.bio ? `<div class="p-meta p-bio" title="${esc(u.bio)}">${esc(u.bio)}</div>` : ''}
+      <div class="p-repos">★ ${byUser[login].map((r) => `<a href="https://github.com/${esc(STATE.owner)}/${esc(r)}">${esc(r)}</a>`).join(', ')}</div>
+    </div></div>`;
+  }).join('') : `<p class="empty">${esc(t.noNotable)}</p>`;
   const fans = Object.entries(byUser).filter(([login, l]) => l.length > 1 && login.toLowerCase() !== (STATE.owner || '').toLowerCase()).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
   $('fans').innerHTML = fans.length
     ? fans.slice(0, 40).map(([login, list]) => `<a class="chip" href="https://github.com/${esc(login)}" title="${esc(list.join(', '))}">${avatar(login, 40)}${esc(login)} <b>${esc(t.fanCount(list.length))}</b></a>`).join('')
@@ -900,12 +1055,13 @@ function renderStarTable() {
   const q = ui.starQ;
   const list = STARS.filter((s) => (!ui.starRepo || s.repo.full_name === ui.starRepo) && (!q || s.login.toLowerCase().includes(q)));
   const C = t.starCols;
-  $('star-table').innerHTML = `<thead><tr><th>${esc(C.user)}</th><th class="l">${esc(C.repo)}</th><th>${esc(C.at)}</th></tr></thead><tbody>` +
+  $('star-table').innerHTML = `<thead><tr><th>${esc(C.user)}</th><th class="l">${esc(C.repo)}</th><th>${esc(C.followers)}</th><th>${esc(C.at)}</th></tr></thead><tbody>` +
     (list.length ? list.slice(0, ui.starLimit).map((s) => `<tr>
       <td><span class="who">${avatar(s.login)}${user(s.login)}</span></td>
       <td class="l"><a href="${esc(s.repo.url)}">${esc(s.repo.name)}</a></td>
+      <td class="${USERS[s.login]?.followers ? '' : 'zero'}">${USERS[s.login] ? fmtNum.format(USERS[s.login].followers) : '–'}</td>
       <td ${s.at ? `title="${fmtFull.format(new Date(s.at))}"` : ''}>${s.at ? fmtDay.format(new Date(s.at)) : '–'}</td></tr>`).join('')
-      : `<tr><td colspan="3" class="empty">${esc(t.emptyFilter)}</td></tr>`) + '</tbody>';
+      : `<tr><td colspan="4" class="empty">${esc(t.emptyFilter)}</td></tr>`) + '</tbody>';
   if (list.length > ui.starLimit) {
     $('star-table').insertAdjacentHTML('beforeend', `<caption style="caption-side:bottom;text-align:left"><button class="chip more" id="star-more">${esc(t.more(list.length - ui.starLimit))}</button></caption>`);
     $('star-more').onclick = () => { ui.starLimit += 200; renderStarTable(); };
@@ -963,11 +1119,213 @@ function renderTasks() {
   $('tasks').innerHTML = list.length ? list.map(taskItem).join('') : `<li class="empty" style="display:block">${esc(t.noTasks)}</li>`;
 }
 
+// ---------------------------------------------------------------- charts
+function niceMax(v) {
+  if (v <= 4) return Math.max(1, Math.ceil(v));
+  const p = 10 ** Math.floor(Math.log10(v)), n = v / p;
+  return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10) * p;
+}
+// series: [{ name, color, points: [[ms, value]], step, area }]; points sorted by time
+function lineChart(el, series, { xFmt, from, to } = {}) {
+  const W = el.clientWidth, H = el.clientHeight;
+  if (!W) return;
+  const L = 46, R = 14, T = 12, B = 28;
+  const xs = series.flatMap((s) => s.points.map((p) => p[0]));
+  const x0 = from ?? Math.min(...xs), x1 = to ?? Math.max(...xs);
+  const yMax = niceMax(Math.max(1, ...series.flatMap((s) => s.points.map((p) => p[1]))));
+  const X = (v) => L + ((v - x0) / Math.max(1, x1 - x0)) * (W - L - R);
+  const Y = (v) => T + (1 - v / yMax) * (H - T - B);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">`;
+  for (let i = 0; i <= 4; i++) {
+    const v = (yMax / 4) * i, y = Y(v);
+    svg += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="var(--line)" ${i ? 'stroke-dasharray="2 5"' : ''}/>` +
+      `<text class="axis" x="${L - 8}" y="${y + 4}" text-anchor="end">${fmtNum.format(Math.round(v * 10) / 10)}</text>`;
+  }
+  const ticks = Math.max(2, Math.min(6, Math.floor(W / 120)));
+  for (let i = 0; i <= ticks; i++) {
+    const v = x0 + ((x1 - x0) / ticks) * i;
+    svg += `<text class="axis" x="${X(v)}" y="${H - 6}" text-anchor="${i === 0 ? 'start' : i === ticks ? 'end' : 'middle'}">${esc(xFmt.format(new Date(v)))}</text>`;
+  }
+  const pathOf = (s) => s.points.map(([px, py], i) => {
+    const xx = X(px).toFixed(1), yy = Y(py).toFixed(1);
+    return i === 0 ? `M${xx},${yy}` : s.step ? `H${xx}V${yy}` : `L${xx},${yy}`;
+  }).join('');
+  for (const s of series) {
+    if (!s.points.length) continue;
+    const d = pathOf(s);
+    if (s.area) svg += `<path d="${d}V${Y(0)}H${X(s.points[0][0])}Z" fill="${s.color}" opacity=".12"/>`;
+    svg += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round"/>`;
+  }
+  svg += `<line class="cross" x1="0" x2="0" y1="${T}" y2="${H - B}" stroke="var(--muted)" opacity="0"/>`;
+  svg += series.map((s, i) => `<circle class="dot" data-i="${i}" r="4" fill="${s.color}" opacity="0"/>`).join('');
+  svg += `<rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/></svg><div class="tip"></div>`;
+  el.innerHTML = svg;
+  const tip = el.querySelector('.tip'), cross = el.querySelector('.cross'), dots = el.querySelectorAll('.dot');
+  const at = (s, v) => { let best = null; for (const p of s.points) { if (p[0] <= v) best = p; else break; } return best; };
+  const near = (s, v) => s.points.reduce((b, p) => (Math.abs(p[0] - v) < Math.abs(b[0] - v) ? p : b), s.points[0]);
+  el.querySelector('rect').addEventListener('mousemove', (ev) => {
+    const box = el.getBoundingClientRect();
+    let v = x0 + ((ev.clientX - box.left - L) / (W - L - R)) * (x1 - x0);
+    if (!series[0].step) v = near(series[0], v)[0];
+    const xx = X(v);
+    cross.setAttribute('x1', xx); cross.setAttribute('x2', xx); cross.setAttribute('opacity', '.5');
+    const vals = series.map((s) => (s.step ? at(s, v) : s.points.find((p) => p[0] === v)) || [v, 0]);
+    dots.forEach((d, i) => { d.setAttribute('cx', xx); d.setAttribute('cy', Y(vals[i][1])); d.setAttribute('opacity', 1); });
+    tip.innerHTML = `<b>${esc(fmtDay.format(new Date(v)))}</b>` + series.map((s, i) => `<br><i style="background:${s.color}"></i>${esc(s.name)}: ${fmtNum.format(vals[i][1])}`).join('');
+    tip.style.left = Math.min(Math.max(xx, 90), W - 90) + 'px'; tip.style.top = Y(Math.max(...vals.map((p) => p[1]))) + 'px'; tip.style.display = 'block';
+  });
+  el.querySelector('rect').addEventListener('mouseleave', () => { tip.style.display = 'none'; cross.setAttribute('opacity', 0); dots.forEach((d) => d.setAttribute('opacity', 0)); });
+}
+const chartKey = (series) => series.map((s) => `<span><i style="background:${s.color}"></i>${esc(s.name)}</span>`).join('');
+
+function sparkline(times, now) {
+  // cumulative stars sampled weekly over the last 52 weeks
+  const start = now - 364 * DAY, vals = [];
+  let i = 0, n = times.filter((x) => x < start).length;
+  const sorted = times.filter((x) => x >= start).sort((a, b) => a - b);
+  for (let w = 0; w <= 52; w++) {
+    const edge = start + w * 7 * DAY;
+    while (i < sorted.length && sorted[i] <= edge) { i++; }
+    vals.push(n + i);
+  }
+  const lo = vals[0], hi = Math.max(lo + 1, vals.at(-1));
+  const pts = vals.map((v, k) => `${(k / 52 * 130 + 1).toFixed(1)},${(26 - ((v - lo) / (hi - lo)) * 24).toFixed(1)}`).join(' ');
+  return `<svg class="spark" viewBox="0 0 132 28" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="var(--star)" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+}
+
+// ---------------------------------------------------------------- growth tab
+const RANGES = { m3: 91, y1: 365, all: null };
+function cumulative(times, from, to) {
+  const sorted = times.filter(Boolean).sort((a, b) => a - b);
+  let n = sorted.filter((x) => x < from).length;
+  const pts = [[from, n]];
+  for (const x of sorted) if (x >= from) pts.push([x, ++n]);
+  pts.push([to, n]);
+  return pts;
+}
+function renderGrowth() {
+  $('growth-range').innerHTML = Object.keys(RANGES).map((k) => `<button class="chip" data-r="${k}" aria-pressed="${ui.range === k}">${esc(t.ranges[k])}</button>`).join('');
+  $('growth-range').onclick = (e) => { const b = e.target.closest('.chip'); if (!b) return; ui.range = b.dataset.r; renderGrowth(); renderGrowthChart(); };
+  const now = +new Date(STATE.generatedAt);
+  const rows = Object.values(STATE.repos).map((r) => {
+    const times = Object.values(r.stargazers).filter(Boolean).map((x) => +new Date(x));
+    return { r, name: r.name.toLowerCase(), times, d30: times.filter((x) => x >= now - 30 * DAY).length, d90: times.filter((x) => x >= now - 90 * DAY).length, total: r.stars };
+  }).filter((x) => x.d90 > 0).sort((a, b) => b.d30 - a.d30 || b.d90 - a.d90 || b.total - a.total);
+  const C = t.growthCols;
+  $('growth-table').innerHTML = `<thead><tr><th>${esc(C.name)}</th><th>${esc(C.d30)}</th><th>${esc(C.d90)}</th><th>${esc(C.total)}</th><th>${esc(C.trend)}</th></tr></thead><tbody>` +
+    (rows.length ? rows.map((x) => `<tr><td><a href="${esc(x.r.url)}">${esc(x.r.name)}</a></td>
+      <td class="${x.d30 ? 'ahead' : 'zero'}">${x.d30 ? '+' + x.d30 : 0}</td><td class="${x.d90 ? '' : 'zero'}">+${x.d90}</td><td>${x.total}</td>
+      <td>${sparkline(x.times, now)}</td></tr>`).join('') : `<tr><td colspan="5" class="empty">${esc(t.noGrowth)}</td></tr>`) + '</tbody>';
+}
+function renderGrowthChart() {
+  if (!STATE || ui.tab !== 'growth') return;
+  const now = +new Date(STATE.generatedAt);
+  const starTimes = STARS.filter((s) => s.at).map((s) => +new Date(s.at));
+  const forkTimes = FORKS.map((x) => +new Date(x.f.created_at));
+  const days = RANGES[ui.range];
+  const from = days ? now - days * DAY : Math.min(...starTimes, ...forkTimes);
+  const series = [
+    { name: t.seriesStars, color: 'var(--star)', step: true, area: true, points: cumulative(starTimes, from, now) },
+    { name: t.seriesForks, color: 'var(--fork)', step: true, points: cumulative(forkTimes, from, now) },
+  ];
+  $('growth-key').innerHTML = chartKey(series);
+  lineChart($('growth-chart'), series, { xFmt: days && days < 200 ? fmtShortDay : fmtMonth, from, to: now });
+}
+
+// ---------------------------------------------------------------- traffic tab
+const dayMs = (d) => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10));
+function dailyTotals(kind) {
+  const sum = {};
+  for (const r of Object.values(TRAFFIC.repos)) for (const [d, [c, u]] of Object.entries(r[kind] || {})) {
+    const s = (sum[d] ||= [0, 0]); s[0] += c; s[1] += u;
+  }
+  // fill gaps with zero so the line does not jump over quiet days
+  // the day of the check is still incomplete at GitHub, so it is left out
+  const today = STATE.generatedAt.slice(0, 10);
+  const keys = Object.keys(sum).filter((d) => d < today).sort();
+  if (!keys.length) return [];
+  const out = [];
+  for (let x = dayMs(keys[0]); x <= dayMs(keys.at(-1)); x += DAY) {
+    const k = new Date(x).toISOString().slice(0, 10);
+    out.push([x, ...(sum[k] || [0, 0])]);
+  }
+  return out;
+}
+function trafficSince() {
+  const all = Object.values(TRAFFIC.repos).flatMap((r) => Object.keys(r.views || {}));
+  return all.length ? all.sort()[0] : null;
+}
+function renderTraffic() {
+  const since = trafficSince();
+  $('traffic-hint').textContent = since ? t.trafficHint(fmtDate.format(new Date(dayMs(since)))) : t.noTraffic;
+  const cutoff = new Date(+new Date(STATE.generatedAt) - 14 * DAY).toISOString().slice(0, 10);
+  const sum = (days = {}, recent = true) => Object.entries(days).filter(([d]) => !recent || d > cutoff).reduce((m, [, [c, u]]) => [m[0] + c, m[1] + u], [0, 0]);
+
+  // referrers and paths, summed over repos
+  const refs = {}, paths = [];
+  for (const [name, r] of Object.entries(TRAFFIC.repos)) {
+    for (const x of r.referrers || []) { const o = (refs[x.referrer] ||= [0, 0]); o[0] += x.count; o[1] += x.uniques; }
+    for (const p of r.paths || []) paths.push({ ...p, repo: name });
+  }
+  const refList = Object.entries(refs).sort((a, b) => b[1][0] - a[1][0]).slice(0, 10);
+  const refMax = refList[0]?.[1][0] || 1;
+  $('referrers').innerHTML = refList.length ? refList.map(([name, [c, u]]) => `<li><span>${esc(name)}</span><span class="num">${fmtNum.format(c)} · ${esc(t.seriesVisitors.toLowerCase())}: ${fmtNum.format(u)}</span><span class="bar" style="width:${(c / refMax) * 100}%"></span></li>`).join('') : `<li class="empty">${esc(t.noTraffic)}</li>`;
+  paths.sort((a, b) => b.count - a.count);
+  const top = paths.slice(0, 10), pMax = top[0]?.count || 1;
+  $('paths').innerHTML = top.length ? top.map((p) => `<li><span><a href="https://github.com${esc(p.path)}" title="${esc(p.title)}">${esc(p.path.replace(/^\/[^/]+\//, ''))}</a></span><span class="num">${fmtNum.format(p.count)}</span><span class="bar" style="--c:var(--pr);width:${(p.count / pMax) * 100}%"></span></li>`).join('') : `<li class="empty">${esc(t.noTraffic)}</li>`;
+
+  // per repo table
+  const C = t.trafficCols;
+  const cols = [['name', C.name, 1], ['views', C.views, -1], ['visitors', C.visitors, -1], ['clones', C.clones, -1], ['cloners', C.cloners, -1], ['total', C.total, -1]];
+  const rows = Object.entries(TRAFFIC.repos).map(([full, r]) => {
+    const [views, visitors] = sum(r.views), [clones, cloners] = sum(r.clones);
+    return { full, name: short(full).toLowerCase(), label: short(full), views, visitors, clones, cloners, total: sum(r.views, false)[0] };
+  }).filter((x) => x.views || x.clones || x.total);
+  rows.sort((a, b) => cmp(ui.trafficSort[0], ui.trafficSort[1])(a, b) || b.views - a.views);
+  const num = (n) => `<td class="${n ? '' : 'zero'}">${fmtNum.format(n)}</td>`;
+  $('traffic-table').innerHTML = sortHead(cols, ui.trafficSort, 'traffic') + '<tbody>' + (rows.length ? rows.slice(0, ui.trafficLimit).map((x) => `<tr>
+      <td><a href="https://github.com/${esc(x.full)}/graphs/traffic">${esc(x.label)}</a></td>${num(x.views)}${num(x.visitors)}${num(x.clones)}${num(x.cloners)}${num(x.total)}</tr>`).join('')
+    : `<tr><td colspan="6" class="empty">${esc(t.noTraffic)}</td></tr>`) + '</tbody>';
+  if (rows.length > ui.trafficLimit) {
+    $('traffic-table').insertAdjacentHTML('beforeend', `<caption style="caption-side:bottom;text-align:left"><button class="chip more" id="traffic-more">${esc(t.more(rows.length - ui.trafficLimit))}</button></caption>`);
+    $('traffic-more').onclick = () => { ui.trafficLimit = Infinity; renderTraffic(); };
+  }
+  bindSort('traffic-table', cols, () => ui.trafficSort, (v) => (ui.trafficSort = v), renderTraffic);
+
+  // releases
+  const rel = Object.values(STATE.repos).filter((r) => r.releases?.length).sort((a, b) => (b.downloads || 0) - (a.downloads || 0) || b.releases[0].published_at.localeCompare(a.releases[0].published_at));
+  const R = t.relCols;
+  $('release-table').innerHTML = `<thead><tr><th>${esc(R.name)}</th><th class="l">${esc(R.latest)}</th><th>${esc(R.count)}</th><th>${esc(R.downloads)}</th></tr></thead><tbody>` +
+    (rel.length ? rel.map((r) => {
+      const l = r.releases[0];
+      const assets = r.releases.flatMap((x) => x.assets).filter((a) => a.downloads).sort((a, b) => b.downloads - a.downloads).slice(0, 3);
+      return `<tr><td><a href="${esc(r.url)}/releases">${esc(r.name)}</a>${assets.length ? `<span class="desc">${assets.map((a) => `${esc(a.name)}: ${fmtNum.format(a.downloads)}`).join(', ')}</span>` : ''}</td>
+        <td class="l"><a href="${esc(l.url)}">${esc(l.tag)}</a> <span class="muted">${l.published_at ? esc(fmtDay.format(new Date(l.published_at))) : ''}</span></td>
+        <td>${r.releases.length}</td><td class="${r.downloads ? '' : 'zero'}">${fmtNum.format(r.downloads || 0)}</td></tr>`;
+    }).join('') : `<tr><td colspan="4" class="empty">${esc(t.noReleases)}</td></tr>`) + '</tbody>';
+}
+function renderTrafficCharts() {
+  if (!STATE || ui.tab !== 'traffic') return;
+  for (const [kind, el, key, names, colors] of [
+    ['views', 'views-chart', 'views-key', [t.seriesViews, t.seriesVisitors], ['var(--star)', 'var(--pr)']],
+    ['clones', 'clones-chart', 'clones-key', [t.seriesClones, t.seriesCloners], ['var(--fork)', 'var(--issue)']],
+  ]) {
+    const d = dailyTotals(kind);
+    if (!d.length) { $(el).innerHTML = `<p class="empty">${esc(t.noTraffic)}</p>`; $(key).innerHTML = ''; continue; }
+    const series = names.map((name, i) => ({ name, color: colors[i], area: i === 0, points: d.map((p) => [p[0], p[i + 1]]) }));
+    $(key).innerHTML = chartKey(series);
+    lineChart($(el), series, { xFmt: fmtShortDay });
+  }
+}
+
 addEventListener('hashchange', () => {
   const id = location.hash.slice(1) || 'overview';
   if (STATE && TAB_IDS.includes(id) && id !== ui.tab) showTab(id, false);
 });
-let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => ui.tab === 'overview' && renderSky(), 150); });
+let rz; addEventListener('resize', () => {
+  clearTimeout(rz);
+  rz = setTimeout(() => ({ overview: renderSky, growth: renderGrowthChart, traffic: renderTrafficCharts }[ui.tab]?.()), 150);
+});
 load();
 </script>
 </body>

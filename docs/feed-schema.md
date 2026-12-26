@@ -6,6 +6,7 @@ A machine-readable view of the change log, meant for automations such as a sched
 |---|---|---|
 | `api/feed.json` | https://zoliqua.github.io/Star-Tracker/api/feed.json | Everything below in one file. |
 | `api/tasks.json` | https://zoliqua.github.io/Star-Tracker/api/tasks.json | Only the open pull requests and issues. |
+| `api/rss.xml` (`rss.de.xml`, `rss.hu.xml`) | https://zoliqua.github.io/Star-Tracker/api/rss.xml | The last 60 changes as RSS 2.0; `guid` is the event `id`. |
 
 Both are plain JSON, pretty-printed, UTF-8, no authentication. The raw files are also in the repository (`https://raw.githubusercontent.com/ZoliQua/Star-Tracker/main/api/feed.json`).
 
@@ -36,6 +37,9 @@ curl -s https://zoliqua.github.io/Star-Tracker/api/feed.json | jq '.attention'
 | `attention` | Attention[] | Items that probably need action. |
 | `open_tasks` | Task[] | All open pull requests and issues, newest first. |
 | `active_forks` | Fork[] | Forks with commits that are not on the source's default branch, latest push first. |
+| `traffic_14d` | object | `views`, `clones` (sums over all repositories) and `repos[]`: `repo`, `views_14d`, `unique_visitors_14d`, `clones_14d`, `unique_cloners_14d`, `top_referrers[]` (`referrer`, `count`, `uniques`). Most viewed first. |
+| `release_downloads` | object | `total` and `repos[]`: `repo`, `total_downloads`, `releases` (count), `latest` (`tag`, `published_at`, `url`, `downloads`). |
+| `notable_stargazers` | object | `min_followers` and `users[]`: `login`, `url`, `name`, `company`, `followers`, `public_repos`, `type`, `repos[]` (`repo`, `starred_at`). Most followed first. |
 
 ## Event
 
@@ -48,6 +52,7 @@ curl -s https://zoliqua.github.io/Star-Tracker/api/feed.json | jq '.attention'
 | `detected_at` | ISO time | The check that found it. |
 | `actor` | string \| null | GitHub login who did it. |
 | `title`, `number`, `url` | | Issue/PR title and number, or fork name; link. |
+| `notable` | number | Only on a `star` by a notable stargazer: their follower count. |
 | `ahead_by`, `behind_by`, `new_commits`, `commits[]` | | Only for `fork_progress`. `commits[]`: `sha`, `message`, `author`, `date`, `url`. |
 
 ## Task

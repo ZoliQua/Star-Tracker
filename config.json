@@ -5,5 +5,8 @@
   "includeArchived": true,
   "exclude": [],
   "maxEvents": 5000,
-  "maxHistory": 1500
+  "maxHistory": 1500,
+  "traffic": true,
+  "notableFollowers": 100,
+  "notifyLang": "hu"
 }

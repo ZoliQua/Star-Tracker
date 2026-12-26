@@ -5,12 +5,15 @@
 //   GITHUB_TOKEN=... node scripts/check.mjs
 //
 // Writes data/state.json (latest snapshot), data/events.json (change log,
-// newest first) and data/history.json (totals over time).
+// newest first), data/history.json (totals over time), data/traffic.json
+// (daily views and clones, kept beyond GitHub's 14 days) and data/users.json
+// (public profiles of stargazers, for the notable list).
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { writeFeed } from './feed.mjs';
+import { TEXT, eventText, eventUrl } from './text.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -156,6 +159,37 @@ async function forkProgress(repo, fork, prev) {
   return info;
 }
 
+async function releases(repo) {
+  const list = await paginate(`/repos/${repo.full_name}/releases`, { allow404: true });
+  const out = list.filter((r) => !r.draft).map((r) => ({
+    tag: r.tag_name,
+    name: r.name || r.tag_name,
+    published_at: r.published_at,
+    url: r.html_url,
+    prerelease: r.prerelease,
+    downloads: r.assets.reduce((n, a) => n + a.download_count, 0),
+    assets: r.assets.map((a) => ({ name: a.name, downloads: a.download_count })),
+  }));
+  out.sort((a, b) => (b.published_at || '').localeCompare(a.published_at || ''));
+  return out;
+}
+
+// Traffic needs push access (the owner's token). GitHub keeps only 14 days, so
+// every check merges the days it sees into data/traffic.json.
+async function traffic(repo) {
+  const base = `/repos/${repo.full_name}/traffic`;
+  const [views, clones, referrers, paths] = await Promise.all([
+    gh(`${base}/views`), gh(`${base}/clones`), gh(`${base}/popular/referrers`), gh(`${base}/popular/paths`),
+  ]);
+  const days = (list) => Object.fromEntries(list.map((d) => [d.timestamp.slice(0, 10), [d.count, d.uniques]]));
+  return {
+    views: days(views.data.views),
+    clones: days(clones.data.clones),
+    referrers: referrers.data.map((r) => ({ referrer: r.referrer, count: r.count, uniques: r.uniques })),
+    paths: paths.data.slice(0, 10).map((p) => ({ path: p.path, title: p.title, count: p.count, uniques: p.uniques })),
+  };
+}
+
 async function snapshotRepo(repo, prev) {
   let starError = null;
   const [stargazers, forks, issuesAndPrs, pulls] = await Promise.all([
@@ -208,6 +242,7 @@ async function snapshotRepo(repo, prev) {
     archived: repo.archived,
     pushed_at: repo.pushed_at,
     default_branch: repo.default_branch,
+    created_at: repo.created_at,
     stars: starOk ? stargazers.length : repo.stargazers_count,
     stargazers: starMap,
     starError: starError ? String(starError.message).slice(0, 160) : undefined,
@@ -283,6 +318,20 @@ const repos = await listRepos();
 console.log(`Checking ${repos.length} repos…`);
 
 const state = { generatedAt: now, owner: config.owner, repos: {} };
+const trafficData = await readJson('traffic.json', { repos: {} });
+const users = await readJson('users.json', {});
+const trafficFailures = [];
+
+function mergeTraffic(store, name, fresh) {
+  const old = store.repos[name] || { views: {}, clones: {} };
+  // A day inside GitHub's window may still grow (today), so the fresh value wins.
+  store.repos[name] = {
+    views: { ...old.views, ...fresh.views },
+    clones: { ...old.clones, ...fresh.clones },
+    referrers: fresh.referrers,
+    paths: fresh.paths,
+  };
+}
 const newEvents = [];
 const failures = [];
 const starFailures = [];
@@ -291,6 +340,19 @@ for (const repo of repos) {
   try {
     const prev = prevState.repos[repo.full_name];
     const cur = await snapshotRepo(repo, prev);
+    cur.releases = await releases(repo).catch((err) => {
+      console.warn(`  ! ${repo.full_name}: releases unavailable (${err.message})`);
+      return prev?.releases ?? [];
+    });
+    cur.downloads = cur.releases.reduce((n, r) => n + r.downloads, 0);
+    if (config.traffic !== false) {
+      try {
+        mergeTraffic(trafficData, repo.full_name, await traffic(repo));
+      } catch (err) {
+        trafficFailures.push(repo.full_name);
+        console.warn(`  ! ${repo.full_name}: traffic unavailable (${err.message.slice(0, 80)})`);
+      }
+    }
     state.repos[repo.full_name] = cur;
     if (cur.starError) {
       starFailures.push(repo.full_name);
@@ -313,6 +375,29 @@ for (const name of Object.keys(prevState.repos)) {
 }
 
 await markMerged(newEvents);
+
+// Public profiles of stargazers, refreshed monthly, for the notable list.
+const PROFILE_TTL = 30 * 864e5;
+const logins = new Set(Object.values(state.repos).flatMap((r) => Object.keys(r.stargazers)));
+let fetchedProfiles = 0;
+for (const login of logins) {
+  const u = users[login];
+  if (u && Date.now() - new Date(u.fetched_at) < PROFILE_TTL) continue;
+  if (fetchedProfiles >= (config.maxProfileFetches ?? 400)) break;
+  fetchedProfiles++;
+  const r = await gh(`/users/${encodeURIComponent(login)}`, { allow404: true }).catch(() => null);
+  if (!r) continue;
+  const d = r.data;
+  users[login] = {
+    name: d.name, company: d.company, bio: d.bio ? d.bio.slice(0, 160) : null, blog: d.blog || null,
+    type: d.type, followers: d.followers, public_repos: d.public_repos, created_at: d.created_at, fetched_at: now,
+  };
+}
+for (const login of Object.keys(users)) if (!logins.has(login)) delete users[login];
+const notableMin = config.notableFollowers ?? 100;
+for (const e of newEvents) {
+  if (e.type === 'star' && (users[e.actor]?.followers ?? 0) >= notableMin) e.notable = users[e.actor].followers;
+}
 newEvents.sort((a, b) => b.at.localeCompare(a.at));
 
 const totals = { repos: 0, stars: 0, forks: 0, issues: 0, prs: 0, activeForks: 0 };
@@ -325,12 +410,15 @@ for (const r of Object.values(state.repos)) {
   totals.issues += Object.keys(r.issues).length;
   totals.prs += Object.keys(r.prs).length;
   totals.activeForks += forks.filter((f) => f.ahead_by > 0).length;
-  perRepo[r.name] = [r.stars, forks.length];
+  perRepo[r.name] = [r.stars, forks.length, r.downloads || 0];
 }
 state.totals = totals;
 state.failures = failures;
 state.starFailures = starFailures;
 state.requests = requests;
+state.trafficFailures = trafficFailures;
+state.downloads = Object.values(state.repos).reduce((n, r) => n + (r.downloads || 0), 0);
+trafficData.updatedAt = now;
 history.push({ at: now, ...totals, perRepo });
 
 const events = [...newEvents, ...prevEvents].slice(0, config.maxEvents);
@@ -339,12 +427,27 @@ await mkdir(DATA, { recursive: true });
 await writeFile(join(DATA, 'state.json'), JSON.stringify(state));
 await writeFile(join(DATA, 'events.json'), JSON.stringify(events));
 await writeFile(join(DATA, 'history.json'), JSON.stringify(history.slice(-config.maxHistory)));
-await writeFeed(state, events, now);
+if (config.traffic !== false) await writeFile(join(DATA, 'traffic.json'), JSON.stringify(trafficData));
+await writeFile(join(DATA, 'users.json'), JSON.stringify(users));
+await writeFeed(state, events, now, { users, traffic: trafficData, notableMin });
 
 const fresh = newEvents.filter((e) => !e.baseline);
 const counts = fresh.reduce((m, e) => ((m[e.type] = (m[e.type] || 0) + 1), m), {});
 console.log(`Done: ${totals.repos} repos, ${totals.stars} stars, ${totals.forks} forks, ${requests} API calls.`);
 console.log(`New events: ${fresh.length}`, counts, newEvents.length - fresh.length ? `(+${newEvents.length - fresh.length} baseline)` : '');
+
+// Digest for the notification step of the workflow (posted as an issue comment).
+if (process.env.NOTIFY_FILE && fresh.length) {
+  const lang = config.notifyLang || 'hu';
+  const T = TEXT[lang] || TEXT.en;
+  const order = ['pr_opened', 'issue_opened', 'fork_progress', 'star', 'fork', 'pr_merged', 'pr_closed', 'issue_closed', 'unstar', 'fork_deleted', 'repo_removed'];
+  const sorted = fresh.slice().sort((a, b) => (b.notable ? 1 : 0) - (a.notable ? 1 : 0) || order.indexOf(a.type) - order.indexOf(b.type));
+  const lines = [`### ${T.digestTitle(fresh.length)} · ${now.slice(0, 16).replace('T', ' ')} UTC`, ''];
+  for (const e of sorted.slice(0, 60)) lines.push(`- ${e.notable ? '⭐ ' : ''}[${eventText(e, lang).replace(/([[\]])/g, '\\$1')}](${eventUrl(e)})`);
+  if (sorted.length > 60) lines.push(`- … +${sorted.length - 60}`);
+  lines.push('', `[${T.dashboard}](https://zoliqua.github.io/Star-Tracker/) · [RSS](https://zoliqua.github.io/Star-Tracker/api/rss.${lang === 'en' ? '' : lang + '.'}xml)`);
+  await writeFile(process.env.NOTIFY_FILE, lines.join('\n') + '\n');
+}
 
 // Summary for the GitHub Actions run page.
 if (process.env.GITHUB_STEP_SUMMARY) {

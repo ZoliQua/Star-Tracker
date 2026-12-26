@@ -12,6 +12,7 @@ on:
 permissions:
   contents: write
   pages: write
+  issues: write
   id-token: write
 
 concurrency:
@@ -37,6 +38,7 @@ jobs:
           # GH_PAT is required: GITHUB_TOKEN can only read this repo, not the stargazers of the others.
           GH_PAT: ${{ secrets.GH_PAT }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NOTIFY_FILE: ${{ runner.temp }}/notify.md
         run: node scripts/check.mjs
 
       - name: Commit data
@@ -48,6 +50,24 @@ jobs:
           git add data api
           git diff --cached --quiet || git commit -m "data: check $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+
+      - name: Notify (comment on the digest issue)
+        # Posted by github-actions[bot], so GitHub notifies the owner (by e-mail and in the app).
+        if: always() && github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOTIFY_FILE: ${{ runner.temp }}/notify.md
+        run: |
+          [ -s "$NOTIFY_FILE" ] || { echo "Nothing new, no notification."; exit 0; }
+          gh label create star-tracker-digest --color f5c451 --description "Star-Tracker notifications" --force
+          n=$(gh issue list --label star-tracker-digest --state open --limit 1 --json number -q '.[0].number')
+          if [ -z "$n" ]; then
+            owner=$(jq -r .owner config.json)
+            url=$(gh issue create --label star-tracker-digest --title "Star-Tracker notifications" \
+              --body "@$owner every check that finds something new adds a comment here, so GitHub notifies you. Unsubscribe from this issue to stop the notifications; close it and a new one is opened on the next change.")
+            n=${url##*/}
+          fi
+          gh issue comment "$n" --body-file "$NOTIFY_FILE"
 
       - uses: actions/configure-pages@v5
         if: always()
