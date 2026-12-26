@@ -1,6 +1,6 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-26T20:39:07.757Z",
+  "generated_at": "2026-12-26T23:18:38.747Z",
   "next_check_at": "2026-12-27T05:00:00.000Z",
   "owner": "ZoliQua",
   "dashboard": "https://zoliqua.github.io/Star-Tracker/",
@@ -12,37 +12,1319 @@
   },
   "totals": {
     "repos": 77,
-    "stars": 199,
+    "stars": 200,
     "forks": 62,
     "active_forks": 8,
-    "open_issues": 17,
-    "open_pull_requests": 8
+    "open_issues": 16,
+    "open_pull_requests": 7
+  },
+  "traffic_14d": {
+    "views": 1339,
+    "clones": 9338,
+    "repos": [
+      {
+        "repo": "ZoliQua/React-Advanced-Odontogram",
+        "views_14d": 425,
+        "unique_visitors_14d": 222,
+        "clones_14d": 493,
+        "unique_cloners_14d": 294,
+        "top_referrers": [
+          {
+            "referrer": "Google",
+            "count": 112,
+            "uniques": 77
+          },
+          {
+            "referrer": "github.com",
+            "count": 75,
+            "uniques": 42
+          },
+          {
+            "referrer": "chatgpt.com",
+            "count": 18,
+            "uniques": 9
+          },
+          {
+            "referrer": "zoliqua.github.io",
+            "count": 3,
+            "uniques": 2
+          },
+          {
+            "referrer": "Bing",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Dental-CBCT-Viewer",
+        "views_14d": 357,
+        "unique_visitors_14d": 172,
+        "clones_14d": 563,
+        "unique_cloners_14d": 191,
+        "top_referrers": [
+          {
+            "referrer": "Google",
+            "count": 82,
+            "uniques": 58
+          },
+          {
+            "referrer": "github.com",
+            "count": 40,
+            "uniques": 24
+          },
+          {
+            "referrer": "chatgpt.com",
+            "count": 14,
+            "uniques": 6
+          },
+          {
+            "referrer": "DuckDuckGo",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "qwant.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Dental-CAD-Designer",
+        "views_14d": 345,
+        "unique_visitors_14d": 146,
+        "clones_14d": 2222,
+        "unique_cloners_14d": 229,
+        "top_referrers": [
+          {
+            "referrer": "Google",
+            "count": 71,
+            "uniques": 49
+          },
+          {
+            "referrer": "github.com",
+            "count": 40,
+            "uniques": 30
+          },
+          {
+            "referrer": "chatgpt.com",
+            "count": 10,
+            "uniques": 7
+          },
+          {
+            "referrer": "Bing",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "referrer": "chatglm.cn",
+            "count": 2,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Prehistorik-2-Reboot",
+        "views_14d": 27,
+        "unique_visitors_14d": 12,
+        "clones_14d": 226,
+        "unique_cloners_14d": 106,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 11,
+            "uniques": 4
+          },
+          {
+            "referrer": "macsourceports.com",
+            "count": 4,
+            "uniques": 4
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Angular-Advanced-Odontogram",
+        "views_14d": 25,
+        "unique_visitors_14d": 20,
+        "clones_14d": 35,
+        "unique_cloners_14d": 28,
+        "top_referrers": [
+          {
+            "referrer": "Google",
+            "count": 11,
+            "uniques": 10
+          },
+          {
+            "referrer": "zoliqua.github.io",
+            "count": 3,
+            "uniques": 3
+          },
+          {
+            "referrer": "DuckDuckGo",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/R-Odontogram",
+        "views_14d": 23,
+        "unique_visitors_14d": 16,
+        "clones_14d": 444,
+        "unique_cloners_14d": 173,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 19,
+            "uniques": 12
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Venn-Diagram-Lab",
+        "views_14d": 17,
+        "unique_visitors_14d": 15,
+        "clones_14d": 54,
+        "unique_cloners_14d": 33,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 3,
+            "uniques": 3
+          },
+          {
+            "referrer": "Google",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "referrer": "Baidu",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "Bing",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "DuckDuckGo",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Praxisterkep",
+        "views_14d": 14,
+        "unique_visitors_14d": 11,
+        "clones_14d": 80,
+        "unique_cloners_14d": 44,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 4,
+            "uniques": 4
+          },
+          {
+            "referrer": "praxisterkep.hu",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/cornerstone3D",
+        "views_14d": 13,
+        "unique_visitors_14d": 5,
+        "clones_14d": 227,
+        "unique_cloners_14d": 72,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 4,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Saecula-Strategy-Game",
+        "views_14d": 10,
+        "unique_visitors_14d": 7,
+        "clones_14d": 202,
+        "unique_cloners_14d": 101,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 7,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Reversi-Game",
+        "views_14d": 7,
+        "unique_visitors_14d": 2,
+        "clones_14d": 68,
+        "unique_cloners_14d": 37,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 5,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Arcade-Game-Center",
+        "views_14d": 6,
+        "unique_visitors_14d": 6,
+        "clones_14d": 200,
+        "unique_cloners_14d": 84,
+        "top_referrers": [
+          {
+            "referrer": "Google",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/atomic-war-simulation",
+        "views_14d": 6,
+        "unique_visitors_14d": 5,
+        "clones_14d": 142,
+        "unique_cloners_14d": 80,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Star-Tracker",
+        "views_14d": 6,
+        "unique_visitors_14d": 3,
+        "clones_14d": 220,
+        "unique_cloners_14d": 92,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 4,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/dentalpin",
+        "views_14d": 5,
+        "unique_visitors_14d": 4,
+        "clones_14d": 1896,
+        "unique_cloners_14d": 116,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 3,
+            "uniques": 3
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/DentalQuoteCreator",
+        "views_14d": 5,
+        "unique_visitors_14d": 4,
+        "clones_14d": 30,
+        "unique_cloners_14d": 21,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/python-home-kezdo",
+        "views_14d": 5,
+        "unique_visitors_14d": 4,
+        "clones_14d": 13,
+        "unique_cloners_14d": 4,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Solitaire-Game",
+        "views_14d": 5,
+        "unique_visitors_14d": 2,
+        "clones_14d": 116,
+        "unique_cloners_14d": 59,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Checkers-Game",
+        "views_14d": 4,
+        "unique_visitors_14d": 2,
+        "clones_14d": 105,
+        "unique_cloners_14d": 62,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 4,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/LibreDental",
+        "views_14d": 4,
+        "unique_visitors_14d": 4,
+        "clones_14d": 41,
+        "unique_cloners_14d": 17,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "referrer": "search.brave.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Nonogram-Game",
+        "views_14d": 4,
+        "unique_visitors_14d": 1,
+        "clones_14d": 110,
+        "unique_cloners_14d": 59,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Orthologs-Databases",
+        "views_14d": 4,
+        "unique_visitors_14d": 4,
+        "clones_14d": 9,
+        "unique_cloners_14d": 8,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Minesweeper-Game",
+        "views_14d": 2,
+        "unique_visitors_14d": 2,
+        "clones_14d": 127,
+        "unique_cloners_14d": 58,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Ortholog-Finder-Tool",
+        "views_14d": 2,
+        "unique_visitors_14d": 2,
+        "clones_14d": 14,
+        "unique_cloners_14d": 12,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Ortholog-Finder-Tool-Draft",
+        "views_14d": 2,
+        "unique_visitors_14d": 2,
+        "clones_14d": 7,
+        "unique_cloners_14d": 6,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Orthologs-Python",
+        "views_14d": 2,
+        "unique_visitors_14d": 2,
+        "clones_14d": 7,
+        "unique_cloners_14d": 6,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Pac-Man-Game",
+        "views_14d": 2,
+        "unique_visitors_14d": 2,
+        "clones_14d": 75,
+        "unique_cloners_14d": 45,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Tic-Tac-Toe-Game",
+        "views_14d": 2,
+        "unique_visitors_14d": 2,
+        "clones_14d": 78,
+        "unique_cloners_14d": 46,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Z-MarkDowner",
+        "views_14d": 2,
+        "unique_visitors_14d": 1,
+        "clones_14d": 12,
+        "unique_cloners_14d": 10,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/2048-Game",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 85,
+        "unique_cloners_14d": 48,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Magyar-Vizugy",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 6,
+        "unique_cloners_14d": 5,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/makethemd",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 2,
+        "unique_cloners_14d": 2,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Tetris-Game",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 94,
+        "unique_cloners_14d": 51,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Texas-Holdem-Game",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 129,
+        "unique_cloners_14d": 63,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Ulti-Game",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 77,
+        "unique_cloners_14d": 46,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Venn-Diagram-Venn7-Repo",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 3,
+        "unique_cloners_14d": 2,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/vennDiagramLab",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 8,
+        "unique_cloners_14d": 6,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/AI-PaperPilot",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 3,
+        "unique_cloners_14d": 3,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/bioinfo_verseny_2021",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 12,
+        "unique_cloners_14d": 8,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/blues",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 2,
+        "unique_cloners_14d": 2,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Breakout-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 99,
+        "unique_cloners_14d": 52,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Connect-Four-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 100,
+        "unique_cloners_14d": 49,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Conserved_Core_GO_Tool_Viewer",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 12,
+        "unique_cloners_14d": 9,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Coursera_GettingAndCleaningData",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 9,
+        "unique_cloners_14d": 6,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Coursera_RepDataPeer1",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 1,
+        "unique_cloners_14d": 1,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Coursera_RepDataPeer2",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 1,
+        "unique_cloners_14d": 1,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Crucix",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 2,
+        "unique_cloners_14d": 2,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Dental-App-Fork-1",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 3,
+        "unique_cloners_14d": 3,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/DQ-Dental-Notes",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 2,
+        "unique_cloners_14d": 2,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/DQ-Dental-Techniq",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 13,
+        "unique_cloners_14d": 10,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/goatools",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 6,
+        "unique_cloners_14d": 6,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Gomoku-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 99,
+        "unique_cloners_14d": 55,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/gr8r-studio",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 1,
+        "unique_cloners_14d": 1,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Invoicing",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 8,
+        "unique_cloners_14d": 6,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 18,
+        "unique_cloners_14d": 15,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Mahjong-Solitaire-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 95,
+        "unique_cloners_14d": 42,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/metacritic_scrap",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 1,
+        "unique_cloners_14d": 1,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Mulea",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 2,
+        "unique_cloners_14d": 1,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Nut-Sort-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 95,
+        "unique_cloners_14d": 52,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/obscura",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 1,
+        "unique_cloners_14d": 1,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Ortholog-Finder-Tool-GO",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 8,
+        "unique_cloners_14d": 6,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Ortholog-Finder-Tool-v3",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 7,
+        "unique_cloners_14d": 6,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Orthologs-Database-Handlers",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 13,
+        "unique_cloners_14d": 11,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/rea",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 2,
+        "unique_cloners_14d": 2,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/research",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 3,
+        "unique_cloners_14d": 3,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/SlicerAutomatedDentalTools",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 15,
+        "unique_cloners_14d": 13,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Snake-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 79,
+        "unique_cloners_14d": 45,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Snapszer-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 98,
+        "unique_cloners_14d": 57,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Space-Invaders-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 89,
+        "unique_cloners_14d": 49,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Sudoku-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 122,
+        "unique_cloners_14d": 67,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/ToothGroupNetwork",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 2,
+        "unique_cloners_14d": 2,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Vue-Advanced-Odontogram-legacy",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 1,
+        "unique_cloners_14d": 1,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Word-Guess-Game",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 86,
+        "unique_cloners_14d": 38,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/ZoliQua",
+        "views_14d": 0,
+        "unique_visitors_14d": 0,
+        "clones_14d": 8,
+        "unique_cloners_14d": 8,
+        "top_referrers": []
+      }
+    ]
+  },
+  "release_downloads": {
+    "total": 2,
+    "repos": [
+      {
+        "repo": "ZoliQua/Z-MarkDowner",
+        "total_downloads": 2,
+        "releases": 1,
+        "latest": {
+          "tag": "v2.2.0",
+          "published_at": "2026-10-31T07:58:22Z",
+          "url": "https://github.com/ZoliQua/Z-MarkDowner/releases/tag/v2.2.0",
+          "downloads": 2
+        }
+      },
+      {
+        "repo": "ZoliQua/Angular-Advanced-Odontogram",
+        "total_downloads": 0,
+        "releases": 5,
+        "latest": {
+          "tag": "v2.9.0",
+          "published_at": "2026-11-23T09:56:45Z",
+          "url": "https://github.com/ZoliQua/Angular-Advanced-Odontogram/releases/tag/v2.9.0",
+          "downloads": 0
+        }
+      },
+      {
+        "repo": "ZoliQua/Dental-CBCT-Viewer",
+        "total_downloads": 0,
+        "releases": 5,
+        "latest": {
+          "tag": "v1.5.0",
+          "published_at": "2026-11-23T21:51:21Z",
+          "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/releases/tag/v1.5.0",
+          "downloads": 0
+        }
+      },
+      {
+        "repo": "ZoliQua/DentalQuoteCreator",
+        "total_downloads": 0,
+        "releases": 2,
+        "latest": {
+          "tag": "v1.1.0",
+          "published_at": "2026-03-08T22:19:39Z",
+          "url": "https://github.com/ZoliQua/DentalQuoteCreator/releases/tag/v1.1.0",
+          "downloads": 0
+        }
+      },
+      {
+        "repo": "ZoliQua/Praxisterkep",
+        "total_downloads": 0,
+        "releases": 18,
+        "latest": {
+          "tag": "v1.60.4",
+          "published_at": "2026-12-16T11:54:22Z",
+          "url": "https://github.com/ZoliQua/Praxisterkep/releases/tag/v1.60.4",
+          "downloads": 0
+        }
+      },
+      {
+        "repo": "ZoliQua/React-Advanced-Odontogram",
+        "total_downloads": 0,
+        "releases": 18,
+        "latest": {
+          "tag": "v2.9.0",
+          "published_at": "2026-11-23T06:15:26Z",
+          "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/releases/tag/v2.9.0",
+          "downloads": 0
+        }
+      },
+      {
+        "repo": "ZoliQua/Saecula-Strategy-Game",
+        "total_downloads": 0,
+        "releases": 6,
+        "latest": {
+          "tag": "v0.9.2",
+          "published_at": "2026-11-08T13:58:55Z",
+          "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/releases/tag/v0.9.2",
+          "downloads": 0
+        }
+      },
+      {
+        "repo": "ZoliQua/Snake-Game",
+        "total_downloads": 0,
+        "releases": 1,
+        "latest": {
+          "tag": "v1.0.0",
+          "published_at": "2026-04-21T19:05:31Z",
+          "url": "https://github.com/ZoliQua/Snake-Game/releases/tag/v1.0.0",
+          "downloads": 0
+        }
+      },
+      {
+        "repo": "ZoliQua/Venn-Diagram-Lab",
+        "total_downloads": 0,
+        "releases": 10,
+        "latest": {
+          "tag": "v2.9.0",
+          "published_at": "2026-10-06T09:18:14Z",
+          "url": "https://github.com/ZoliQua/Venn-Diagram-Lab/releases/tag/v2.9.0",
+          "downloads": 0
+        }
+      }
+    ]
+  },
+  "notable_stargazers": {
+    "min_followers": 100,
+    "users": [
+      {
+        "login": "gaborcsardi",
+        "url": "https://github.com/gaborcsardi",
+        "name": "Gábor Csárdi",
+        "company": "@posit-pbc",
+        "followers": 1519,
+        "public_repos": 241,
+        "type": "User",
+        "repos": [
+          {
+            "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+            "starred_at": "2026-06-23T12:06:29Z"
+          }
+        ]
+      },
+      {
+        "login": "thangngoc89",
+        "url": "https://github.com/thangngoc89",
+        "name": "Khoa Nguyen",
+        "company": null,
+        "followers": 259,
+        "public_repos": 236,
+        "type": "User",
+        "repos": [
+          {
+            "repo": "ZoliQua/Dental-CBCT-Viewer",
+            "starred_at": "2026-09-11T18:18:15Z"
+          }
+        ]
+      },
+      {
+        "login": "NexusGKSoftwares",
+        "url": "https://github.com/NexusGKSoftwares",
+        "name": "Eng. Gideon Bett",
+        "company": "Tekvora Systems",
+        "followers": 224,
+        "public_repos": 118,
+        "type": "User",
+        "repos": [
+          {
+            "repo": "ZoliQua/React-Advanced-Odontogram",
+            "starred_at": "2026-11-07T10:27:48Z"
+          }
+        ]
+      },
+      {
+        "login": "silv4b",
+        "url": "https://github.com/silv4b",
+        "name": "Bruno Silva",
+        "company": "PPgSC - Natal, RN",
+        "followers": 181,
+        "public_repos": 76,
+        "type": "User",
+        "repos": [
+          {
+            "repo": "ZoliQua/React-Advanced-Odontogram",
+            "starred_at": "2026-06-20T18:47:12Z"
+          }
+        ]
+      },
+      {
+        "login": "juliomrqz",
+        "url": "https://github.com/juliomrqz",
+        "name": "Julio Marquez",
+        "company": "@aceforth @toptal ",
+        "followers": 154,
+        "public_repos": 16,
+        "type": "User",
+        "repos": [
+          {
+            "repo": "ZoliQua/React-Advanced-Odontogram",
+            "starred_at": "2026-08-07T07:14:04Z"
+          }
+        ]
+      },
+      {
+        "login": "ClimenteA",
+        "url": "https://github.com/ClimenteA",
+        "name": "Alin Climente",
+        "company": null,
+        "followers": 108,
+        "public_repos": 67,
+        "type": "User",
+        "repos": [
+          {
+            "repo": "ZoliQua/React-Advanced-Odontogram",
+            "starred_at": "2026-09-02T17:18:31Z"
+          }
+        ]
+      }
+    ]
   },
   "new_since_last_check": [
     {
-      "id": "star:ZoliQua/Magyar-Valasztas-Modellezo:ZoliQua:2026-12-26T20:36:12Z",
-      "type": "star",
-      "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
-      "at": "2026-12-26T20:36:12Z",
-      "detected_at": "2026-12-26T20:39:07.757Z",
-      "actor": "ZoliQua",
-      "title": null,
-      "number": null,
-      "url": "https://github.com/ZoliQua"
+      "id": "pr_closed:ZoliQua/Dental-CBCT-Viewer:24:2026-12-26T23:18:38.747Z",
+      "type": "pr_closed",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T23:18:38.747Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ripleyXLR8",
+      "title": "Keep nerve and sinus tracings on the panoramic when the arch changes",
+      "number": 24,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/24"
     },
     {
-      "id": "pr_opened:ZoliQua/Magyar-Valasztas-Modellezo:4:2026-12-26T20:35:24Z",
-      "type": "pr_opened",
+      "id": "pr_closed:ZoliQua/Dental-CBCT-Viewer:25:2026-12-26T23:18:38.747Z",
+      "type": "pr_closed",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T23:18:38.747Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ripleyXLR8",
+      "title": "Read the volume's slices directly when sampling it (≈5× faster panoramic)",
+      "number": 25,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/25"
+    },
+    {
+      "id": "pr_closed:ZoliQua/Dental-CBCT-Viewer:26:2026-12-26T23:18:38.747Z",
+      "type": "pr_closed",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T23:18:38.747Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ripleyXLR8",
+      "title": "Draw arch: start the panoramic curve over, point by point",
+      "number": 26,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/26"
+    },
+    {
+      "id": "issue_closed:ZoliQua/Praxisterkep:9:2026-12-26T23:18:38.747Z",
+      "type": "issue_closed",
+      "repo": "ZoliQua/Praxisterkep",
+      "at": "2026-12-26T23:18:38.747Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "github-actions[bot]",
+      "title": "ETL failed: 2026-12-01",
+      "number": 9,
+      "url": "https://github.com/ZoliQua/Praxisterkep/issues/9"
+    },
+    {
+      "id": "pr_merged:ZoliQua/Magyar-Valasztas-Modellezo:4:2026-12-26T22:46:25Z",
+      "type": "pr_merged",
       "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
-      "at": "2026-12-26T20:35:24Z",
-      "detected_at": "2026-12-26T20:39:07.757Z",
+      "at": "2026-12-26T22:46:25Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
       "actor": "ZoliQua",
       "title": "Modell kontra valóság, bizonytalanság, adathibák javítása és CI",
       "number": 4,
       "url": "https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/pull/4"
+    },
+    {
+      "id": "star:ZoliQua/Dental-CBCT-Viewer:ripleyXLR8:2026-12-26T22:11:16Z",
+      "type": "star",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T22:11:16Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ripleyXLR8",
+      "title": null,
+      "number": null,
+      "url": "https://github.com/ripleyXLR8"
+    },
+    {
+      "id": "pr_merged:ZoliQua/Praxisterkep:10:2026-12-26T21:28:50Z",
+      "type": "pr_merged",
+      "repo": "ZoliQua/Praxisterkep",
+      "at": "2026-12-26T21:28:50Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "Lordkex",
+      "title": "Menu: analysis parts with descriptions, branch switch and colour",
+      "number": 10,
+      "url": "https://github.com/ZoliQua/Praxisterkep/pull/10"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Dental-CAD-Designer:4:2026-12-26T20:58:55Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Dental-CAD-Designer",
+      "at": "2026-12-26T20:58:55Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "dependabot[bot]",
+      "title": "build(deps): bump the npm_and_yarn group across 1 directory with 16 updates",
+      "number": 4,
+      "url": "https://github.com/ZoliQua/Dental-CAD-Designer/pull/4"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Dental-CBCT-Viewer:32:2026-12-26T20:54:10Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T20:54:10Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "dependabot[bot]",
+      "title": "Bump js-yaml from 3.14.0 to 4.3.3 in the npm_and_yarn group across 1 directory",
+      "number": 32,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/32"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Dental-CBCT-Viewer:29:2026-12-26T20:54:03Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T20:54:03Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "dependabot[bot]",
+      "title": "Bump @babel/runtime from 7.22.11 to 7.29.20 in the npm_and_yarn group across 1 directory",
+      "number": 29,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/29"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Dental-CBCT-Viewer:27:2026-12-26T20:54:00Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T20:54:00Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "dependabot[bot]",
+      "title": "Bump vite from 5.4.21 to 8.4.6 in the npm_and_yarn group across 1 directory",
+      "number": 27,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/27"
     }
   ],
   "last_7_days": [
+    {
+      "id": "pr_closed:ZoliQua/Dental-CBCT-Viewer:24:2026-12-26T23:18:38.747Z",
+      "type": "pr_closed",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T23:18:38.747Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ripleyXLR8",
+      "title": "Keep nerve and sinus tracings on the panoramic when the arch changes",
+      "number": 24,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/24"
+    },
+    {
+      "id": "pr_closed:ZoliQua/Dental-CBCT-Viewer:25:2026-12-26T23:18:38.747Z",
+      "type": "pr_closed",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T23:18:38.747Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ripleyXLR8",
+      "title": "Read the volume's slices directly when sampling it (≈5× faster panoramic)",
+      "number": 25,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/25"
+    },
+    {
+      "id": "pr_closed:ZoliQua/Dental-CBCT-Viewer:26:2026-12-26T23:18:38.747Z",
+      "type": "pr_closed",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T23:18:38.747Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ripleyXLR8",
+      "title": "Draw arch: start the panoramic curve over, point by point",
+      "number": 26,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/26"
+    },
+    {
+      "id": "issue_closed:ZoliQua/Praxisterkep:9:2026-12-26T23:18:38.747Z",
+      "type": "issue_closed",
+      "repo": "ZoliQua/Praxisterkep",
+      "at": "2026-12-26T23:18:38.747Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "github-actions[bot]",
+      "title": "ETL failed: 2026-12-01",
+      "number": 9,
+      "url": "https://github.com/ZoliQua/Praxisterkep/issues/9"
+    },
+    {
+      "id": "pr_merged:ZoliQua/Magyar-Valasztas-Modellezo:4:2026-12-26T22:46:25Z",
+      "type": "pr_merged",
+      "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+      "at": "2026-12-26T22:46:25Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ZoliQua",
+      "title": "Modell kontra valóság, bizonytalanság, adathibák javítása és CI",
+      "number": 4,
+      "url": "https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/pull/4"
+    },
+    {
+      "id": "star:ZoliQua/Dental-CBCT-Viewer:ripleyXLR8:2026-12-26T22:11:16Z",
+      "type": "star",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T22:11:16Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "ripleyXLR8",
+      "title": null,
+      "number": null,
+      "url": "https://github.com/ripleyXLR8"
+    },
+    {
+      "id": "pr_merged:ZoliQua/Praxisterkep:10:2026-12-26T21:28:50Z",
+      "type": "pr_merged",
+      "repo": "ZoliQua/Praxisterkep",
+      "at": "2026-12-26T21:28:50Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "Lordkex",
+      "title": "Menu: analysis parts with descriptions, branch switch and colour",
+      "number": 10,
+      "url": "https://github.com/ZoliQua/Praxisterkep/pull/10"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Dental-CAD-Designer:4:2026-12-26T20:58:55Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Dental-CAD-Designer",
+      "at": "2026-12-26T20:58:55Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "dependabot[bot]",
+      "title": "build(deps): bump the npm_and_yarn group across 1 directory with 16 updates",
+      "number": 4,
+      "url": "https://github.com/ZoliQua/Dental-CAD-Designer/pull/4"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Dental-CBCT-Viewer:32:2026-12-26T20:54:10Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T20:54:10Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "dependabot[bot]",
+      "title": "Bump js-yaml from 3.14.0 to 4.3.3 in the npm_and_yarn group across 1 directory",
+      "number": 32,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/32"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Dental-CBCT-Viewer:29:2026-12-26T20:54:03Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T20:54:03Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "dependabot[bot]",
+      "title": "Bump @babel/runtime from 7.22.11 to 7.29.20 in the npm_and_yarn group across 1 directory",
+      "number": 29,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/29"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Dental-CBCT-Viewer:27:2026-12-26T20:54:00Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "at": "2026-12-26T20:54:00Z",
+      "detected_at": "2026-12-26T23:18:38.747Z",
+      "actor": "dependabot[bot]",
+      "title": "Bump vite from 5.4.21 to 8.4.6 in the npm_and_yarn group across 1 directory",
+      "number": 27,
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/27"
+    },
     {
       "id": "star:ZoliQua/Magyar-Valasztas-Modellezo:ZoliQua:2026-12-26T20:36:12Z",
       "type": "star",
@@ -201,60 +1483,120 @@
   "attention": [
     {
       "reason": "external_pull_request",
+      "task": "pr:ZoliQua/Dental-CAD-Designer#4",
+      "repo": "ZoliQua/Dental-CAD-Designer",
+      "url": "https://github.com/ZoliQua/Dental-CAD-Designer/pull/4",
+      "title": "build(deps): bump the npm_and_yarn group across 1 directory with 16 updates",
+      "since": "2026-12-26T20:58:55Z"
+    },
+    {
+      "reason": "external_pull_request",
+      "task": "pr:ZoliQua/Dental-CBCT-Viewer#32",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/32",
+      "title": "Bump js-yaml from 3.14.0 to 4.3.3 in the npm_and_yarn group across 1 directory",
+      "since": "2026-12-26T20:54:10Z"
+    },
+    {
+      "reason": "external_pull_request",
+      "task": "pr:ZoliQua/Dental-CBCT-Viewer#29",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/29",
+      "title": "Bump @babel/runtime from 7.22.11 to 7.29.20 in the npm_and_yarn group across 1 directory",
+      "since": "2026-12-26T20:54:03Z"
+    },
+    {
+      "reason": "external_pull_request",
+      "task": "pr:ZoliQua/Dental-CBCT-Viewer#27",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/27",
+      "title": "Bump vite from 5.4.21 to 8.4.6 in the npm_and_yarn group across 1 directory",
+      "since": "2026-12-26T20:54:00Z"
+    },
+    {
+      "reason": "external_pull_request",
       "task": "pr:ZoliQua/React-Advanced-Odontogram#42",
       "repo": "ZoliQua/React-Advanced-Odontogram",
       "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42",
       "title": "feat(odontogram): add primary dentition view and isolated chart instances",
       "since": "2026-12-25T04:24:08Z"
-    },
-    {
-      "reason": "external_pull_request",
-      "task": "pr:ZoliQua/Dental-CBCT-Viewer#26",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/26",
-      "title": "Draw arch: start the panoramic curve over, point by point",
-      "since": "2026-12-22T20:23:38Z"
-    },
-    {
-      "reason": "external_pull_request",
-      "task": "pr:ZoliQua/Dental-CBCT-Viewer#25",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/25",
-      "title": "Read the volume's slices directly when sampling it (≈5× faster panoramic)",
-      "since": "2026-12-22T19:52:12Z"
-    },
-    {
-      "reason": "external_pull_request",
-      "task": "pr:ZoliQua/Dental-CBCT-Viewer#24",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/24",
-      "title": "Keep nerve and sinus tracings on the panoramic when the arch changes",
-      "since": "2026-12-20T01:19:05Z"
-    },
-    {
-      "reason": "external_pull_request",
-      "task": "pr:ZoliQua/Praxisterkep#10",
-      "repo": "ZoliQua/Praxisterkep",
-      "url": "https://github.com/ZoliQua/Praxisterkep/pull/10",
-      "title": "Menu: analysis parts with descriptions, branch switch and colour",
-      "since": "2026-12-07T10:57:50Z"
     }
   ],
   "open_tasks": [
     {
-      "id": "pr:ZoliQua/Magyar-Valasztas-Modellezo#4",
+      "id": "pr:ZoliQua/Dental-CAD-Designer#4",
       "kind": "pull_request",
-      "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+      "repo": "ZoliQua/Dental-CAD-Designer",
       "number": 4,
-      "title": "Modell kontra valóság, bizonytalanság, adathibák javítása és CI",
-      "url": "https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/pull/4",
-      "author": "ZoliQua",
-      "author_is_owner": true,
+      "title": "build(deps): bump the npm_and_yarn group across 1 directory with 16 updates",
+      "url": "https://github.com/ZoliQua/Dental-CAD-Designer/pull/4",
+      "author": "dependabot[bot]",
+      "author_is_owner": false,
       "draft": false,
-      "head": "ZoliQua:feature/modell-kontra-valosag",
-      "labels": [],
-      "created_at": "2026-12-26T20:35:24Z",
-      "updated_at": "2026-12-26T20:38:10Z",
+      "head": "ZoliQua:dependabot/npm_and_yarn/npm_and_yarn-8f44714130",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "created_at": "2026-12-26T20:58:55Z",
+      "updated_at": "2026-12-26T20:59:21Z",
+      "age_days": 0
+    },
+    {
+      "id": "pr:ZoliQua/Dental-CBCT-Viewer#32",
+      "kind": "pull_request",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "number": 32,
+      "title": "Bump js-yaml from 3.14.0 to 4.3.3 in the npm_and_yarn group across 1 directory",
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/32",
+      "author": "dependabot[bot]",
+      "author_is_owner": false,
+      "draft": false,
+      "head": "ZoliQua:dependabot/npm_and_yarn/npm_and_yarn-10f019cb57",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "created_at": "2026-12-26T20:54:10Z",
+      "updated_at": "2026-12-26T21:16:36Z",
+      "age_days": 0
+    },
+    {
+      "id": "pr:ZoliQua/Dental-CBCT-Viewer#29",
+      "kind": "pull_request",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "number": 29,
+      "title": "Bump @babel/runtime from 7.22.11 to 7.29.20 in the npm_and_yarn group across 1 directory",
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/29",
+      "author": "dependabot[bot]",
+      "author_is_owner": false,
+      "draft": false,
+      "head": "ZoliQua:dependabot/npm_and_yarn/npm_and_yarn-315a1c5e07",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "created_at": "2026-12-26T20:54:03Z",
+      "updated_at": "2026-12-26T21:16:31Z",
+      "age_days": 0
+    },
+    {
+      "id": "pr:ZoliQua/Dental-CBCT-Viewer#27",
+      "kind": "pull_request",
+      "repo": "ZoliQua/Dental-CBCT-Viewer",
+      "number": 27,
+      "title": "Bump vite from 5.4.21 to 8.4.6 in the npm_and_yarn group across 1 directory",
+      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/27",
+      "author": "dependabot[bot]",
+      "author_is_owner": false,
+      "draft": false,
+      "head": "ZoliQua:dependabot/npm_and_yarn/npm_and_yarn-0dc8fc764a",
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "created_at": "2026-12-26T20:54:00Z",
+      "updated_at": "2026-12-26T20:54:21Z",
       "age_days": 0
     },
     {
@@ -270,40 +1612,8 @@
       "head": "nathanielvarona:primary-dentition-and-isolated-chart-instance",
       "labels": [],
       "created_at": "2026-12-25T04:24:08Z",
-      "updated_at": "2026-12-25T04:24:14Z",
+      "updated_at": "2026-12-26T21:13:45Z",
       "age_days": 1
-    },
-    {
-      "id": "pr:ZoliQua/Dental-CBCT-Viewer#26",
-      "kind": "pull_request",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "number": 26,
-      "title": "Draw arch: start the panoramic curve over, point by point",
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/26",
-      "author": "ripleyXLR8",
-      "author_is_owner": false,
-      "draft": false,
-      "head": "ripleyXLR8:feature/draw-arch-curve",
-      "labels": [],
-      "created_at": "2026-12-22T20:23:38Z",
-      "updated_at": "2026-12-22T20:23:44Z",
-      "age_days": 4
-    },
-    {
-      "id": "pr:ZoliQua/Dental-CBCT-Viewer#25",
-      "kind": "pull_request",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "number": 25,
-      "title": "Read the volume's slices directly when sampling it (≈5× faster panoramic)",
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/25",
-      "author": "ripleyXLR8",
-      "author_is_owner": false,
-      "draft": false,
-      "head": "ripleyXLR8:perf/cpr-direct-voxel-access",
-      "labels": [],
-      "created_at": "2026-12-22T19:52:12Z",
-      "updated_at": "2026-12-22T19:52:18Z",
-      "age_days": 4
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#41",
@@ -320,53 +1630,6 @@
       "created_at": "2026-12-20T17:46:01Z",
       "updated_at": "2026-12-20T17:47:52Z",
       "age_days": 6
-    },
-    {
-      "id": "pr:ZoliQua/Dental-CBCT-Viewer#24",
-      "kind": "pull_request",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "number": 24,
-      "title": "Keep nerve and sinus tracings on the panoramic when the arch changes",
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/24",
-      "author": "ripleyXLR8",
-      "author_is_owner": false,
-      "draft": false,
-      "head": "ripleyXLR8:fix/anatomy-follows-arch",
-      "labels": [],
-      "created_at": "2026-12-20T01:19:05Z",
-      "updated_at": "2026-12-20T01:23:58Z",
-      "age_days": 6
-    },
-    {
-      "id": "pr:ZoliQua/Praxisterkep#10",
-      "kind": "pull_request",
-      "repo": "ZoliQua/Praxisterkep",
-      "number": 10,
-      "title": "Menu: analysis parts with descriptions, branch switch and colour",
-      "url": "https://github.com/ZoliQua/Praxisterkep/pull/10",
-      "author": "Lordkex",
-      "author_is_owner": false,
-      "draft": false,
-      "head": "Lordkex:ui/menu-A",
-      "labels": [],
-      "created_at": "2026-12-07T10:57:50Z",
-      "updated_at": "2026-12-07T10:57:55Z",
-      "age_days": 19
-    },
-    {
-      "id": "issue:ZoliQua/Praxisterkep#9",
-      "kind": "issue",
-      "repo": "ZoliQua/Praxisterkep",
-      "number": 9,
-      "title": "ETL failed: 2026-12-01",
-      "url": "https://github.com/ZoliQua/Praxisterkep/issues/9",
-      "author": "github-actions[bot]",
-      "author_is_owner": false,
-      "comments": 2,
-      "labels": [],
-      "created_at": "2026-12-01T15:58:22Z",
-      "updated_at": "2026-12-16T01:11:48Z",
-      "age_days": 25
     },
     {
       "id": "issue:ZoliQua/Praxisterkep#7",

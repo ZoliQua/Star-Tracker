@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Star-Tracker: változások ZoliQua repóiban</title>
+    <link>https://zoliqua.github.io/Star-Tracker/</link>
+    <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.hu.xml" rel="self" type="application/rss+xml"/>
+    <description>Új starok, forkok, fork-fejlesztések, issue-k és PR-ek, naponta kétszer ellenőrizve.</description>
+    <language>hu</language>
+    <lastBuildDate>Sat, 26 Dec 2026 23:18:38 GMT</lastBuildDate>
+    <ttl>720</ttl>
+    <item>
+      <title>PR lezárva merge nélkül (#24 „Keep nerve and sinus tracings on the panoramic when the arch changes”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/24</link>
+      <guid isPermaLink="false">pr_closed:ZoliQua/Dental-CBCT-Viewer:24:2026-12-26T23:18:38.747Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_closed</category>
+      <description>&lt;p&gt;PR lezárva merge nélkül (#24 „Keep nerve and sinus tracings on the panoramic when the arch changes”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PR lezárva merge nélkül (#25 „Read the volume&apos;s slices directly when sampling it (≈5× faster panoramic)”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/25</link>
+      <guid isPermaLink="false">pr_closed:ZoliQua/Dental-CBCT-Viewer:25:2026-12-26T23:18:38.747Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_closed</category>
+      <description>&lt;p&gt;PR lezárva merge nélkül (#25 „Read the volume&amp;apos;s slices directly when sampling it (≈5× faster panoramic)”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PR lezárva merge nélkül (#26 „Draw arch: start the panoramic curve over, point by point”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/26</link>
+      <guid isPermaLink="false">pr_closed:ZoliQua/Dental-CBCT-Viewer:26:2026-12-26T23:18:38.747Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_closed</category>
+      <description>&lt;p&gt;PR lezárva merge nélkül (#26 „Draw arch: start the panoramic curve over, point by point”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Issue lezárva (#9 „ETL failed: 2026-12-01”): Praxisterkep</title>
+      <link>https://github.com/ZoliQua/Praxisterkep/issues/9</link>
+      <guid isPermaLink="false">issue_closed:ZoliQua/Praxisterkep:9:2026-12-26T23:18:38.747Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>issue_closed</category>
+      <description>&lt;p&gt;Issue lezárva (#9 „ETL failed: 2026-12-01”): Praxisterkep&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Praxisterkep&quot;&gt;ZoliQua/Praxisterkep&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PR merge-elve (#4 „Modell kontra valóság, bizonytalanság, adathibák javítása és CI”): Magyar-Valasztas-Modellezo</title>
+      <link>https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/pull/4</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Magyar-Valasztas-Modellezo:4:2026-12-26T22:46:25Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;PR merge-elve (#4 „Modell kontra valóság, bizonytalanság, adathibák javítása és CI”): Magyar-Valasztas-Modellezo&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Magyar-Valasztas-Modellezo&quot;&gt;ZoliQua/Magyar-Valasztas-Modellezo&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ripleyXLR8 starolta: Dental-CBCT-Viewer</title>
+      <link>https://github.com/ripleyXLR8</link>
+      <guid isPermaLink="false">star:ZoliQua/Dental-CBCT-Viewer:ripleyXLR8:2026-12-26T22:11:16Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;ripleyXLR8 starolta: Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PR merge-elve (#10 „Menu: analysis parts with descriptions, branch switch and colour”): Praxisterkep</title>
+      <link>https://github.com/ZoliQua/Praxisterkep/pull/10</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Praxisterkep:10:2026-12-26T21:28:50Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;PR merge-elve (#10 „Menu: analysis parts with descriptions, branch switch and colour”): Praxisterkep&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Praxisterkep&quot;&gt;ZoliQua/Praxisterkep&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>dependabot[bot] PR-t nyitott (#4 „build(deps): bump the npm_and_yarn group across 1 directory with 16 updates”): Dental-CAD-Designer</title>
+      <link>https://github.com/ZoliQua/Dental-CAD-Designer/pull/4</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Dental-CAD-Designer:4:2026-12-26T20:58:55Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;dependabot[bot] PR-t nyitott (#4 „build(deps): bump the npm_and_yarn group across 1 directory with 16 updates”): Dental-CAD-Designer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CAD-Designer&quot;&gt;ZoliQua/Dental-CAD-Designer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>dependabot[bot] PR-t nyitott (#32 „Bump js-yaml from 3.14.0 to 4.3.3 in the npm_and_yarn group across 1 directory”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/32</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Dental-CBCT-Viewer:32:2026-12-26T20:54:10Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;dependabot[bot] PR-t nyitott (#32 „Bump js-yaml from 3.14.0 to 4.3.3 in the npm_and_yarn group across 1 directory”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>dependabot[bot] PR-t nyitott (#29 „Bump @babel/runtime from 7.22.11 to 7.29.20 in the npm_and_yarn group across 1 directory”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/29</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Dental-CBCT-Viewer:29:2026-12-26T20:54:03Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;dependabot[bot] PR-t nyitott (#29 „Bump @babel/runtime from 7.22.11 to 7.29.20 in the npm_and_yarn group across 1 directory”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>dependabot[bot] PR-t nyitott (#27 „Bump vite from 5.4.21 to 8.4.6 in the npm_and_yarn group across 1 directory”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/27</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Dental-CBCT-Viewer:27:2026-12-26T20:54:00Z</guid>
+      <pubDate>Sat, 26 Dec 2026 23:18:38 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;dependabot[bot] PR-t nyitott (#27 „Bump vite from 5.4.21 to 8.4.6 in the npm_and_yarn group across 1 directory”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZoliQua starolta: Magyar-Valasztas-Modellezo</title>
+      <link>https://github.com/ZoliQua</link>
+      <guid isPermaLink="false">star:ZoliQua/Magyar-Valasztas-Modellezo:ZoliQua:2026-12-26T20:36:12Z</guid>
+      <pubDate>Sat, 26 Dec 2026 20:39:07 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;ZoliQua starolta: Magyar-Valasztas-Modellezo&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Magyar-Valasztas-Modellezo&quot;&gt;ZoliQua/Magyar-Valasztas-Modellezo&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZoliQua PR-t nyitott (#4 „Modell kontra valóság, bizonytalanság, adathibák javítása és CI”): Magyar-Valasztas-Modellezo</title>
+      <link>https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/pull/4</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Magyar-Valasztas-Modellezo:4:2026-12-26T20:35:24Z</guid>
+      <pubDate>Sat, 26 Dec 2026 20:39:07 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ZoliQua PR-t nyitott (#4 „Modell kontra valóság, bizonytalanság, adathibák javítása és CI”): Magyar-Valasztas-Modellezo&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Magyar-Valasztas-Modellezo&quot;&gt;ZoliQua/Magyar-Valasztas-Modellezo&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>bajnait8-dot forkolta: Dental-CBCT-Viewer</title>
+      <link>https://github.com/bajnait8-dot/Dental-CBCT-Viewer</link>
+      <guid isPermaLink="false">fork:ZoliQua/Dental-CBCT-Viewer:bajnait8-dot:2026-12-26T07:14:22Z</guid>
+      <pubDate>Sat, 26 Dec 2026 11:27:01 GMT</pubDate>
+      <category>fork</category>
+      <description>&lt;p&gt;bajnait8-dot forkolta: Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>gribiahmed1-sudo starolta: Dental-CAD-Designer</title>
+      <link>https://github.com/gribiahmed1-sudo</link>
+      <guid isPermaLink="false">star:ZoliQua/Dental-CAD-Designer:gribiahmed1-sudo:2026-12-25T21:43:18Z</guid>
+      <pubDate>Fri, 25 Dec 2026 21:50:06 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;gribiahmed1-sudo starolta: Dental-CAD-Designer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CAD-Designer&quot;&gt;ZoliQua/Dental-CAD-Designer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>wjh2005 starolta: Dental-CBCT-Viewer</title>
+      <link>https://github.com/wjh2005</link>
+      <guid isPermaLink="false">star:ZoliQua/Dental-CBCT-Viewer:wjh2005:2026-12-25T06:06:15Z</guid>
+      <pubDate>Fri, 25 Dec 2026 11:56:21 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;wjh2005 starolta: Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>nathanielvarona PR-t nyitott (#42 „feat(odontogram): add primary dentition view and isolated chart instances”): React-Advanced-Odontogram</title>
+      <link>https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/React-Advanced-Odontogram:42:2026-12-25T04:24:08Z</guid>
+      <pubDate>Fri, 25 Dec 2026 11:56:21 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;nathanielvarona PR-t nyitott (#42 „feat(odontogram): add primary dentition view and isolated chart instances”): React-Advanced-Odontogram&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MiguelVivar starolta: Angular-Advanced-Odontogram</title>
+      <link>https://github.com/MiguelVivar</link>
+      <guid isPermaLink="false">star:ZoliQua/Angular-Advanced-Odontogram:MiguelVivar:2026-12-24T17:12:15Z</guid>
+      <pubDate>Thu, 24 Dec 2026 21:50:19 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;MiguelVivar starolta: Angular-Advanced-Odontogram&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Angular-Advanced-Odontogram&quot;&gt;ZoliQua/Angular-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>tushardan29-web forkolta: Dental-CAD-Designer</title>
+      <link>https://github.com/tushardan29-web/Dental-CAD-Designer</link>
+      <guid isPermaLink="false">fork:ZoliQua/Dental-CAD-Designer:tushardan29-web:2026-12-24T09:14:27Z</guid>
+      <pubDate>Thu, 24 Dec 2026 12:08:24 GMT</pubDate>
+      <category>fork</category>
+      <description>&lt;p&gt;tushardan29-web forkolta: Dental-CAD-Designer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CAD-Designer&quot;&gt;ZoliQua/Dental-CAD-Designer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>tushardan29-web starolta: Dental-CAD-Designer</title>
+      <link>https://github.com/tushardan29-web</link>
+      <guid isPermaLink="false">star:ZoliQua/Dental-CAD-Designer:tushardan29-web:2026-12-24T09:14:23Z</guid>
+      <pubDate>Thu, 24 Dec 2026 12:08:24 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;tushardan29-web starolta: Dental-CAD-Designer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CAD-Designer&quot;&gt;ZoliQua/Dental-CAD-Designer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>khaledbarham starolta: Dental-CBCT-Viewer</title>
+      <link>https://github.com/khaledbarham</link>
+      <guid isPermaLink="false">star:ZoliQua/Dental-CBCT-Viewer:khaledbarham:2026-12-23T15:57:04Z</guid>
+      <pubDate>Wed, 23 Dec 2026 21:49:57 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;khaledbarham starolta: Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ripleyXLR8 PR-t nyitott (#26 „Draw arch: start the panoramic curve over, point by point”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/26</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Dental-CBCT-Viewer:26:2026-12-22T20:23:38Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:49:42 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ripleyXLR8 PR-t nyitott (#26 „Draw arch: start the panoramic curve over, point by point”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ripleyXLR8 PR-t nyitott (#25 „Read the volume&apos;s slices directly when sampling it (≈5× faster panoramic)”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/25</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Dental-CBCT-Viewer:25:2026-12-22T19:52:12Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:49:42 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ripleyXLR8 PR-t nyitott (#25 „Read the volume&amp;apos;s slices directly when sampling it (≈5× faster panoramic)”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PR merge-elve (#23 „Open ZIP archives of DICOM slices, whatever their extension (towards #10)”): Dental-CBCT-Viewer</title>
+      <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/23</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Dental-CBCT-Viewer:23:2026-12-22T19:37:58Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:49:42 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;PR merge-elve (#23 „Open ZIP archives of DICOM slices, whatever their extension (towards #10)”): Dental-CBCT-Viewer&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>behtashadibi-lang starolta: React-Advanced-Odontogram</title>
+      <link>https://github.com/behtashadibi-lang</link>
+      <guid isPermaLink="false">star:ZoliQua/React-Advanced-Odontogram:behtashadibi-lang:2026-12-22T11:51:31Z</guid>
+      <pubDate>Tue, 22 Dec 2026 12:25:38 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;behtashadibi-lang starolta: React-Advanced-Odontogram&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
