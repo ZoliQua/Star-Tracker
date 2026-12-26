@@ -1,7 +1,7 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-26T16:39:12.112Z",
-  "next_check_at": "2026-12-26T17:00:00.000Z",
+  "generated_at": "2026-12-26T20:39:07.757Z",
+  "next_check_at": "2026-12-27T05:00:00.000Z",
   "owner": "ZoliQua",
   "dashboard": "https://zoliqua.github.io/Star-Tracker/",
   "docs": "https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md",
@@ -11,15 +11,60 @@
     "stargazers_unavailable": []
   },
   "totals": {
-    "repos": 74,
-    "stars": 198,
+    "repos": 77,
+    "stars": 199,
     "forks": 62,
     "active_forks": 8,
     "open_issues": 17,
-    "open_pull_requests": 7
+    "open_pull_requests": 8
   },
-  "new_since_last_check": [],
+  "new_since_last_check": [
+    {
+      "id": "star:ZoliQua/Magyar-Valasztas-Modellezo:ZoliQua:2026-12-26T20:36:12Z",
+      "type": "star",
+      "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+      "at": "2026-12-26T20:36:12Z",
+      "detected_at": "2026-12-26T20:39:07.757Z",
+      "actor": "ZoliQua",
+      "title": null,
+      "number": null,
+      "url": "https://github.com/ZoliQua"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Magyar-Valasztas-Modellezo:4:2026-12-26T20:35:24Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+      "at": "2026-12-26T20:35:24Z",
+      "detected_at": "2026-12-26T20:39:07.757Z",
+      "actor": "ZoliQua",
+      "title": "Modell kontra valóság, bizonytalanság, adathibák javítása és CI",
+      "number": 4,
+      "url": "https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/pull/4"
+    }
+  ],
   "last_7_days": [
+    {
+      "id": "star:ZoliQua/Magyar-Valasztas-Modellezo:ZoliQua:2026-12-26T20:36:12Z",
+      "type": "star",
+      "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+      "at": "2026-12-26T20:36:12Z",
+      "detected_at": "2026-12-26T20:39:07.757Z",
+      "actor": "ZoliQua",
+      "title": null,
+      "number": null,
+      "url": "https://github.com/ZoliQua"
+    },
+    {
+      "id": "pr_opened:ZoliQua/Magyar-Valasztas-Modellezo:4:2026-12-26T20:35:24Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+      "at": "2026-12-26T20:35:24Z",
+      "detected_at": "2026-12-26T20:39:07.757Z",
+      "actor": "ZoliQua",
+      "title": "Modell kontra valóság, bizonytalanság, adathibák javítása és CI",
+      "number": 4,
+      "url": "https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/pull/4"
+    },
     {
       "id": "fork:ZoliQua/Dental-CBCT-Viewer:bajnait8-dot:2026-12-26T07:14:22Z",
       "type": "fork",
@@ -197,6 +242,22 @@
   ],
   "open_tasks": [
     {
+      "id": "pr:ZoliQua/Magyar-Valasztas-Modellezo#4",
+      "kind": "pull_request",
+      "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+      "number": 4,
+      "title": "Modell kontra valóság, bizonytalanság, adathibák javítása és CI",
+      "url": "https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/pull/4",
+      "author": "ZoliQua",
+      "author_is_owner": true,
+      "draft": false,
+      "head": "ZoliQua:feature/modell-kontra-valosag",
+      "labels": [],
+      "created_at": "2026-12-26T20:35:24Z",
+      "updated_at": "2026-12-26T20:38:10Z",
+      "age_days": 0
+    },
+    {
       "id": "pr:ZoliQua/React-Advanced-Odontogram#42",
       "kind": "pull_request",
       "repo": "ZoliQua/React-Advanced-Odontogram",
@@ -226,7 +287,7 @@
       "labels": [],
       "created_at": "2026-12-22T20:23:38Z",
       "updated_at": "2026-12-22T20:23:44Z",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#25",
@@ -242,7 +303,7 @@
       "labels": [],
       "created_at": "2026-12-22T19:52:12Z",
       "updated_at": "2026-12-22T19:52:18Z",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#41",
@@ -258,7 +319,7 @@
       "labels": [],
       "created_at": "2026-12-20T17:46:01Z",
       "updated_at": "2026-12-20T17:47:52Z",
-      "age_days": 5
+      "age_days": 6
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#24",
