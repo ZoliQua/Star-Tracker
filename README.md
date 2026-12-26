@@ -40,6 +40,7 @@ Tabs can be linked directly, for example `#stars`, `#forks`, `#active` or `#task
 | `data/state.json` | The latest snapshot. |
 | `data/events.json` | The change log, newest first. Events from the first run are tagged `baseline: true` (shown as “history”). |
 | `data/history.json` | Totals over time (used for the 7-day changes). |
+| `api/feed.json`, `api/tasks.json` | Machine-readable feed, written by `scripts/feed.mjs` (see below). |
 | `index.html` | The dashboard, a single static page. |
 | `.github/workflows/check.yml` | Runs at 05:00 and 17:00 UTC (06:00 and 18:00 in Budapest in winter), commits the data and deploys GitHub Pages. |
 
@@ -69,6 +70,15 @@ python3 -m http.server 8000   # then open http://localhost:8000
 - `maxEvents`, `maxHistory`: how large the data files may grow
 
 Scheduled GitHub workflows can start a few minutes late. During summer time the checks run at 07:00 and 19:00 Budapest time unless you change the cron to `0 4,16 * * *`.
+
+### Machine-readable feed (for automations)
+
+After every check the log is also published as plain JSON, for example for a scheduled Claude routine:
+
+- **https://zoliqua.github.io/Star-Tracker/api/feed.json**: status, totals, changes since the last check and in the last 7 days, open tasks, active forks, and an `attention` list of items that probably need action (outside pull requests, unanswered issues, forks with recent commits).
+- **https://zoliqua.github.io/Star-Tracker/api/tasks.json**: only the open pull requests and issues.
+
+Ids are stable, so an automation can skip what it already reported. Format: [docs/feed-schema.md](docs/feed-schema.md). The dashboard links both files on the Tasks tab and in the footer.
 
 ### Project
 
@@ -109,6 +119,7 @@ A fülekre közvetlenül is lehet linkelni, például `#stars`, `#forks`, `#acti
 | `data/state.json` | Az utolsó pillanatkép. |
 | `data/events.json` | Változásnapló, a legfrissebb elöl. Az első futás eseményei `baseline: true` jelölést kapnak („előzmény”). |
 | `data/history.json` | Összesítések időrendben (a 7 napos változásokhoz). |
+| `api/feed.json`, `api/tasks.json` | Gépi feed, a `scripts/feed.mjs` írja (lásd lent). |
 | `index.html` | A dashboard, egyetlen statikus oldal. |
 | `.github/workflows/check.yml` | 05:00 és 17:00 UTC-kor fut (télen 6:00 és 18:00 budapesti idő szerint), commitolja az adatokat és frissíti a GitHub Pages oldalt. |
 
@@ -138,6 +149,15 @@ python3 -m http.server 8000   # majd: http://localhost:8000
 - `maxEvents`, `maxHistory`: meddig nőhetnek az adatfájlok
 
 A GitHub ütemezett workflow-i néha néhány perc késéssel indulnak. Nyári időszámítás idején a futások 7:00-kor és 19:00-kor lesznek, kivéve ha átírod a cront `0 4,16 * * *`-re.
+
+### Gépi feed (automatizáláshoz)
+
+Minden ellenőrzés után a napló sima JSON-ként is megjelenik, például egy ütemezett Claude-rutin számára:
+
+- **https://zoliqua.github.io/Star-Tracker/api/feed.json**: állapot, összesítések, az utolsó ellenőrzés óta és az elmúlt 7 napban történt változások, nyitott feladatok, működő forkok, valamint egy `attention` lista arról, ami valószínűleg teendőt igényel (külső PR-ek, megválaszolatlan issue-k, friss committal rendelkező forkok).
+- **https://zoliqua.github.io/Star-Tracker/api/tasks.json**: csak a nyitott PR-ek és issue-k.
+
+Az azonosítók (`id`) stabilak, így egy automatizmus átugorhatja, amit már jelentett. A formátum leírása: [docs/feed-schema.md](docs/feed-schema.md). A dashboard a Feladatok fülön és a láblécben is linkeli mindkét fájlt.
 
 ### A projektről
 

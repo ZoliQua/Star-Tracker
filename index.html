@@ -171,6 +171,7 @@
   .task-list .t-title { font-weight: 700; overflow-wrap: anywhere; }
   .task-list .t-meta { color: var(--muted); font-size: 14px; }
 
+  .json-links a { margin-right: 14px; white-space: nowrap; }
   footer { color: var(--muted); font-size: 13px; padding: 24px 0 48px; border-top: 1px solid var(--line); margin-top: 32px; }
 
   @media (prefers-reduced-motion: reduce) { .sky-map .fresh .halo { animation: none; opacity: .6; r: 14; } }
@@ -263,6 +264,7 @@
     <p class="hint" data-i18n="tasksHint"></p>
     <div class="filters" id="task-kind"></div>
     <div class="filters"><select id="task-repo"></select></div>
+    <p class="hint" id="task-json"></p>
     <ul class="task-list" id="tasks"></ul>
   </section>
 
@@ -350,6 +352,7 @@ const I18N = {
     footer: (r, q) => `${r} repositories, ${q} API calls in the last check. Checks run daily at 06:00 and 18:00 (Budapest time).`,
     failed: (l) => ` Failed: ${l}.`,
     source: 'Source code on GitHub',
+    jsonHint: 'For automations (for example a Claude routine):', jsonFeed: 'Download feed.json', jsonTasks: 'Download tasks.json', jsonDocs: 'Format',
   },
   de: {
     loading: 'Wird geladen…',
@@ -429,6 +432,7 @@ const I18N = {
     footer: (r, q) => `${r} Repositories, ${q} API-Aufrufe bei der letzten Prüfung. Prüfungen täglich um 06:00 und 18:00 Uhr (Budapester Zeit).`,
     failed: (l) => ` Fehlgeschlagen: ${l}.`,
     source: 'Quellcode auf GitHub',
+    jsonHint: 'Für Automatisierungen (zum Beispiel eine Claude-Routine):', jsonFeed: 'feed.json herunterladen', jsonTasks: 'tasks.json herunterladen', jsonDocs: 'Format',
   },
   hu: {
     loading: 'Betöltés…',
@@ -504,6 +508,7 @@ const I18N = {
     footer: (r, q) => `${r} repó, ${q} API-hívás az utolsó ellenőrzésnél. Ellenőrzés naponta 6:00-kor és 18:00-kor (budapesti idő).`,
     failed: (l) => ` Sikertelen: ${l}.`,
     source: 'Forráskód a GitHubon',
+    jsonHint: 'Automatizáláshoz (például egy Claude-rutinhoz):', jsonFeed: 'feed.json letöltése', jsonTasks: 'tasks.json letöltése', jsonDocs: 'Formátum',
   },
 };
 const LANGS = Object.keys(I18N);
@@ -558,6 +563,8 @@ function repoOptions(sel, value) {
     Object.keys(STATE.repos).sort((a, b) => a.localeCompare(b)).map((n) => `<option value="${esc(n)}">${esc(short(n))}</option>`).join('');
   sel.value = value; sel.setAttribute('aria-label', t.filterRepo);
 }
+
+const jsonLinks = () => `<span class="json-links">${esc(t.jsonHint)} <a href="api/feed.json" download>${esc(t.jsonFeed)}</a><a href="api/tasks.json" download>${esc(t.jsonTasks)}</a><a href="https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md">${esc(t.jsonDocs)}</a></span>`;
 
 // ---------------------------------------------------------------- state
 let STATE, EVENTS, HISTORY, STARS = [], FORKS = [], TASKS = [];
@@ -614,7 +621,8 @@ function renderAll() {
   renderStars(); renderForkTable(); renderActive(); renderTasks();
   $('footer').innerHTML = esc(t.footer(STATE.totals.repos, STATE.requests)) +
     (STATE.failures?.length ? esc(t.failed(STATE.failures.join(', '))) : '') +
-    ` <a href="https://github.com/ZoliQua/Star-Tracker">${esc(t.source)}</a>`;
+    ` <a href="https://github.com/ZoliQua/Star-Tracker">${esc(t.source)}</a><br>` + jsonLinks();
+  $('task-json').innerHTML = jsonLinks();
   showTab(ui.tab, false);
 }
 

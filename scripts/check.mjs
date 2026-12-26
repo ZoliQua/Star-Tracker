@@ -10,6 +10,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeFeed } from './feed.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -189,11 +190,11 @@ async function snapshotRepo(repo, prev) {
   const issues = {};
   for (const i of issuesAndPrs) {
     if (i.pull_request) continue;
-    issues[i.number] = { title: i.title, user: i.user?.login, created_at: i.created_at, url: i.html_url, comments: i.comments };
+    issues[i.number] = { title: i.title, user: i.user?.login, created_at: i.created_at, updated_at: i.updated_at, url: i.html_url, comments: i.comments, labels: (i.labels || []).map((l) => l.name) };
   }
   const prs = {};
   for (const p of pulls) {
-    prs[p.number] = { title: p.title, user: p.user?.login, created_at: p.created_at, url: p.html_url, draft: p.draft, head: p.head?.label };
+    prs[p.number] = { title: p.title, user: p.user?.login, created_at: p.created_at, updated_at: p.updated_at, url: p.html_url, draft: p.draft, head: p.head?.label, labels: (p.labels || []).map((l) => l.name) };
   }
 
   return {
@@ -338,6 +339,7 @@ await mkdir(DATA, { recursive: true });
 await writeFile(join(DATA, 'state.json'), JSON.stringify(state));
 await writeFile(join(DATA, 'events.json'), JSON.stringify(events));
 await writeFile(join(DATA, 'history.json'), JSON.stringify(history.slice(-config.maxHistory)));
+await writeFeed(state, events, now);
 
 const fresh = newEvents.filter((e) => !e.baseline);
 const counts = fresh.reduce((m, e) => ((m[e.type] = (m[e.type] || 0) + 1), m), {});
