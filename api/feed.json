@@ -1,7 +1,7 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-27T11:36:43.566Z",
-  "next_check_at": "2026-12-27T17:00:00.000Z",
+  "generated_at": "2026-12-27T21:14:57.912Z",
+  "next_check_at": "2026-12-28T05:00:00.000Z",
   "owner": "ZoliQua",
   "dashboard": "https://zoliqua.github.io/Star-Tracker/",
   "docs": "https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md",
@@ -11,7 +11,7 @@
     "stargazers_unavailable": []
   },
   "totals": {
-    "repos": 79,
+    "repos": 83,
     "stars": 201,
     "forks": 62,
     "active_forks": 8,
@@ -19,8 +19,8 @@
     "open_pull_requests": 6
   },
   "traffic_14d": {
-    "views": 1417,
-    "clones": 11673,
+    "views": 1419,
+    "clones": 11684,
     "repos": [
       {
         "repo": "ZoliQua/React-Advanced-Odontogram",
@@ -536,6 +536,20 @@
         "top_referrers": []
       },
       {
+        "repo": "ZoliQua/Venn-Diagram-Symmetric-with-Music",
+        "views_14d": 2,
+        "unique_visitors_14d": 2,
+        "clones_14d": 11,
+        "unique_cloners_14d": 6,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
         "repo": "ZoliQua/2048-Game",
         "views_14d": 1,
         "unique_visitors_14d": 1,
@@ -979,6 +993,17 @@
         }
       },
       {
+        "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+        "total_downloads": 0,
+        "releases": 1,
+        "latest": {
+          "tag": "v1.3.0",
+          "published_at": "2026-12-27T12:37:55Z",
+          "url": "https://github.com/ZoliQua/Magyar-Valasztas-Modellezo/releases/tag/v1.3.0",
+          "downloads": 0
+        }
+      },
+      {
         "repo": "ZoliQua/Praxisterkep",
         "total_downloads": 0,
         "releases": 18,
@@ -1132,40 +1157,29 @@
   },
   "new_since_last_check": [
     {
-      "id": "star:ZoliQua/Prehistorik-2-Reboot:apetrichkovich:2026-12-27T00:44:51Z",
-      "type": "star",
-      "repo": "ZoliQua/Prehistorik-2-Reboot",
-      "at": "2026-12-27T00:44:51Z",
-      "detected_at": "2026-12-27T11:36:43.566Z",
-      "actor": "apetrichkovich",
+      "id": "repo_removed:ZoliQua/Venn-Diagram-Venn7-Repo::2026-12-27T21:14:57.912Z",
+      "type": "repo_removed",
+      "repo": "ZoliQua/Venn-Diagram-Venn7-Repo",
+      "at": "2026-12-27T21:14:57.912Z",
+      "detected_at": "2026-12-27T21:14:57.912Z",
+      "actor": null,
       "title": null,
       "number": null,
-      "url": "https://github.com/apetrichkovich"
-    },
-    {
-      "id": "pr_merged:ZoliQua/Saecula-Strategy-Game:41:2026-12-26T23:44:56Z",
-      "type": "pr_merged",
-      "repo": "ZoliQua/Saecula-Strategy-Game",
-      "at": "2026-12-26T23:44:56Z",
-      "detected_at": "2026-12-27T11:36:43.566Z",
-      "actor": "ZoliQua",
-      "title": "M36: town bell, villagers shelter in the town centre",
-      "number": 41,
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/41"
-    },
-    {
-      "id": "issue_opened:ZoliQua/Star-Tracker:1:2026-12-26T23:20:10Z",
-      "type": "issue_opened",
-      "repo": "ZoliQua/Star-Tracker",
-      "at": "2026-12-26T23:20:10Z",
-      "detected_at": "2026-12-27T11:36:43.566Z",
-      "actor": "github-actions[bot]",
-      "title": "Star-Tracker notifications",
-      "number": 1,
-      "url": "https://github.com/ZoliQua/Star-Tracker/issues/1"
+      "url": null
     }
   ],
   "last_7_days": [
+    {
+      "id": "repo_removed:ZoliQua/Venn-Diagram-Venn7-Repo::2026-12-27T21:14:57.912Z",
+      "type": "repo_removed",
+      "repo": "ZoliQua/Venn-Diagram-Venn7-Repo",
+      "at": "2026-12-27T21:14:57.912Z",
+      "detected_at": "2026-12-27T21:14:57.912Z",
+      "actor": null,
+      "title": null,
+      "number": null,
+      "url": null
+    },
     {
       "id": "star:ZoliQua/Prehistorik-2-Reboot:apetrichkovich:2026-12-27T00:44:51Z",
       "type": "star",
@@ -1527,12 +1541,12 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 1,
+      "comments": 2,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-26T23:20:11Z",
+      "updated_at": "2026-12-27T11:37:46Z",
       "age_days": 0
     },
     {
@@ -1551,8 +1565,8 @@
         "javascript"
       ],
       "created_at": "2026-12-26T20:58:55Z",
-      "updated_at": "2026-12-26T20:59:21Z",
-      "age_days": 0
+      "updated_at": "2026-12-27T12:07:30Z",
+      "age_days": 1
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#32",
@@ -1571,7 +1585,7 @@
       ],
       "created_at": "2026-12-26T20:54:10Z",
       "updated_at": "2026-12-26T21:16:36Z",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#29",
@@ -1590,7 +1604,7 @@
       ],
       "created_at": "2026-12-26T20:54:03Z",
       "updated_at": "2026-12-26T21:16:31Z",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#27",
@@ -1609,7 +1623,7 @@
       ],
       "created_at": "2026-12-26T20:54:00Z",
       "updated_at": "2026-12-26T20:54:21Z",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "pr:ZoliQua/React-Advanced-Odontogram#42",
@@ -1640,7 +1654,7 @@
       "labels": [],
       "created_at": "2026-11-26T12:58:11Z",
       "updated_at": "2026-11-26T15:54:12Z",
-      "age_days": 30
+      "age_days": 31
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#19",
@@ -1674,7 +1688,7 @@
       ],
       "created_at": "2026-10-24T12:52:16Z",
       "updated_at": "2026-10-29T13:13:52Z",
-      "age_days": 63
+      "age_days": 64
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#39",
@@ -1692,7 +1706,7 @@
       ],
       "created_at": "2026-10-24T12:52:08Z",
       "updated_at": "2026-10-28T07:37:00Z",
-      "age_days": 63
+      "age_days": 64
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#36",
