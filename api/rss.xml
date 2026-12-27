@@ -6,8 +6,32 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.xml" rel="self" type="application/rss+xml"/>
     <description>New stars, forks, fork progress, issues and pull requests, checked twice a day.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:18:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:36:43 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>apetrichkovich starred Prehistorik-2-Reboot</title>
+      <link>https://github.com/apetrichkovich</link>
+      <guid isPermaLink="false">star:ZoliQua/Prehistorik-2-Reboot:apetrichkovich:2026-12-27T00:44:51Z</guid>
+      <pubDate>Sun, 27 Dec 2026 11:36:43 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;apetrichkovich starred Prehistorik-2-Reboot&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Prehistorik-2-Reboot&quot;&gt;ZoliQua/Prehistorik-2-Reboot&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pull request #41 “M36: town bell, villagers shelter in the town centre” merged in Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/41</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Saecula-Strategy-Game:41:2026-12-26T23:44:56Z</guid>
+      <pubDate>Sun, 27 Dec 2026 11:36:43 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;Pull request #41 “M36: town bell, villagers shelter in the town centre” merged in Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>github-actions[bot] opened issue #1 “Star-Tracker notifications” in Star-Tracker</title>
+      <link>https://github.com/ZoliQua/Star-Tracker/issues/1</link>
+      <guid isPermaLink="false">issue_opened:ZoliQua/Star-Tracker:1:2026-12-26T23:20:10Z</guid>
+      <pubDate>Sun, 27 Dec 2026 11:36:43 GMT</pubDate>
+      <category>issue_opened</category>
+      <description>&lt;p&gt;github-actions[bot] opened issue #1 “Star-Tracker notifications” in Star-Tracker&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Star-Tracker&quot;&gt;ZoliQua/Star-Tracker&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Pull request #24 “Keep nerve and sinus tracings on the panoramic when the arch changes” closed without merging in Dental-CBCT-Viewer</title>
       <link>https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/24</link>

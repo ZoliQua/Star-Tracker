@@ -1,12 +1,29 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-26T23:18:38.747Z",
+  "generated_at": "2026-12-27T11:36:43.566Z",
   "owner": "ZoliQua",
   "counts": {
-    "pull_requests": 7,
-    "issues": 16
+    "pull_requests": 6,
+    "issues": 17
   },
   "open_tasks": [
+    {
+      "id": "issue:ZoliQua/Star-Tracker#1",
+      "kind": "issue",
+      "repo": "ZoliQua/Star-Tracker",
+      "number": 1,
+      "title": "Star-Tracker notifications",
+      "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
+      "author": "github-actions[bot]",
+      "author_is_owner": false,
+      "comments": 1,
+      "labels": [
+        "star-tracker-digest"
+      ],
+      "created_at": "2026-12-26T23:20:10Z",
+      "updated_at": "2026-12-26T23:20:11Z",
+      "age_days": 0
+    },
     {
       "id": "pr:ZoliQua/Dental-CAD-Designer#4",
       "kind": "pull_request",
@@ -97,23 +114,7 @@
       "labels": [],
       "created_at": "2026-12-25T04:24:08Z",
       "updated_at": "2026-12-26T21:13:45Z",
-      "age_days": 1
-    },
-    {
-      "id": "pr:ZoliQua/Saecula-Strategy-Game#41",
-      "kind": "pull_request",
-      "repo": "ZoliQua/Saecula-Strategy-Game",
-      "number": 41,
-      "title": "M36: town bell, villagers shelter in the town centre",
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/41",
-      "author": "ZoliQua",
-      "author_is_owner": true,
-      "draft": false,
-      "head": "ZoliQua:feat/M36-town-bell",
-      "labels": [],
-      "created_at": "2026-12-20T17:46:01Z",
-      "updated_at": "2026-12-20T17:47:52Z",
-      "age_days": 6
+      "age_days": 2
     },
     {
       "id": "issue:ZoliQua/Praxisterkep#7",
@@ -144,7 +145,7 @@
       "labels": [],
       "created_at": "2026-11-13T23:34:50Z",
       "updated_at": "2026-11-13T23:36:09Z",
-      "age_days": 42
+      "age_days": 43
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#40",
@@ -197,7 +198,7 @@
       ],
       "created_at": "2026-10-18T23:26:31Z",
       "updated_at": "2026-10-18T23:26:31Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#35",
@@ -214,7 +215,7 @@
       ],
       "created_at": "2026-10-18T23:26:30Z",
       "updated_at": "2026-10-18T23:26:30Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#34",
@@ -231,7 +232,7 @@
       ],
       "created_at": "2026-10-18T23:26:28Z",
       "updated_at": "2026-10-18T23:26:28Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#33",
@@ -248,7 +249,7 @@
       ],
       "created_at": "2026-10-18T23:26:27Z",
       "updated_at": "2026-10-18T23:26:27Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#32",
@@ -265,7 +266,7 @@
       ],
       "created_at": "2026-10-18T23:26:25Z",
       "updated_at": "2026-10-18T23:26:25Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#31",
@@ -282,7 +283,7 @@
       ],
       "created_at": "2026-10-18T23:26:24Z",
       "updated_at": "2026-10-18T23:26:24Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#30",
@@ -299,7 +300,7 @@
       ],
       "created_at": "2026-10-18T23:26:22Z",
       "updated_at": "2026-10-18T23:26:22Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#29",
@@ -316,7 +317,7 @@
       ],
       "created_at": "2026-10-18T23:26:21Z",
       "updated_at": "2026-10-18T23:26:21Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#10",
@@ -334,7 +335,7 @@
       ],
       "created_at": "2026-08-29T06:50:56Z",
       "updated_at": "2026-08-29T06:50:56Z",
-      "age_days": 119
+      "age_days": 120
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#8",
@@ -351,7 +352,7 @@
       ],
       "created_at": "2026-08-29T06:50:53Z",
       "updated_at": "2026-08-29T10:07:55Z",
-      "age_days": 119
+      "age_days": 120
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#5",
@@ -369,7 +370,7 @@
       ],
       "created_at": "2026-08-29T06:50:49Z",
       "updated_at": "2026-08-29T10:38:38Z",
-      "age_days": 119
+      "age_days": 120
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#3",
@@ -387,7 +388,7 @@
       ],
       "created_at": "2026-08-29T06:50:45Z",
       "updated_at": "2026-08-29T06:50:45Z",
-      "age_days": 119
+      "age_days": 120
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#1",
@@ -405,7 +406,7 @@
       ],
       "created_at": "2026-08-29T06:50:42Z",
       "updated_at": "2026-08-29T06:50:42Z",
-      "age_days": 119
+      "age_days": 120
     }
   ]
 }
