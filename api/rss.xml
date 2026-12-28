@@ -6,8 +6,32 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.xml" rel="self" type="application/rss+xml"/>
     <description>New stars, forks, fork progress, issues and pull requests, checked twice a day.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:14:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:55:49 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>lt125327422 starred Venn-Diagram-Lab</title>
+      <link>https://github.com/lt125327422</link>
+      <guid isPermaLink="false">star:ZoliQua/Venn-Diagram-Lab:lt125327422:2026-12-28T09:07:46Z</guid>
+      <pubDate>Mon, 28 Dec 2026 13:55:49 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;lt125327422 starred Venn-Diagram-Lab&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Venn-Diagram-Lab&quot;&gt;ZoliQua/Venn-Diagram-Lab&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZoliQua opened pull request #45 “M40: wind in the foliage — GPU-bent trees and bushes, autumn leaves” in Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/45</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Saecula-Strategy-Game:45:2026-12-28T05:51:23Z</guid>
+      <pubDate>Mon, 28 Dec 2026 13:55:49 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ZoliQua opened pull request #45 “M40: wind in the foliage — GPU-bent trees and bushes, autumn leaves” in Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZoliQua opened pull request #44 “M39: tracks of movement and work — wakes, dust, snow prints, work particles” in Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/44</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Saecula-Strategy-Game:44:2026-12-28T02:39:31Z</guid>
+      <pubDate>Mon, 28 Dec 2026 13:55:49 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ZoliQua opened pull request #44 “M39: tracks of movement and work — wakes, dust, snow prints, work particles” in Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Venn-Diagram-Venn7-Repo is no longer visible</title>
       <link>https://github.com/ZoliQua/Venn-Diagram-Venn7-Repo</link>

@@ -1,12 +1,44 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-27T21:14:57.912Z",
+  "generated_at": "2026-12-28T13:55:49.507Z",
   "owner": "ZoliQua",
   "counts": {
-    "pull_requests": 6,
+    "pull_requests": 8,
     "issues": 17
   },
   "open_tasks": [
+    {
+      "id": "pr:ZoliQua/Saecula-Strategy-Game#45",
+      "kind": "pull_request",
+      "repo": "ZoliQua/Saecula-Strategy-Game",
+      "number": 45,
+      "title": "M40: wind in the foliage — GPU-bent trees and bushes, autumn leaves",
+      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/45",
+      "author": "ZoliQua",
+      "author_is_owner": true,
+      "draft": false,
+      "head": "ZoliQua:feat/M40-wind",
+      "labels": [],
+      "created_at": "2026-12-28T05:51:23Z",
+      "updated_at": "2026-12-28T05:53:46Z",
+      "age_days": 0
+    },
+    {
+      "id": "pr:ZoliQua/Saecula-Strategy-Game#44",
+      "kind": "pull_request",
+      "repo": "ZoliQua/Saecula-Strategy-Game",
+      "number": 44,
+      "title": "M39: tracks of movement and work — wakes, dust, snow prints, work particles",
+      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/44",
+      "author": "ZoliQua",
+      "author_is_owner": true,
+      "draft": false,
+      "head": "ZoliQua:feat/M39-tracks-work",
+      "labels": [],
+      "created_at": "2026-12-28T02:39:31Z",
+      "updated_at": "2026-12-28T02:41:01Z",
+      "age_days": 0
+    },
     {
       "id": "issue:ZoliQua/Star-Tracker#1",
       "kind": "issue",
@@ -16,13 +48,13 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 2,
+      "comments": 3,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-27T11:37:46Z",
-      "age_days": 0
+      "updated_at": "2026-12-27T21:15:42Z",
+      "age_days": 1
     },
     {
       "id": "pr:ZoliQua/Dental-CAD-Designer#4",
@@ -114,7 +146,7 @@
       "labels": [],
       "created_at": "2026-12-25T04:24:08Z",
       "updated_at": "2026-12-26T21:13:45Z",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "issue:ZoliQua/Praxisterkep#7",
@@ -129,7 +161,7 @@
       "labels": [],
       "created_at": "2026-11-26T12:58:11Z",
       "updated_at": "2026-11-26T15:54:12Z",
-      "age_days": 31
+      "age_days": 32
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#19",
@@ -145,7 +177,7 @@
       "labels": [],
       "created_at": "2026-11-13T23:34:50Z",
       "updated_at": "2026-11-13T23:36:09Z",
-      "age_days": 43
+      "age_days": 44
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#40",
@@ -163,7 +195,7 @@
       ],
       "created_at": "2026-10-24T12:52:16Z",
       "updated_at": "2026-10-29T13:13:52Z",
-      "age_days": 64
+      "age_days": 65
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#39",
@@ -181,7 +213,7 @@
       ],
       "created_at": "2026-10-24T12:52:08Z",
       "updated_at": "2026-10-28T07:37:00Z",
-      "age_days": 64
+      "age_days": 65
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#36",
@@ -198,7 +230,7 @@
       ],
       "created_at": "2026-10-18T23:26:31Z",
       "updated_at": "2026-10-18T23:26:31Z",
-      "age_days": 69
+      "age_days": 70
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#35",
@@ -215,7 +247,7 @@
       ],
       "created_at": "2026-10-18T23:26:30Z",
       "updated_at": "2026-10-18T23:26:30Z",
-      "age_days": 69
+      "age_days": 70
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#34",
@@ -232,7 +264,7 @@
       ],
       "created_at": "2026-10-18T23:26:28Z",
       "updated_at": "2026-10-18T23:26:28Z",
-      "age_days": 69
+      "age_days": 70
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#33",
@@ -249,7 +281,7 @@
       ],
       "created_at": "2026-10-18T23:26:27Z",
       "updated_at": "2026-10-18T23:26:27Z",
-      "age_days": 69
+      "age_days": 70
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#32",
@@ -266,7 +298,7 @@
       ],
       "created_at": "2026-10-18T23:26:25Z",
       "updated_at": "2026-10-18T23:26:25Z",
-      "age_days": 69
+      "age_days": 70
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#31",
@@ -283,7 +315,7 @@
       ],
       "created_at": "2026-10-18T23:26:24Z",
       "updated_at": "2026-10-18T23:26:24Z",
-      "age_days": 69
+      "age_days": 70
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#30",
@@ -300,7 +332,7 @@
       ],
       "created_at": "2026-10-18T23:26:22Z",
       "updated_at": "2026-10-18T23:26:22Z",
-      "age_days": 69
+      "age_days": 70
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#29",
@@ -317,7 +349,7 @@
       ],
       "created_at": "2026-10-18T23:26:21Z",
       "updated_at": "2026-10-18T23:26:21Z",
-      "age_days": 69
+      "age_days": 70
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#10",
@@ -335,7 +367,7 @@
       ],
       "created_at": "2026-08-29T06:50:56Z",
       "updated_at": "2026-08-29T06:50:56Z",
-      "age_days": 120
+      "age_days": 121
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#8",
@@ -352,7 +384,7 @@
       ],
       "created_at": "2026-08-29T06:50:53Z",
       "updated_at": "2026-08-29T10:07:55Z",
-      "age_days": 120
+      "age_days": 121
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#5",
@@ -370,7 +402,7 @@
       ],
       "created_at": "2026-08-29T06:50:49Z",
       "updated_at": "2026-08-29T10:38:38Z",
-      "age_days": 120
+      "age_days": 121
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#3",
@@ -388,7 +420,7 @@
       ],
       "created_at": "2026-08-29T06:50:45Z",
       "updated_at": "2026-08-29T06:50:45Z",
-      "age_days": 120
+      "age_days": 121
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#1",
@@ -406,7 +438,7 @@
       ],
       "created_at": "2026-08-29T06:50:42Z",
       "updated_at": "2026-08-29T06:50:42Z",
-      "age_days": 120
+      "age_days": 121
     }
   ]
 }
