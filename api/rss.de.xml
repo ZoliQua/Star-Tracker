@@ -6,8 +6,32 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.de.xml" rel="self" type="application/rss+xml"/>
     <description>Neue Sterne, Forks, Fork-Fortschritt, Issues und Pull Requests, zweimal täglich geprüft.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:55:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:51:27 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>ZoliQua hat Pull Request #46 „M41: the life of buildings (flags in the wind, scaffolding, forge sparks)“ in Saecula-Strategy-Game eröffnet</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/46</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Saecula-Strategy-Game:46:2026-12-28T23:39:56Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:51:27 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ZoliQua hat Pull Request #46 „M41: the life of buildings (flags in the wind, scaffolding, forge sparks)“ in Saecula-Strategy-Game eröffnet&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pull Request #45 „M40: wind in the foliage — GPU-bent trees and bushes, autumn leaves“ in Saecula-Strategy-Game gemergt</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/45</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Saecula-Strategy-Game:45:2026-12-28T18:31:58Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:51:27 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;Pull Request #45 „M40: wind in the foliage — GPU-bent trees and bushes, autumn leaves“ in Saecula-Strategy-Game gemergt&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pull Request #44 „M39: tracks of movement and work — wakes, dust, snow prints, work particles“ in Saecula-Strategy-Game gemergt</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/44</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Saecula-Strategy-Game:44:2026-12-28T18:31:39Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:51:27 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;Pull Request #44 „M39: tracks of movement and work — wakes, dust, snow prints, work particles“ in Saecula-Strategy-Game gemergt&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>lt125327422 hat Venn-Diagram-Lab einen Stern gegeben</title>
       <link>https://github.com/lt125327422</link>

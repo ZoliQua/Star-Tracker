@@ -6,8 +6,32 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.hu.xml" rel="self" type="application/rss+xml"/>
     <description>Új starok, forkok, fork-fejlesztések, issue-k és PR-ek, naponta kétszer ellenőrizve.</description>
     <language>hu</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:55:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:51:27 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>ZoliQua PR-t nyitott (#46 „M41: the life of buildings (flags in the wind, scaffolding, forge sparks)”): Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/46</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Saecula-Strategy-Game:46:2026-12-28T23:39:56Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:51:27 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ZoliQua PR-t nyitott (#46 „M41: the life of buildings (flags in the wind, scaffolding, forge sparks)”): Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PR merge-elve (#45 „M40: wind in the foliage — GPU-bent trees and bushes, autumn leaves”): Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/45</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Saecula-Strategy-Game:45:2026-12-28T18:31:58Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:51:27 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;PR merge-elve (#45 „M40: wind in the foliage — GPU-bent trees and bushes, autumn leaves”): Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PR merge-elve (#44 „M39: tracks of movement and work — wakes, dust, snow prints, work particles”): Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/44</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Saecula-Strategy-Game:44:2026-12-28T18:31:39Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:51:27 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;PR merge-elve (#44 „M39: tracks of movement and work — wakes, dust, snow prints, work particles”): Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>lt125327422 starolta: Venn-Diagram-Lab</title>
       <link>https://github.com/lt125327422</link>
