@@ -1,7 +1,7 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-29T00:51:27.253Z",
-  "next_check_at": "2026-12-29T05:00:00.000Z",
+  "generated_at": "2026-12-29T13:19:06.477Z",
+  "next_check_at": "2026-12-29T17:00:00.000Z",
   "owner": "ZoliQua",
   "dashboard": "https://zoliqua.github.io/Star-Tracker/",
   "docs": "https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md",
@@ -15,19 +15,19 @@
     "stars": 202,
     "forks": 62,
     "active_forks": 8,
-    "open_issues": 17,
-    "open_pull_requests": 7
+    "open_issues": 18,
+    "open_pull_requests": 6
   },
   "traffic_14d": {
-    "views": 1404,
-    "clones": 12021,
+    "views": 1589,
+    "clones": 14560,
     "repos": [
       {
         "repo": "ZoliQua/React-Advanced-Odontogram",
-        "views_14d": 416,
-        "unique_visitors_14d": 208,
-        "clones_14d": 617,
-        "unique_cloners_14d": 353,
+        "views_14d": 473,
+        "unique_visitors_14d": 237,
+        "clones_14d": 675,
+        "unique_cloners_14d": 392,
         "top_referrers": [
           {
             "referrer": "Google",
@@ -36,18 +36,18 @@
           },
           {
             "referrer": "github.com",
-            "count": 80,
-            "uniques": 44
+            "count": 85,
+            "uniques": 48
           },
           {
             "referrer": "chatgpt.com",
-            "count": 15,
-            "uniques": 7
+            "count": 18,
+            "uniques": 8
           },
           {
             "referrer": "zoliqua.github.io",
-            "count": 3,
-            "uniques": 2
+            "count": 4,
+            "uniques": 3
           },
           {
             "referrer": "Bing",
@@ -58,25 +58,25 @@
       },
       {
         "repo": "ZoliQua/Dental-CAD-Designer",
-        "views_14d": 357,
-        "unique_visitors_14d": 156,
-        "clones_14d": 3743,
-        "unique_cloners_14d": 266,
+        "views_14d": 398,
+        "unique_visitors_14d": 180,
+        "clones_14d": 4910,
+        "unique_cloners_14d": 359,
         "top_referrers": [
           {
             "referrer": "Google",
-            "count": 72,
-            "uniques": 52
+            "count": 78,
+            "uniques": 56
           },
           {
             "referrer": "github.com",
-            "count": 55,
-            "uniques": 33
+            "count": 63,
+            "uniques": 34
           },
           {
             "referrer": "chatgpt.com",
-            "count": 8,
-            "uniques": 6
+            "count": 7,
+            "uniques": 5
           },
           {
             "referrer": "chatglm.cn",
@@ -92,25 +92,25 @@
       },
       {
         "repo": "ZoliQua/Dental-CBCT-Viewer",
-        "views_14d": 333,
-        "unique_visitors_14d": 151,
-        "clones_14d": 547,
-        "unique_cloners_14d": 240,
+        "views_14d": 365,
+        "unique_visitors_14d": 166,
+        "clones_14d": 588,
+        "unique_cloners_14d": 258,
         "top_referrers": [
           {
             "referrer": "Google",
-            "count": 75,
-            "uniques": 56
+            "count": 72,
+            "uniques": 54
           },
           {
             "referrer": "github.com",
-            "count": 52,
-            "uniques": 30
+            "count": 56,
+            "uniques": 31
           },
           {
             "referrer": "chatgpt.com",
-            "count": 11,
-            "uniques": 5
+            "count": 6,
+            "uniques": 3
           },
           {
             "referrer": "zoliqua.github.io",
@@ -126,10 +126,10 @@
       },
       {
         "repo": "ZoliQua/Prehistorik-2-Reboot",
-        "views_14d": 59,
-        "unique_visitors_14d": 23,
-        "clones_14d": 240,
-        "unique_cloners_14d": 118,
+        "views_14d": 62,
+        "unique_visitors_14d": 25,
+        "clones_14d": 269,
+        "unique_cloners_14d": 131,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -138,31 +138,65 @@
           },
           {
             "referrer": "macsourceports.com",
-            "count": 6,
-            "uniques": 6
+            "count": 8,
+            "uniques": 7
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Venn-Diagram-Lab",
+        "views_14d": 38,
+        "unique_visitors_14d": 18,
+        "clones_14d": 55,
+        "unique_cloners_14d": 38,
+        "top_referrers": [
+          {
+            "referrer": "Bing",
+            "count": 4,
+            "uniques": 4
+          },
+          {
+            "referrer": "github.com",
+            "count": 3,
+            "uniques": 3
+          },
+          {
+            "referrer": "Google",
+            "count": 3,
+            "uniques": 2
+          },
+          {
+            "referrer": "zoliqua.github.io",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "referrer": "Baidu",
+            "count": 1,
+            "uniques": 1
           }
         ]
       },
       {
         "repo": "ZoliQua/Star-Tracker",
-        "views_14d": 31,
-        "unique_visitors_14d": 7,
-        "clones_14d": 337,
-        "unique_cloners_14d": 148,
+        "views_14d": 34,
+        "unique_visitors_14d": 8,
+        "clones_14d": 351,
+        "unique_cloners_14d": 158,
         "top_referrers": [
           {
             "referrer": "github.com",
-            "count": 8,
+            "count": 9,
             "uniques": 3
           }
         ]
       },
       {
         "repo": "ZoliQua/Angular-Advanced-Odontogram",
-        "views_14d": 21,
-        "unique_visitors_14d": 17,
-        "clones_14d": 41,
-        "unique_cloners_14d": 33,
+        "views_14d": 23,
+        "unique_visitors_14d": 19,
+        "clones_14d": 42,
+        "unique_cloners_14d": 34,
         "top_referrers": [
           {
             "referrer": "Google",
@@ -190,8 +224,8 @@
         "repo": "ZoliQua/Venn-Diagram-Symmetric-with-Music",
         "views_14d": 21,
         "unique_visitors_14d": 3,
-        "clones_14d": 117,
-        "unique_cloners_14d": 30,
+        "clones_14d": 157,
+        "unique_cloners_14d": 46,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -209,126 +243,27 @@
         "repo": "ZoliQua/R-Odontogram",
         "views_14d": 19,
         "unique_visitors_14d": 15,
-        "clones_14d": 282,
-        "unique_cloners_14d": 112,
+        "clones_14d": 284,
+        "unique_cloners_14d": 114,
         "top_referrers": [
           {
             "referrer": "github.com",
-            "count": 20,
-            "uniques": 13
-          }
-        ]
-      },
-      {
-        "repo": "ZoliQua/Venn-Diagram-Lab",
-        "views_14d": 12,
-        "unique_visitors_14d": 11,
-        "clones_14d": 47,
-        "unique_cloners_14d": 32,
-        "top_referrers": [
-          {
-            "referrer": "Google",
-            "count": 2,
-            "uniques": 2
-          },
-          {
-            "referrer": "github.com",
-            "count": 2,
-            "uniques": 2
-          },
-          {
-            "referrer": "Baidu",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "referrer": "Bing",
-            "count": 1,
-            "uniques": 1
-          }
-        ]
-      },
-      {
-        "repo": "ZoliQua/Saecula-Strategy-Game",
-        "views_14d": 11,
-        "unique_visitors_14d": 6,
-        "clones_14d": 186,
-        "unique_cloners_14d": 100,
-        "top_referrers": [
-          {
-            "referrer": "github.com",
-            "count": 4,
-            "uniques": 1
-          }
-        ]
-      },
-      {
-        "repo": "ZoliQua/Checkers-Game",
-        "views_14d": 10,
-        "unique_visitors_14d": 3,
-        "clones_14d": 127,
-        "unique_cloners_14d": 76,
-        "top_referrers": [
-          {
-            "referrer": "github.com",
-            "count": 8,
-            "uniques": 2
-          }
-        ]
-      },
-      {
-        "repo": "ZoliQua/dentalpin",
-        "views_14d": 9,
-        "unique_visitors_14d": 5,
-        "clones_14d": 1770,
-        "unique_cloners_14d": 129,
-        "top_referrers": [
-          {
-            "referrer": "github.com",
-            "count": 5,
-            "uniques": 4
-          }
-        ]
-      },
-      {
-        "repo": "ZoliQua/Reversi-Game",
-        "views_14d": 9,
-        "unique_visitors_14d": 4,
-        "clones_14d": 100,
-        "unique_cloners_14d": 56,
-        "top_referrers": [
-          {
-            "referrer": "github.com",
-            "count": 7,
-            "uniques": 2
-          }
-        ]
-      },
-      {
-        "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
-        "views_14d": 8,
-        "unique_visitors_14d": 2,
-        "clones_14d": 86,
-        "unique_cloners_14d": 47,
-        "top_referrers": [
-          {
-            "referrer": "github.com",
-            "count": 5,
-            "uniques": 1
+            "count": 18,
+            "uniques": 12
           }
         ]
       },
       {
         "repo": "ZoliQua/Praxisterkep",
-        "views_14d": 7,
-        "unique_visitors_14d": 7,
-        "clones_14d": 118,
-        "unique_cloners_14d": 57,
+        "views_14d": 13,
+        "unique_visitors_14d": 10,
+        "clones_14d": 125,
+        "unique_cloners_14d": 62,
         "top_referrers": [
           {
             "referrer": "github.com",
-            "count": 3,
-            "uniques": 3
+            "count": 5,
+            "uniques": 5
           },
           {
             "referrer": "praxisterkep.hu",
@@ -338,11 +273,114 @@
         ]
       },
       {
+        "repo": "ZoliQua/Saecula-Strategy-Game",
+        "views_14d": 12,
+        "unique_visitors_14d": 7,
+        "clones_14d": 302,
+        "unique_cloners_14d": 138,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 5,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/dentalpin",
+        "views_14d": 11,
+        "unique_visitors_14d": 6,
+        "clones_14d": 2187,
+        "unique_cloners_14d": 177,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 7,
+            "uniques": 4
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Checkers-Game",
+        "views_14d": 10,
+        "unique_visitors_14d": 3,
+        "clones_14d": 128,
+        "unique_cloners_14d": 77,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 8,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Magyar-Valasztas-Modellezo",
+        "views_14d": 10,
+        "unique_visitors_14d": 4,
+        "clones_14d": 89,
+        "unique_cloners_14d": 50,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 5,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/Reversi-Game",
+        "views_14d": 9,
+        "unique_visitors_14d": 4,
+        "clones_14d": 102,
+        "unique_cloners_14d": 58,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 7,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/DentalQuoteCreator",
+        "views_14d": 7,
+        "unique_visitors_14d": 5,
+        "clones_14d": 23,
+        "unique_cloners_14d": 17,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 5,
+            "uniques": 4
+          }
+        ]
+      },
+      {
+        "repo": "ZoliQua/LibreDental",
+        "views_14d": 7,
+        "unique_visitors_14d": 6,
+        "clones_14d": 43,
+        "unique_cloners_14d": 19,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 5,
+            "uniques": 3
+          },
+          {
+            "referrer": "search.brave.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
         "repo": "ZoliQua/Arcade-Game-Center",
         "views_14d": 6,
         "unique_visitors_14d": 6,
-        "clones_14d": 240,
-        "unique_cloners_14d": 98,
+        "clones_14d": 273,
+        "unique_cloners_14d": 104,
         "top_referrers": [
           {
             "referrer": "Google",
@@ -360,32 +398,13 @@
         "repo": "ZoliQua/atomic-war-simulation",
         "views_14d": 5,
         "unique_visitors_14d": 4,
-        "clones_14d": 166,
-        "unique_cloners_14d": 84,
+        "clones_14d": 197,
+        "unique_cloners_14d": 94,
         "top_referrers": [
           {
             "referrer": "github.com",
             "count": 2,
             "uniques": 2
-          }
-        ]
-      },
-      {
-        "repo": "ZoliQua/LibreDental",
-        "views_14d": 5,
-        "unique_visitors_14d": 5,
-        "clones_14d": 42,
-        "unique_cloners_14d": 18,
-        "top_referrers": [
-          {
-            "referrer": "github.com",
-            "count": 3,
-            "uniques": 3
-          },
-          {
-            "referrer": "search.brave.com",
-            "count": 1,
-            "uniques": 1
           }
         ]
       },
@@ -409,16 +428,16 @@
         "repo": "ZoliQua/Solitaire-Game",
         "views_14d": 5,
         "unique_visitors_14d": 2,
-        "clones_14d": 133,
-        "unique_cloners_14d": 69,
+        "clones_14d": 134,
+        "unique_cloners_14d": 70,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Nonogram-Game",
         "views_14d": 4,
         "unique_visitors_14d": 1,
-        "clones_14d": 130,
-        "unique_cloners_14d": 72,
+        "clones_14d": 131,
+        "unique_cloners_14d": 73,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -439,8 +458,8 @@
         "repo": "ZoliQua/Tic-Tac-Toe-Game",
         "views_14d": 4,
         "unique_visitors_14d": 4,
-        "clones_14d": 92,
-        "unique_cloners_14d": 53,
+        "clones_14d": 97,
+        "unique_cloners_14d": 58,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -453,8 +472,8 @@
         "repo": "ZoliQua/cornerstone3D",
         "views_14d": 3,
         "unique_visitors_14d": 2,
-        "clones_14d": 191,
-        "unique_cloners_14d": 78,
+        "clones_14d": 205,
+        "unique_cloners_14d": 86,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -478,25 +497,11 @@
         ]
       },
       {
-        "repo": "ZoliQua/DentalQuoteCreator",
-        "views_14d": 3,
-        "unique_visitors_14d": 3,
-        "clones_14d": 21,
-        "unique_cloners_14d": 15,
-        "top_referrers": [
-          {
-            "referrer": "github.com",
-            "count": 3,
-            "uniques": 3
-          }
-        ]
-      },
-      {
         "repo": "ZoliQua/Ortholog-Finder-Tool",
         "views_14d": 3,
         "unique_visitors_14d": 3,
-        "clones_14d": 13,
-        "unique_cloners_14d": 11,
+        "clones_14d": 16,
+        "unique_cloners_14d": 14,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -523,8 +528,8 @@
         "repo": "ZoliQua/Minesweeper-Game",
         "views_14d": 2,
         "unique_visitors_14d": 2,
-        "clones_14d": 145,
-        "unique_cloners_14d": 69,
+        "clones_14d": 163,
+        "unique_cloners_14d": 78,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -551,8 +556,8 @@
         "repo": "ZoliQua/Pac-Man-Game",
         "views_14d": 2,
         "unique_visitors_14d": 2,
-        "clones_14d": 91,
-        "unique_cloners_14d": 54,
+        "clones_14d": 92,
+        "unique_cloners_14d": 55,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -565,8 +570,8 @@
         "repo": "ZoliQua/rea",
         "views_14d": 2,
         "unique_visitors_14d": 1,
-        "clones_14d": 255,
-        "unique_cloners_14d": 9,
+        "clones_14d": 646,
+        "unique_cloners_14d": 12,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -574,6 +579,14 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "repo": "ZoliQua/Space-Invaders-Game",
+        "views_14d": 2,
+        "unique_visitors_14d": 2,
+        "clones_14d": 143,
+        "unique_cloners_14d": 68,
+        "top_referrers": []
       },
       {
         "repo": "ZoliQua/Venn-Diagram-Venn7-Repo",
@@ -593,8 +606,8 @@
         "repo": "ZoliQua/age-of-power-simulation",
         "views_14d": 2,
         "unique_visitors_14d": 2,
-        "clones_14d": 55,
-        "unique_cloners_14d": 29,
+        "clones_14d": 56,
+        "unique_cloners_14d": 30,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -607,8 +620,8 @@
         "repo": "ZoliQua/dental-scope",
         "views_14d": 2,
         "unique_visitors_14d": 2,
-        "clones_14d": 11,
-        "unique_cloners_14d": 5,
+        "clones_14d": 12,
+        "unique_cloners_14d": 6,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -621,8 +634,8 @@
         "repo": "ZoliQua/2048-Game",
         "views_14d": 1,
         "unique_visitors_14d": 1,
-        "clones_14d": 100,
-        "unique_cloners_14d": 56,
+        "clones_14d": 111,
+        "unique_cloners_14d": 62,
         "top_referrers": []
       },
       {
@@ -661,16 +674,30 @@
         "repo": "ZoliQua/Missile-Defense-Game",
         "views_14d": 1,
         "unique_visitors_14d": 1,
-        "clones_14d": 31,
-        "unique_cloners_14d": 20,
+        "clones_14d": 32,
+        "unique_cloners_14d": 21,
         "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/Nut-Sort-Game",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 164,
+        "unique_cloners_14d": 64,
+        "top_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       },
       {
         "repo": "ZoliQua/Tetris-Game",
         "views_14d": 1,
         "unique_visitors_14d": 1,
-        "clones_14d": 111,
-        "unique_cloners_14d": 61,
+        "clones_14d": 112,
+        "unique_cloners_14d": 62,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -683,16 +710,16 @@
         "repo": "ZoliQua/Texas-Holdem-Game",
         "views_14d": 1,
         "unique_visitors_14d": 1,
-        "clones_14d": 150,
-        "unique_cloners_14d": 74,
+        "clones_14d": 154,
+        "unique_cloners_14d": 78,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Ulti-Game",
         "views_14d": 1,
         "unique_visitors_14d": 1,
-        "clones_14d": 99,
-        "unique_cloners_14d": 57,
+        "clones_14d": 101,
+        "unique_cloners_14d": 59,
         "top_referrers": [
           {
             "referrer": "github.com",
@@ -707,6 +734,14 @@
         "unique_visitors_14d": 1,
         "clones_14d": 11,
         "unique_cloners_14d": 9,
+        "top_referrers": []
+      },
+      {
+        "repo": "ZoliQua/dicom-microscopy-viewer",
+        "views_14d": 1,
+        "unique_visitors_14d": 1,
+        "clones_14d": 9,
+        "unique_cloners_14d": 6,
         "top_referrers": []
       },
       {
@@ -729,24 +764,24 @@
         "repo": "ZoliQua/Breakout-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 126,
-        "unique_cloners_14d": 66,
+        "clones_14d": 128,
+        "unique_cloners_14d": 68,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Connect-Four-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 116,
-        "unique_cloners_14d": 58,
+        "clones_14d": 126,
+        "unique_cloners_14d": 63,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Coursera_GettingAndCleaningData",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 9,
-        "unique_cloners_14d": 6,
+        "clones_14d": 10,
+        "unique_cloners_14d": 7,
         "top_referrers": []
       },
       {
@@ -769,8 +804,8 @@
         "repo": "ZoliQua/Dice-Poker-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 36,
-        "unique_cloners_14d": 24,
+        "clones_14d": 37,
+        "unique_cloners_14d": 25,
         "top_referrers": []
       },
       {
@@ -801,8 +836,8 @@
         "repo": "ZoliQua/Gomoku-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 115,
-        "unique_cloners_14d": 64,
+        "clones_14d": 137,
+        "unique_cloners_14d": 77,
         "top_referrers": []
       },
       {
@@ -825,8 +860,8 @@
         "repo": "ZoliQua/Mahjong-Solitaire-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 133,
-        "unique_cloners_14d": 68,
+        "clones_14d": 140,
+        "unique_cloners_14d": 72,
         "top_referrers": []
       },
       {
@@ -841,8 +876,8 @@
         "repo": "ZoliQua/Mill-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 32,
-        "unique_cloners_14d": 20,
+        "clones_14d": 36,
+        "unique_cloners_14d": 22,
         "top_referrers": []
       },
       {
@@ -851,14 +886,6 @@
         "unique_visitors_14d": 0,
         "clones_14d": 2,
         "unique_cloners_14d": 1,
-        "top_referrers": []
-      },
-      {
-        "repo": "ZoliQua/Nut-Sort-Game",
-        "views_14d": 0,
-        "unique_visitors_14d": 0,
-        "clones_14d": 161,
-        "unique_cloners_14d": 61,
         "top_referrers": []
       },
       {
@@ -897,8 +924,8 @@
         "repo": "ZoliQua/research",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 3,
-        "unique_cloners_14d": 3,
+        "clones_14d": 4,
+        "unique_cloners_14d": 4,
         "top_referrers": []
       },
       {
@@ -913,32 +940,24 @@
         "repo": "ZoliQua/Snake-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 93,
-        "unique_cloners_14d": 52,
+        "clones_14d": 96,
+        "unique_cloners_14d": 55,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Snapszer-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 128,
-        "unique_cloners_14d": 74,
-        "top_referrers": []
-      },
-      {
-        "repo": "ZoliQua/Space-Invaders-Game",
-        "views_14d": 0,
-        "unique_visitors_14d": 0,
-        "clones_14d": 141,
-        "unique_cloners_14d": 66,
+        "clones_14d": 130,
+        "unique_cloners_14d": 76,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Sudoku-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 145,
-        "unique_cloners_14d": 83,
+        "clones_14d": 155,
+        "unique_cloners_14d": 88,
         "top_referrers": []
       },
       {
@@ -953,24 +972,24 @@
         "repo": "ZoliQua/Vue-Advanced-Odontogram-legacy",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 1,
-        "unique_cloners_14d": 1,
+        "clones_14d": 2,
+        "unique_cloners_14d": 2,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Word-Guess-Game",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 121,
-        "unique_cloners_14d": 58,
+        "clones_14d": 126,
+        "unique_cloners_14d": 60,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Z-MarkDowner",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 12,
-        "unique_cloners_14d": 10,
+        "clones_14d": 15,
+        "unique_cloners_14d": 13,
         "top_referrers": []
       },
       {
@@ -985,48 +1004,40 @@
         "repo": "ZoliQua/dental-erp",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 5,
-        "unique_cloners_14d": 3,
+        "clones_14d": 11,
+        "unique_cloners_14d": 8,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/orthanc-explorer-2",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 5,
-        "unique_cloners_14d": 3,
+        "clones_14d": 13,
+        "unique_cloners_14d": 10,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/SlicerDentalSegmentator",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 3,
-        "unique_cloners_14d": 3,
+        "clones_14d": 9,
+        "unique_cloners_14d": 8,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/Viewers",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 11,
-        "unique_cloners_14d": 5,
-        "top_referrers": []
-      },
-      {
-        "repo": "ZoliQua/dicom-microscopy-viewer",
-        "views_14d": 0,
-        "unique_visitors_14d": 0,
-        "clones_14d": 5,
-        "unique_cloners_14d": 3,
+        "clones_14d": 12,
+        "unique_cloners_14d": 6,
         "top_referrers": []
       },
       {
         "repo": "ZoliQua/MediKeep",
         "views_14d": 0,
         "unique_visitors_14d": 0,
-        "clones_14d": 7,
-        "unique_cloners_14d": 3,
+        "clones_14d": 16,
+        "unique_cloners_14d": 11,
         "top_referrers": []
       }
     ]
@@ -1243,40 +1254,51 @@
   },
   "new_since_last_check": [
     {
-      "id": "pr_opened:ZoliQua/Saecula-Strategy-Game:46:2026-12-28T23:39:56Z",
-      "type": "pr_opened",
-      "repo": "ZoliQua/Saecula-Strategy-Game",
-      "at": "2026-12-28T23:39:56Z",
-      "detected_at": "2026-12-29T00:51:27.253Z",
+      "id": "issue_opened:ZoliQua/React-Advanced-Odontogram:48:2026-12-29T10:05:25Z",
+      "type": "issue_opened",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-29T10:05:25Z",
+      "detected_at": "2026-12-29T13:19:06.477Z",
       "actor": "ZoliQua",
-      "title": "M41: the life of buildings (flags in the wind, scaffolding, forge sparks)",
-      "number": 46,
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/46"
+      "title": "Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift",
+      "number": 48,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48"
     },
     {
-      "id": "pr_merged:ZoliQua/Saecula-Strategy-Game:45:2026-12-28T18:31:58Z",
+      "id": "pr_merged:ZoliQua/React-Advanced-Odontogram:42:2026-12-29T10:04:34Z",
       "type": "pr_merged",
-      "repo": "ZoliQua/Saecula-Strategy-Game",
-      "at": "2026-12-28T18:31:58Z",
-      "detected_at": "2026-12-29T00:51:27.253Z",
-      "actor": "ZoliQua",
-      "title": "M40: wind in the foliage — GPU-bent trees and bushes, autumn leaves",
-      "number": 45,
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/45"
-    },
-    {
-      "id": "pr_merged:ZoliQua/Saecula-Strategy-Game:44:2026-12-28T18:31:39Z",
-      "type": "pr_merged",
-      "repo": "ZoliQua/Saecula-Strategy-Game",
-      "at": "2026-12-28T18:31:39Z",
-      "detected_at": "2026-12-29T00:51:27.253Z",
-      "actor": "ZoliQua",
-      "title": "M39: tracks of movement and work — wakes, dust, snow prints, work particles",
-      "number": 44,
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/44"
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-29T10:04:34Z",
+      "detected_at": "2026-12-29T13:19:06.477Z",
+      "actor": "nathanielvarona",
+      "title": "feat(odontogram): add primary dentition view and isolated chart instances",
+      "number": 42,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42"
     }
   ],
   "last_7_days": [
+    {
+      "id": "issue_opened:ZoliQua/React-Advanced-Odontogram:48:2026-12-29T10:05:25Z",
+      "type": "issue_opened",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-29T10:05:25Z",
+      "detected_at": "2026-12-29T13:19:06.477Z",
+      "actor": "ZoliQua",
+      "title": "Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift",
+      "number": 48,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48"
+    },
+    {
+      "id": "pr_merged:ZoliQua/React-Advanced-Odontogram:42:2026-12-29T10:04:34Z",
+      "type": "pr_merged",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-29T10:04:34Z",
+      "detected_at": "2026-12-29T13:19:06.477Z",
+      "actor": "nathanielvarona",
+      "title": "feat(odontogram): add primary dentition view and isolated chart instances",
+      "number": 42,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42"
+    },
     {
       "id": "pr_opened:ZoliQua/Saecula-Strategy-Game:46:2026-12-28T23:39:56Z",
       "type": "pr_opened",
@@ -1650,17 +1672,6 @@
       "title": "Open ZIP archives of DICOM slices, whatever their extension (towards #10)",
       "number": 23,
       "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/23"
-    },
-    {
-      "id": "star:ZoliQua/React-Advanced-Odontogram:behtashadibi-lang:2026-12-22T11:51:31Z",
-      "type": "star",
-      "repo": "ZoliQua/React-Advanced-Odontogram",
-      "at": "2026-12-22T11:51:31Z",
-      "detected_at": "2026-12-22T12:25:38.784Z",
-      "actor": "behtashadibi-lang",
-      "title": null,
-      "number": null,
-      "url": "https://github.com/behtashadibi-lang"
     }
   ],
   "attention": [
@@ -1695,17 +1706,24 @@
       "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/27",
       "title": "Bump vite from 5.4.21 to 8.4.6 in the npm_and_yarn group across 1 directory",
       "since": "2026-12-26T20:54:00Z"
-    },
-    {
-      "reason": "external_pull_request",
-      "task": "pr:ZoliQua/React-Advanced-Odontogram#42",
-      "repo": "ZoliQua/React-Advanced-Odontogram",
-      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42",
-      "title": "feat(odontogram): add primary dentition view and isolated chart instances",
-      "since": "2026-12-25T04:24:08Z"
     }
   ],
   "open_tasks": [
+    {
+      "id": "issue:ZoliQua/React-Advanced-Odontogram#48",
+      "kind": "issue",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "number": 48,
+      "title": "Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift",
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48",
+      "author": "ZoliQua",
+      "author_is_owner": true,
+      "comments": 0,
+      "labels": [],
+      "created_at": "2026-12-29T10:05:25Z",
+      "updated_at": "2026-12-29T10:05:25Z",
+      "age_days": 0
+    },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#46",
       "kind": "pull_request",
@@ -1731,12 +1749,12 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 4,
+      "comments": 5,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-28T13:56:47Z",
+      "updated_at": "2026-12-29T00:52:33Z",
       "age_days": 2
     },
     {
@@ -1816,22 +1834,6 @@
       "age_days": 2
     },
     {
-      "id": "pr:ZoliQua/React-Advanced-Odontogram#42",
-      "kind": "pull_request",
-      "repo": "ZoliQua/React-Advanced-Odontogram",
-      "number": 42,
-      "title": "feat(odontogram): add primary dentition view and isolated chart instances",
-      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42",
-      "author": "nathanielvarona",
-      "author_is_owner": false,
-      "draft": false,
-      "head": "nathanielvarona:primary-dentition-and-isolated-chart-instance",
-      "labels": [],
-      "created_at": "2026-12-25T04:24:08Z",
-      "updated_at": "2026-12-26T21:13:45Z",
-      "age_days": 3
-    },
-    {
       "id": "issue:ZoliQua/Praxisterkep#7",
       "kind": "issue",
       "repo": "ZoliQua/Praxisterkep",
@@ -1844,7 +1846,7 @@
       "labels": [],
       "created_at": "2026-11-26T12:58:11Z",
       "updated_at": "2026-11-26T15:54:12Z",
-      "age_days": 32
+      "age_days": 33
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#19",
@@ -1878,7 +1880,7 @@
       ],
       "created_at": "2026-10-24T12:52:16Z",
       "updated_at": "2026-10-29T13:13:52Z",
-      "age_days": 65
+      "age_days": 66
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#39",
@@ -1896,7 +1898,7 @@
       ],
       "created_at": "2026-10-24T12:52:08Z",
       "updated_at": "2026-10-28T07:37:00Z",
-      "age_days": 65
+      "age_days": 66
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#36",
@@ -2050,7 +2052,7 @@
       ],
       "created_at": "2026-08-29T06:50:56Z",
       "updated_at": "2026-08-29T06:50:56Z",
-      "age_days": 121
+      "age_days": 122
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#8",
@@ -2067,7 +2069,7 @@
       ],
       "created_at": "2026-08-29T06:50:53Z",
       "updated_at": "2026-08-29T10:07:55Z",
-      "age_days": 121
+      "age_days": 122
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#5",
@@ -2085,7 +2087,7 @@
       ],
       "created_at": "2026-08-29T06:50:49Z",
       "updated_at": "2026-08-29T10:38:38Z",
-      "age_days": 121
+      "age_days": 122
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#3",
@@ -2103,7 +2105,7 @@
       ],
       "created_at": "2026-08-29T06:50:45Z",
       "updated_at": "2026-08-29T06:50:45Z",
-      "age_days": 121
+      "age_days": 122
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#1",
@@ -2121,7 +2123,7 @@
       ],
       "created_at": "2026-08-29T06:50:42Z",
       "updated_at": "2026-08-29T06:50:42Z",
-      "age_days": 121
+      "age_days": 122
     }
   ],
   "active_forks": [

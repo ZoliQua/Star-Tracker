@@ -6,8 +6,24 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.de.xml" rel="self" type="application/rss+xml"/>
     <description>Neue Sterne, Forks, Fork-Fortschritt, Issues und Pull Requests, zweimal täglich geprüft.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:51:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:19:06 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>ZoliQua hat Issue #48 „Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift“ in React-Advanced-Odontogram eröffnet</title>
+      <link>https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48</link>
+      <guid isPermaLink="false">issue_opened:ZoliQua/React-Advanced-Odontogram:48:2026-12-29T10:05:25Z</guid>
+      <pubDate>Tue, 29 Dec 2026 13:19:06 GMT</pubDate>
+      <category>issue_opened</category>
+      <description>&lt;p&gt;ZoliQua hat Issue #48 „Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift“ in React-Advanced-Odontogram eröffnet&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pull Request #42 „feat(odontogram): add primary dentition view and isolated chart instances“ in React-Advanced-Odontogram gemergt</title>
+      <link>https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/React-Advanced-Odontogram:42:2026-12-29T10:04:34Z</guid>
+      <pubDate>Tue, 29 Dec 2026 13:19:06 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;Pull Request #42 „feat(odontogram): add primary dentition view and isolated chart instances“ in React-Advanced-Odontogram gemergt&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ZoliQua hat Pull Request #46 „M41: the life of buildings (flags in the wind, scaffolding, forge sparks)“ in Saecula-Strategy-Game eröffnet</title>
       <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/46</link>

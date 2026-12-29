@@ -1,12 +1,27 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-29T00:51:27.253Z",
+  "generated_at": "2026-12-29T13:19:06.477Z",
   "owner": "ZoliQua",
   "counts": {
-    "pull_requests": 7,
-    "issues": 17
+    "pull_requests": 6,
+    "issues": 18
   },
   "open_tasks": [
+    {
+      "id": "issue:ZoliQua/React-Advanced-Odontogram#48",
+      "kind": "issue",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "number": 48,
+      "title": "Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift",
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48",
+      "author": "ZoliQua",
+      "author_is_owner": true,
+      "comments": 0,
+      "labels": [],
+      "created_at": "2026-12-29T10:05:25Z",
+      "updated_at": "2026-12-29T10:05:25Z",
+      "age_days": 0
+    },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#46",
       "kind": "pull_request",
@@ -32,12 +47,12 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 4,
+      "comments": 5,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-28T13:56:47Z",
+      "updated_at": "2026-12-29T00:52:33Z",
       "age_days": 2
     },
     {
@@ -117,22 +132,6 @@
       "age_days": 2
     },
     {
-      "id": "pr:ZoliQua/React-Advanced-Odontogram#42",
-      "kind": "pull_request",
-      "repo": "ZoliQua/React-Advanced-Odontogram",
-      "number": 42,
-      "title": "feat(odontogram): add primary dentition view and isolated chart instances",
-      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42",
-      "author": "nathanielvarona",
-      "author_is_owner": false,
-      "draft": false,
-      "head": "nathanielvarona:primary-dentition-and-isolated-chart-instance",
-      "labels": [],
-      "created_at": "2026-12-25T04:24:08Z",
-      "updated_at": "2026-12-26T21:13:45Z",
-      "age_days": 3
-    },
-    {
       "id": "issue:ZoliQua/Praxisterkep#7",
       "kind": "issue",
       "repo": "ZoliQua/Praxisterkep",
@@ -145,7 +144,7 @@
       "labels": [],
       "created_at": "2026-11-26T12:58:11Z",
       "updated_at": "2026-11-26T15:54:12Z",
-      "age_days": 32
+      "age_days": 33
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#19",
@@ -179,7 +178,7 @@
       ],
       "created_at": "2026-10-24T12:52:16Z",
       "updated_at": "2026-10-29T13:13:52Z",
-      "age_days": 65
+      "age_days": 66
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#39",
@@ -197,7 +196,7 @@
       ],
       "created_at": "2026-10-24T12:52:08Z",
       "updated_at": "2026-10-28T07:37:00Z",
-      "age_days": 65
+      "age_days": 66
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#36",
@@ -351,7 +350,7 @@
       ],
       "created_at": "2026-08-29T06:50:56Z",
       "updated_at": "2026-08-29T06:50:56Z",
-      "age_days": 121
+      "age_days": 122
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#8",
@@ -368,7 +367,7 @@
       ],
       "created_at": "2026-08-29T06:50:53Z",
       "updated_at": "2026-08-29T10:07:55Z",
-      "age_days": 121
+      "age_days": 122
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#5",
@@ -386,7 +385,7 @@
       ],
       "created_at": "2026-08-29T06:50:49Z",
       "updated_at": "2026-08-29T10:38:38Z",
-      "age_days": 121
+      "age_days": 122
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#3",
@@ -404,7 +403,7 @@
       ],
       "created_at": "2026-08-29T06:50:45Z",
       "updated_at": "2026-08-29T06:50:45Z",
-      "age_days": 121
+      "age_days": 122
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#1",
@@ -422,7 +421,7 @@
       ],
       "created_at": "2026-08-29T06:50:42Z",
       "updated_at": "2026-08-29T06:50:42Z",
-      "age_days": 121
+      "age_days": 122
     }
   ]
 }
