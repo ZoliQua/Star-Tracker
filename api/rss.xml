@@ -6,8 +6,16 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.xml" rel="self" type="application/rss+xml"/>
     <description>New stars, forks, fork progress, issues and pull requests, checked twice a day.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:19:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:35:13 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>nathanielvarona opened pull request #49 “fix(odontogram): isolate deferred edits and clean up chart listeners” in React-Advanced-Odontogram</title>
+      <link>https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/React-Advanced-Odontogram:49:2026-12-29T14:37:01Z</guid>
+      <pubDate>Tue, 29 Dec 2026 22:35:13 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;nathanielvarona opened pull request #49 “fix(odontogram): isolate deferred edits and clean up chart listeners” in React-Advanced-Odontogram&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ZoliQua opened issue #48 “Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift” in React-Advanced-Odontogram</title>
       <link>https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48</link>

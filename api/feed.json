@@ -1,7 +1,7 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-29T13:19:06.477Z",
-  "next_check_at": "2026-12-29T17:00:00.000Z",
+  "generated_at": "2026-12-29T22:35:13.032Z",
+  "next_check_at": "2026-12-30T05:00:00.000Z",
   "owner": "ZoliQua",
   "dashboard": "https://zoliqua.github.io/Star-Tracker/",
   "docs": "https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md",
@@ -16,7 +16,7 @@
     "forks": 62,
     "active_forks": 8,
     "open_issues": 18,
-    "open_pull_requests": 6
+    "open_pull_requests": 7
   },
   "traffic_14d": {
     "views": 1589,
@@ -1254,29 +1254,29 @@
   },
   "new_since_last_check": [
     {
-      "id": "issue_opened:ZoliQua/React-Advanced-Odontogram:48:2026-12-29T10:05:25Z",
-      "type": "issue_opened",
+      "id": "pr_opened:ZoliQua/React-Advanced-Odontogram:49:2026-12-29T14:37:01Z",
+      "type": "pr_opened",
       "repo": "ZoliQua/React-Advanced-Odontogram",
-      "at": "2026-12-29T10:05:25Z",
-      "detected_at": "2026-12-29T13:19:06.477Z",
-      "actor": "ZoliQua",
-      "title": "Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift",
-      "number": 48,
-      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48"
-    },
-    {
-      "id": "pr_merged:ZoliQua/React-Advanced-Odontogram:42:2026-12-29T10:04:34Z",
-      "type": "pr_merged",
-      "repo": "ZoliQua/React-Advanced-Odontogram",
-      "at": "2026-12-29T10:04:34Z",
-      "detected_at": "2026-12-29T13:19:06.477Z",
+      "at": "2026-12-29T14:37:01Z",
+      "detected_at": "2026-12-29T22:35:13.032Z",
       "actor": "nathanielvarona",
-      "title": "feat(odontogram): add primary dentition view and isolated chart instances",
-      "number": 42,
-      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42"
+      "title": "fix(odontogram): isolate deferred edits and clean up chart listeners",
+      "number": 49,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49"
     }
   ],
   "last_7_days": [
+    {
+      "id": "pr_opened:ZoliQua/React-Advanced-Odontogram:49:2026-12-29T14:37:01Z",
+      "type": "pr_opened",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-29T14:37:01Z",
+      "detected_at": "2026-12-29T22:35:13.032Z",
+      "actor": "nathanielvarona",
+      "title": "fix(odontogram): isolate deferred edits and clean up chart listeners",
+      "number": 49,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49"
+    },
     {
       "id": "issue_opened:ZoliQua/React-Advanced-Odontogram:48:2026-12-29T10:05:25Z",
       "type": "issue_opened",
@@ -1639,42 +1639,17 @@
       "title": null,
       "number": null,
       "url": "https://github.com/khaledbarham"
-    },
-    {
-      "id": "pr_opened:ZoliQua/Dental-CBCT-Viewer:26:2026-12-22T20:23:38Z",
-      "type": "pr_opened",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "at": "2026-12-22T20:23:38Z",
-      "detected_at": "2026-12-22T21:49:42.564Z",
-      "actor": "ripleyXLR8",
-      "title": "Draw arch: start the panoramic curve over, point by point",
-      "number": 26,
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/26"
-    },
-    {
-      "id": "pr_opened:ZoliQua/Dental-CBCT-Viewer:25:2026-12-22T19:52:12Z",
-      "type": "pr_opened",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "at": "2026-12-22T19:52:12Z",
-      "detected_at": "2026-12-22T21:49:42.564Z",
-      "actor": "ripleyXLR8",
-      "title": "Read the volume's slices directly when sampling it (≈5× faster panoramic)",
-      "number": 25,
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/25"
-    },
-    {
-      "id": "pr_merged:ZoliQua/Dental-CBCT-Viewer:23:2026-12-22T19:37:58Z",
-      "type": "pr_merged",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "at": "2026-12-22T19:37:58Z",
-      "detected_at": "2026-12-22T21:49:42.564Z",
-      "actor": "ripleyXLR8",
-      "title": "Open ZIP archives of DICOM slices, whatever their extension (towards #10)",
-      "number": 23,
-      "url": "https://github.com/ZoliQua/Dental-CBCT-Viewer/pull/23"
     }
   ],
   "attention": [
+    {
+      "reason": "external_pull_request",
+      "task": "pr:ZoliQua/React-Advanced-Odontogram#49",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49",
+      "title": "fix(odontogram): isolate deferred edits and clean up chart listeners",
+      "since": "2026-12-29T14:37:01Z"
+    },
     {
       "reason": "external_pull_request",
       "task": "pr:ZoliQua/Dental-CAD-Designer#4",
@@ -1709,6 +1684,22 @@
     }
   ],
   "open_tasks": [
+    {
+      "id": "pr:ZoliQua/React-Advanced-Odontogram#49",
+      "kind": "pull_request",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "number": 49,
+      "title": "fix(odontogram): isolate deferred edits and clean up chart listeners",
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49",
+      "author": "nathanielvarona",
+      "author_is_owner": false,
+      "draft": false,
+      "head": "nathanielvarona:fix/dentition-followup",
+      "labels": [],
+      "created_at": "2026-12-29T14:37:01Z",
+      "updated_at": "2026-12-29T14:37:06Z",
+      "age_days": 0
+    },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#48",
       "kind": "issue",
@@ -1749,12 +1740,12 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 5,
+      "comments": 6,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-29T00:52:33Z",
+      "updated_at": "2026-12-29T13:20:03Z",
       "age_days": 2
     },
     {
@@ -1774,7 +1765,7 @@
       ],
       "created_at": "2026-12-26T20:58:55Z",
       "updated_at": "2026-12-27T12:07:30Z",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#32",
@@ -1793,7 +1784,7 @@
       ],
       "created_at": "2026-12-26T20:54:10Z",
       "updated_at": "2026-12-26T21:16:36Z",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#29",
@@ -1812,7 +1803,7 @@
       ],
       "created_at": "2026-12-26T20:54:03Z",
       "updated_at": "2026-12-26T21:16:31Z",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#27",
@@ -1831,7 +1822,7 @@
       ],
       "created_at": "2026-12-26T20:54:00Z",
       "updated_at": "2026-12-26T20:54:21Z",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "issue:ZoliQua/Praxisterkep#7",
