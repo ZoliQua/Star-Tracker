@@ -6,8 +6,16 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.de.xml" rel="self" type="application/rss+xml"/>
     <description>Neue Sterne, Forks, Fork-Fortschritt, Issues und Pull Requests, zweimal täglich geprüft.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:34:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:40:52 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Aalwattar hat React-Advanced-Odontogram einen Stern gegeben</title>
+      <link>https://github.com/Aalwattar</link>
+      <guid isPermaLink="false">star:ZoliQua/React-Advanced-Odontogram:Aalwattar:2026-12-30T22:06:46Z</guid>
+      <pubDate>Wed, 30 Dec 2026 22:40:52 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;Aalwattar hat React-Advanced-Odontogram einen Stern gegeben&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>KreateVision hat React-Advanced-Odontogram geforkt</title>
       <link>https://github.com/KreateVision/React-Advanced-Odontogram</link>

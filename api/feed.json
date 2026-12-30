@@ -1,7 +1,7 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-30T12:34:04.049Z",
-  "next_check_at": "2026-12-30T17:00:00.000Z",
+  "generated_at": "2026-12-30T22:40:52.879Z",
+  "next_check_at": "2026-12-31T05:00:00.000Z",
   "owner": "ZoliQua",
   "dashboard": "https://zoliqua.github.io/Star-Tracker/",
   "docs": "https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md",
@@ -12,7 +12,7 @@
   },
   "totals": {
     "repos": 85,
-    "stars": 202,
+    "stars": 203,
     "forks": 63,
     "active_forks": 8,
     "open_issues": 18,
@@ -1241,18 +1241,29 @@
   },
   "new_since_last_check": [
     {
-      "id": "fork:ZoliQua/React-Advanced-Odontogram:KreateVision:2026-12-30T05:53:29Z",
-      "type": "fork",
+      "id": "star:ZoliQua/React-Advanced-Odontogram:Aalwattar:2026-12-30T22:06:46Z",
+      "type": "star",
       "repo": "ZoliQua/React-Advanced-Odontogram",
-      "at": "2026-12-30T05:53:29Z",
-      "detected_at": "2026-12-30T12:34:04.049Z",
-      "actor": "KreateVision",
-      "title": "KreateVision/React-Advanced-Odontogram",
+      "at": "2026-12-30T22:06:46Z",
+      "detected_at": "2026-12-30T22:40:52.879Z",
+      "actor": "Aalwattar",
+      "title": null,
       "number": null,
-      "url": "https://github.com/KreateVision/React-Advanced-Odontogram"
+      "url": "https://github.com/Aalwattar"
     }
   ],
   "last_7_days": [
+    {
+      "id": "star:ZoliQua/React-Advanced-Odontogram:Aalwattar:2026-12-30T22:06:46Z",
+      "type": "star",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-30T22:06:46Z",
+      "detected_at": "2026-12-30T22:40:52.879Z",
+      "actor": "Aalwattar",
+      "title": null,
+      "number": null,
+      "url": "https://github.com/Aalwattar"
+    },
     {
       "id": "fork:ZoliQua/React-Advanced-Odontogram:KreateVision:2026-12-30T05:53:29Z",
       "type": "fork",
@@ -1626,17 +1637,6 @@
       "title": null,
       "number": null,
       "url": "https://github.com/tushardan29-web"
-    },
-    {
-      "id": "star:ZoliQua/Dental-CBCT-Viewer:khaledbarham:2026-12-23T15:57:04Z",
-      "type": "star",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "at": "2026-12-23T15:57:04Z",
-      "detected_at": "2026-12-23T21:49:57.133Z",
-      "actor": "khaledbarham",
-      "title": null,
-      "number": null,
-      "url": "https://github.com/khaledbarham"
     }
   ],
   "attention": [
@@ -1696,7 +1696,7 @@
       "labels": [],
       "created_at": "2026-12-29T14:37:01Z",
       "updated_at": "2026-12-29T14:37:06Z",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#48",
@@ -1738,12 +1738,12 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 7,
+      "comments": 8,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-29T22:36:17Z",
+      "updated_at": "2026-12-30T12:35:02Z",
       "age_days": 3
     },
     {
@@ -1763,7 +1763,7 @@
       ],
       "created_at": "2026-12-26T20:58:55Z",
       "updated_at": "2026-12-27T12:07:30Z",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#32",
@@ -1782,7 +1782,7 @@
       ],
       "created_at": "2026-12-26T20:54:10Z",
       "updated_at": "2026-12-26T21:16:36Z",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#29",
@@ -1801,7 +1801,7 @@
       ],
       "created_at": "2026-12-26T20:54:03Z",
       "updated_at": "2026-12-26T21:16:31Z",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#27",
@@ -1820,7 +1820,7 @@
       ],
       "created_at": "2026-12-26T20:54:00Z",
       "updated_at": "2026-12-26T20:54:21Z",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "issue:ZoliQua/Praxisterkep#7",
@@ -1835,7 +1835,7 @@
       "labels": [],
       "created_at": "2026-11-26T12:58:11Z",
       "updated_at": "2026-11-26T15:54:12Z",
-      "age_days": 33
+      "age_days": 34
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#19",
@@ -1869,7 +1869,7 @@
       ],
       "created_at": "2026-10-24T12:52:16Z",
       "updated_at": "2026-10-29T13:13:52Z",
-      "age_days": 66
+      "age_days": 67
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#39",
@@ -1887,7 +1887,7 @@
       ],
       "created_at": "2026-10-24T12:52:08Z",
       "updated_at": "2026-10-28T07:37:00Z",
-      "age_days": 66
+      "age_days": 67
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#36",
