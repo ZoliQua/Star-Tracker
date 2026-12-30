@@ -6,8 +6,16 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.hu.xml" rel="self" type="application/rss+xml"/>
     <description>Új starok, forkok, fork-fejlesztések, issue-k és PR-ek, naponta kétszer ellenőrizve.</description>
     <language>hu</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:35:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:34:04 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>KreateVision forkolta: React-Advanced-Odontogram</title>
+      <link>https://github.com/KreateVision/React-Advanced-Odontogram</link>
+      <guid isPermaLink="false">fork:ZoliQua/React-Advanced-Odontogram:KreateVision:2026-12-30T05:53:29Z</guid>
+      <pubDate>Wed, 30 Dec 2026 12:34:04 GMT</pubDate>
+      <category>fork</category>
+      <description>&lt;p&gt;KreateVision forkolta: React-Advanced-Odontogram&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>nathanielvarona PR-t nyitott (#49 „fix(odontogram): isolate deferred edits and clean up chart listeners”): React-Advanced-Odontogram</title>
       <link>https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49</link>

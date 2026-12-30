@@ -6,8 +6,16 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.xml" rel="self" type="application/rss+xml"/>
     <description>New stars, forks, fork progress, issues and pull requests, checked twice a day.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:35:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:34:04 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>KreateVision forked React-Advanced-Odontogram</title>
+      <link>https://github.com/KreateVision/React-Advanced-Odontogram</link>
+      <guid isPermaLink="false">fork:ZoliQua/React-Advanced-Odontogram:KreateVision:2026-12-30T05:53:29Z</guid>
+      <pubDate>Wed, 30 Dec 2026 12:34:04 GMT</pubDate>
+      <category>fork</category>
+      <description>&lt;p&gt;KreateVision forked React-Advanced-Odontogram&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>nathanielvarona opened pull request #49 “fix(odontogram): isolate deferred edits and clean up chart listeners” in React-Advanced-Odontogram</title>
       <link>https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49</link>
