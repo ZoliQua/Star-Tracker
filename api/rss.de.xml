@@ -6,8 +6,16 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.de.xml" rel="self" type="application/rss+xml"/>
     <description>Neue Sterne, Forks, Fork-Fortschritt, Issues und Pull Requests, zweimal täglich geprüft.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:40:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:52:59 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>li2005LI hat Dental-CBCT-Viewer einen Stern gegeben</title>
+      <link>https://github.com/li2005LI</link>
+      <guid isPermaLink="false">star:ZoliQua/Dental-CBCT-Viewer:li2005LI:2026-12-31T00:39:06Z</guid>
+      <pubDate>Thu, 31 Dec 2026 12:52:59 GMT</pubDate>
+      <category>star</category>
+      <description>&lt;p&gt;li2005LI hat Dental-CBCT-Viewer einen Stern gegeben&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Dental-CBCT-Viewer&quot;&gt;ZoliQua/Dental-CBCT-Viewer&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Aalwattar hat React-Advanced-Odontogram einen Stern gegeben</title>
       <link>https://github.com/Aalwattar</link>
