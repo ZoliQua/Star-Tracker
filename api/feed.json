@@ -1,7 +1,7 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-31T12:52:59.188Z",
-  "next_check_at": "2026-12-31T17:00:00.000Z",
+  "generated_at": "2026-12-31T22:28:46.834Z",
+  "next_check_at": "2027-01-01T05:00:00.000Z",
   "owner": "ZoliQua",
   "dashboard": "https://zoliqua.github.io/Star-Tracker/",
   "docs": "https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md",
@@ -15,8 +15,8 @@
     "stars": 204,
     "forks": 63,
     "active_forks": 8,
-    "open_issues": 18,
-    "open_pull_requests": 7
+    "open_issues": 17,
+    "open_pull_requests": 6
   },
   "traffic_14d": {
     "views": 1709,
@@ -1246,18 +1246,51 @@
   },
   "new_since_last_check": [
     {
-      "id": "star:ZoliQua/Dental-CBCT-Viewer:li2005LI:2026-12-31T00:39:06Z",
-      "type": "star",
-      "repo": "ZoliQua/Dental-CBCT-Viewer",
-      "at": "2026-12-31T00:39:06Z",
-      "detected_at": "2026-12-31T12:52:59.188Z",
-      "actor": "li2005LI",
-      "title": null,
-      "number": null,
-      "url": "https://github.com/li2005LI"
+      "id": "issue_closed:ZoliQua/React-Advanced-Odontogram:48:2026-12-31T22:28:46.834Z",
+      "type": "issue_closed",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-31T22:28:46.834Z",
+      "detected_at": "2026-12-31T22:28:46.834Z",
+      "actor": "ZoliQua",
+      "title": "Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift",
+      "number": 48,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48"
+    },
+    {
+      "id": "pr_merged:ZoliQua/React-Advanced-Odontogram:49:2026-12-31T13:04:47Z",
+      "type": "pr_merged",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-31T13:04:47Z",
+      "detected_at": "2026-12-31T22:28:46.834Z",
+      "actor": "nathanielvarona",
+      "title": "fix(odontogram): isolate deferred edits and clean up chart listeners",
+      "number": 49,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49"
     }
   ],
   "last_7_days": [
+    {
+      "id": "issue_closed:ZoliQua/React-Advanced-Odontogram:48:2026-12-31T22:28:46.834Z",
+      "type": "issue_closed",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-31T22:28:46.834Z",
+      "detected_at": "2026-12-31T22:28:46.834Z",
+      "actor": "ZoliQua",
+      "title": "Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift",
+      "number": 48,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48"
+    },
+    {
+      "id": "pr_merged:ZoliQua/React-Advanced-Odontogram:49:2026-12-31T13:04:47Z",
+      "type": "pr_merged",
+      "repo": "ZoliQua/React-Advanced-Odontogram",
+      "at": "2026-12-31T13:04:47Z",
+      "detected_at": "2026-12-31T22:28:46.834Z",
+      "actor": "nathanielvarona",
+      "title": "fix(odontogram): isolate deferred edits and clean up chart listeners",
+      "number": 49,
+      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49"
+    },
     {
       "id": "star:ZoliQua/Dental-CBCT-Viewer:li2005LI:2026-12-31T00:39:06Z",
       "type": "star",
@@ -1620,28 +1653,9 @@
       "title": "feat(odontogram): add primary dentition view and isolated chart instances",
       "number": 42,
       "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/42"
-    },
-    {
-      "id": "star:ZoliQua/Angular-Advanced-Odontogram:MiguelVivar:2026-12-24T17:12:15Z",
-      "type": "star",
-      "repo": "ZoliQua/Angular-Advanced-Odontogram",
-      "at": "2026-12-24T17:12:15Z",
-      "detected_at": "2026-12-24T21:50:19.264Z",
-      "actor": "MiguelVivar",
-      "title": null,
-      "number": null,
-      "url": "https://github.com/MiguelVivar"
     }
   ],
   "attention": [
-    {
-      "reason": "external_pull_request",
-      "task": "pr:ZoliQua/React-Advanced-Odontogram#49",
-      "repo": "ZoliQua/React-Advanced-Odontogram",
-      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49",
-      "title": "fix(odontogram): isolate deferred edits and clean up chart listeners",
-      "since": "2026-12-29T14:37:01Z"
-    },
     {
       "reason": "external_pull_request",
       "task": "pr:ZoliQua/Dental-CAD-Designer#4",
@@ -1677,37 +1691,6 @@
   ],
   "open_tasks": [
     {
-      "id": "pr:ZoliQua/React-Advanced-Odontogram#49",
-      "kind": "pull_request",
-      "repo": "ZoliQua/React-Advanced-Odontogram",
-      "number": 49,
-      "title": "fix(odontogram): isolate deferred edits and clean up chart listeners",
-      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49",
-      "author": "nathanielvarona",
-      "author_is_owner": false,
-      "draft": false,
-      "head": "nathanielvarona:fix/dentition-followup",
-      "labels": [],
-      "created_at": "2026-12-29T14:37:01Z",
-      "updated_at": "2026-12-29T14:37:06Z",
-      "age_days": 1
-    },
-    {
-      "id": "issue:ZoliQua/React-Advanced-Odontogram#48",
-      "kind": "issue",
-      "repo": "ZoliQua/React-Advanced-Odontogram",
-      "number": 48,
-      "title": "Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift",
-      "url": "https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48",
-      "author": "ZoliQua",
-      "author_is_owner": true,
-      "comments": 0,
-      "labels": [],
-      "created_at": "2026-12-29T10:05:25Z",
-      "updated_at": "2026-12-29T10:05:25Z",
-      "age_days": 2
-    },
-    {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#46",
       "kind": "pull_request",
       "repo": "ZoliQua/Saecula-Strategy-Game",
@@ -1732,12 +1715,12 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 9,
+      "comments": 10,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-30T22:41:50Z",
+      "updated_at": "2026-12-31T12:54:01Z",
       "age_days": 4
     },
     {
@@ -1757,7 +1740,7 @@
       ],
       "created_at": "2026-12-26T20:58:55Z",
       "updated_at": "2026-12-27T12:07:30Z",
-      "age_days": 4
+      "age_days": 5
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#32",
@@ -1776,7 +1759,7 @@
       ],
       "created_at": "2026-12-26T20:54:10Z",
       "updated_at": "2026-12-26T21:16:36Z",
-      "age_days": 4
+      "age_days": 5
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#29",
@@ -1795,7 +1778,7 @@
       ],
       "created_at": "2026-12-26T20:54:03Z",
       "updated_at": "2026-12-26T21:16:31Z",
-      "age_days": 4
+      "age_days": 5
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#27",
@@ -1814,7 +1797,7 @@
       ],
       "created_at": "2026-12-26T20:54:00Z",
       "updated_at": "2026-12-26T20:54:21Z",
-      "age_days": 4
+      "age_days": 5
     },
     {
       "id": "issue:ZoliQua/Praxisterkep#7",
@@ -1829,7 +1812,7 @@
       "labels": [],
       "created_at": "2026-11-26T12:58:11Z",
       "updated_at": "2026-11-26T15:54:12Z",
-      "age_days": 34
+      "age_days": 35
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#19",

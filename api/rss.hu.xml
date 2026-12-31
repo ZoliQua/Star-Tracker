@@ -6,8 +6,24 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.hu.xml" rel="self" type="application/rss+xml"/>
     <description>Új starok, forkok, fork-fejlesztések, issue-k és PR-ek, naponta kétszer ellenőrizve.</description>
     <language>hu</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:52:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:28:46 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Issue lezárva (#48 „Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift”): React-Advanced-Odontogram</title>
+      <link>https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48</link>
+      <guid isPermaLink="false">issue_closed:ZoliQua/React-Advanced-Odontogram:48:2026-12-31T22:28:46.834Z</guid>
+      <pubDate>Thu, 31 Dec 2026 22:28:46 GMT</pubDate>
+      <category>issue_closed</category>
+      <description>&lt;p&gt;Issue lezárva (#48 „Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift”): React-Advanced-Odontogram&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PR merge-elve (#49 „fix(odontogram): isolate deferred edits and clean up chart listeners”): React-Advanced-Odontogram</title>
+      <link>https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/React-Advanced-Odontogram:49:2026-12-31T13:04:47Z</guid>
+      <pubDate>Thu, 31 Dec 2026 22:28:46 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;PR merge-elve (#49 „fix(odontogram): isolate deferred edits and clean up chart listeners”): React-Advanced-Odontogram&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>li2005LI starolta: Dental-CBCT-Viewer</title>
       <link>https://github.com/li2005LI</link>

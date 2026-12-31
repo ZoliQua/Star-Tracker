@@ -6,8 +6,24 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.de.xml" rel="self" type="application/rss+xml"/>
     <description>Neue Sterne, Forks, Fork-Fortschritt, Issues und Pull Requests, zweimal täglich geprüft.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:52:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:28:46 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>Issue #48 „Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift“ in React-Advanced-Odontogram geschlossen</title>
+      <link>https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48</link>
+      <guid isPermaLink="false">issue_closed:ZoliQua/React-Advanced-Odontogram:48:2026-12-31T22:28:46.834Z</guid>
+      <pubDate>Thu, 31 Dec 2026 22:28:46 GMT</pubDate>
+      <category>issue_closed</category>
+      <description>&lt;p&gt;Issue #48 „Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift“ in React-Advanced-Odontogram geschlossen&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pull Request #49 „fix(odontogram): isolate deferred edits and clean up chart listeners“ in React-Advanced-Odontogram gemergt</title>
+      <link>https://github.com/ZoliQua/React-Advanced-Odontogram/pull/49</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/React-Advanced-Odontogram:49:2026-12-31T13:04:47Z</guid>
+      <pubDate>Thu, 31 Dec 2026 22:28:46 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;Pull Request #49 „fix(odontogram): isolate deferred edits and clean up chart listeners“ in React-Advanced-Odontogram gemergt&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/React-Advanced-Odontogram&quot;&gt;ZoliQua/React-Advanced-Odontogram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>li2005LI hat Dental-CBCT-Viewer einen Stern gegeben</title>
       <link>https://github.com/li2005LI</link>
