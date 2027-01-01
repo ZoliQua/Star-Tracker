@@ -6,8 +6,32 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.xml" rel="self" type="application/rss+xml"/>
     <description>New stars, forks, fork progress, issues and pull requests, checked twice a day.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:28:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:25:18 GMT</lastBuildDate>
     <ttl>720</ttl>
+    <item>
+      <title>ZoliQua opened pull request #48 “feat: M42 visible loads and battlefield remains” in Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/48</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Saecula-Strategy-Game:48:2027-01-01T11:46:34Z</guid>
+      <pubDate>Fri, 01 Jan 2027 13:25:18 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ZoliQua opened pull request #48 “feat: M42 visible loads and battlefield remains” in Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZoliQua opened pull request #47 “fix(perf): count the construction sample in the texture peak” in Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/47</link>
+      <guid isPermaLink="false">pr_opened:ZoliQua/Saecula-Strategy-Game:47:2027-01-01T09:47:00Z</guid>
+      <pubDate>Fri, 01 Jan 2027 13:25:18 GMT</pubDate>
+      <category>pr_opened</category>
+      <description>&lt;p&gt;ZoliQua opened pull request #47 “fix(perf): count the construction sample in the texture peak” in Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pull request #46 “M41: the life of buildings (flags in the wind, scaffolding, forge sparks)” merged in Saecula-Strategy-Game</title>
+      <link>https://github.com/ZoliQua/Saecula-Strategy-Game/pull/46</link>
+      <guid isPermaLink="false">pr_merged:ZoliQua/Saecula-Strategy-Game:46:2027-01-01T09:28:20Z</guid>
+      <pubDate>Fri, 01 Jan 2027 13:25:18 GMT</pubDate>
+      <category>pr_merged</category>
+      <description>&lt;p&gt;Pull request #46 “M41: the life of buildings (flags in the wind, scaffolding, forge sparks)” merged in Saecula-Strategy-Game&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/ZoliQua/Saecula-Strategy-Game&quot;&gt;ZoliQua/Saecula-Strategy-Game&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Issue #48 “Dentition view follow-up: deferred gate write crosses the instance boundary, stale capture listeners, README drift” closed in React-Advanced-Odontogram</title>
       <link>https://github.com/ZoliQua/React-Advanced-Odontogram/issues/48</link>

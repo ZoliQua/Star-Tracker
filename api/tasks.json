@@ -1,27 +1,43 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2026-12-31T22:28:46.834Z",
+  "generated_at": "2027-01-01T13:25:18.143Z",
   "owner": "ZoliQua",
   "counts": {
-    "pull_requests": 6,
+    "pull_requests": 7,
     "issues": 17
   },
   "open_tasks": [
     {
-      "id": "pr:ZoliQua/Saecula-Strategy-Game#46",
+      "id": "pr:ZoliQua/Saecula-Strategy-Game#48",
       "kind": "pull_request",
       "repo": "ZoliQua/Saecula-Strategy-Game",
-      "number": 46,
-      "title": "M41: the life of buildings (flags in the wind, scaffolding, forge sparks)",
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/46",
+      "number": 48,
+      "title": "feat: M42 visible loads and battlefield remains",
+      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/48",
       "author": "ZoliQua",
       "author_is_owner": true,
       "draft": false,
-      "head": "ZoliQua:feat/M41-building-life",
+      "head": "ZoliQua:feat/M42-loads-remains",
       "labels": [],
-      "created_at": "2026-12-28T23:39:56Z",
-      "updated_at": "2026-12-28T23:42:03Z",
-      "age_days": 2
+      "created_at": "2027-01-01T11:46:34Z",
+      "updated_at": "2027-01-01T11:48:10Z",
+      "age_days": 0
+    },
+    {
+      "id": "pr:ZoliQua/Saecula-Strategy-Game#47",
+      "kind": "pull_request",
+      "repo": "ZoliQua/Saecula-Strategy-Game",
+      "number": 47,
+      "title": "fix(perf): count the construction sample in the texture peak",
+      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/47",
+      "author": "ZoliQua",
+      "author_is_owner": true,
+      "draft": false,
+      "head": "ZoliQua:fix/texmem-construction-peak",
+      "labels": [],
+      "created_at": "2027-01-01T09:47:00Z",
+      "updated_at": "2027-01-01T09:47:46Z",
+      "age_days": 0
     },
     {
       "id": "issue:ZoliQua/Star-Tracker#1",
@@ -32,13 +48,13 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 10,
+      "comments": 11,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-31T12:54:01Z",
-      "age_days": 4
+      "updated_at": "2026-12-31T22:29:48Z",
+      "age_days": 5
     },
     {
       "id": "pr:ZoliQua/Dental-CAD-Designer#4",
@@ -129,7 +145,7 @@
       "labels": [],
       "created_at": "2026-11-26T12:58:11Z",
       "updated_at": "2026-11-26T15:54:12Z",
-      "age_days": 35
+      "age_days": 36
     },
     {
       "id": "pr:ZoliQua/Saecula-Strategy-Game#19",
@@ -145,7 +161,7 @@
       "labels": [],
       "created_at": "2026-11-13T23:34:50Z",
       "updated_at": "2026-11-13T23:36:09Z",
-      "age_days": 47
+      "age_days": 48
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#40",
@@ -163,7 +179,7 @@
       ],
       "created_at": "2026-10-24T12:52:16Z",
       "updated_at": "2026-10-29T13:13:52Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#39",
@@ -181,7 +197,7 @@
       ],
       "created_at": "2026-10-24T12:52:08Z",
       "updated_at": "2026-10-28T07:37:00Z",
-      "age_days": 68
+      "age_days": 69
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#36",
@@ -198,7 +214,7 @@
       ],
       "created_at": "2026-10-18T23:26:31Z",
       "updated_at": "2026-10-18T23:26:31Z",
-      "age_days": 73
+      "age_days": 74
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#35",
@@ -215,7 +231,7 @@
       ],
       "created_at": "2026-10-18T23:26:30Z",
       "updated_at": "2026-10-18T23:26:30Z",
-      "age_days": 73
+      "age_days": 74
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#34",
@@ -232,7 +248,7 @@
       ],
       "created_at": "2026-10-18T23:26:28Z",
       "updated_at": "2026-10-18T23:26:28Z",
-      "age_days": 73
+      "age_days": 74
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#33",
@@ -249,7 +265,7 @@
       ],
       "created_at": "2026-10-18T23:26:27Z",
       "updated_at": "2026-10-18T23:26:27Z",
-      "age_days": 73
+      "age_days": 74
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#32",
@@ -266,7 +282,7 @@
       ],
       "created_at": "2026-10-18T23:26:25Z",
       "updated_at": "2026-10-18T23:26:25Z",
-      "age_days": 73
+      "age_days": 74
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#31",
@@ -283,7 +299,7 @@
       ],
       "created_at": "2026-10-18T23:26:24Z",
       "updated_at": "2026-10-18T23:26:24Z",
-      "age_days": 73
+      "age_days": 74
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#30",
@@ -300,7 +316,7 @@
       ],
       "created_at": "2026-10-18T23:26:22Z",
       "updated_at": "2026-10-18T23:26:22Z",
-      "age_days": 73
+      "age_days": 74
     },
     {
       "id": "issue:ZoliQua/React-Advanced-Odontogram#29",
@@ -317,7 +333,7 @@
       ],
       "created_at": "2026-10-18T23:26:21Z",
       "updated_at": "2026-10-18T23:26:21Z",
-      "age_days": 73
+      "age_days": 74
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#10",
@@ -335,7 +351,7 @@
       ],
       "created_at": "2026-08-29T06:50:56Z",
       "updated_at": "2026-08-29T06:50:56Z",
-      "age_days": 124
+      "age_days": 125
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#8",
@@ -352,7 +368,7 @@
       ],
       "created_at": "2026-08-29T06:50:53Z",
       "updated_at": "2026-08-29T10:07:55Z",
-      "age_days": 124
+      "age_days": 125
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#5",
@@ -370,7 +386,7 @@
       ],
       "created_at": "2026-08-29T06:50:49Z",
       "updated_at": "2026-08-29T10:38:38Z",
-      "age_days": 124
+      "age_days": 125
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#3",
@@ -388,7 +404,7 @@
       ],
       "created_at": "2026-08-29T06:50:45Z",
       "updated_at": "2026-08-29T06:50:45Z",
-      "age_days": 124
+      "age_days": 125
     },
     {
       "id": "issue:ZoliQua/Dental-CBCT-Viewer#1",
@@ -406,7 +422,7 @@
       ],
       "created_at": "2026-08-29T06:50:42Z",
       "updated_at": "2026-08-29T06:50:42Z",
-      "age_days": 124
+      "age_days": 125
     }
   ]
 }
