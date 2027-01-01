@@ -1,7 +1,7 @@
 {
   "schema": "star-tracker.feed/v1",
-  "generated_at": "2027-01-01T13:25:18.143Z",
-  "next_check_at": "2027-01-01T17:00:00.000Z",
+  "generated_at": "2027-01-01T22:32:43.259Z",
+  "next_check_at": "2027-01-02T05:00:00.000Z",
   "owner": "ZoliQua",
   "dashboard": "https://zoliqua.github.io/Star-Tracker/",
   "docs": "https://github.com/ZoliQua/Star-Tracker/blob/main/docs/feed-schema.md",
@@ -1249,41 +1249,7 @@
       }
     ]
   },
-  "new_since_last_check": [
-    {
-      "id": "pr_opened:ZoliQua/Saecula-Strategy-Game:48:2027-01-01T11:46:34Z",
-      "type": "pr_opened",
-      "repo": "ZoliQua/Saecula-Strategy-Game",
-      "at": "2027-01-01T11:46:34Z",
-      "detected_at": "2027-01-01T13:25:18.143Z",
-      "actor": "ZoliQua",
-      "title": "feat: M42 visible loads and battlefield remains",
-      "number": 48,
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/48"
-    },
-    {
-      "id": "pr_opened:ZoliQua/Saecula-Strategy-Game:47:2027-01-01T09:47:00Z",
-      "type": "pr_opened",
-      "repo": "ZoliQua/Saecula-Strategy-Game",
-      "at": "2027-01-01T09:47:00Z",
-      "detected_at": "2027-01-01T13:25:18.143Z",
-      "actor": "ZoliQua",
-      "title": "fix(perf): count the construction sample in the texture peak",
-      "number": 47,
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/47"
-    },
-    {
-      "id": "pr_merged:ZoliQua/Saecula-Strategy-Game:46:2027-01-01T09:28:20Z",
-      "type": "pr_merged",
-      "repo": "ZoliQua/Saecula-Strategy-Game",
-      "at": "2027-01-01T09:28:20Z",
-      "detected_at": "2027-01-01T13:25:18.143Z",
-      "actor": "ZoliQua",
-      "title": "M41: the life of buildings (flags in the wind, scaffolding, forge sparks)",
-      "number": 46,
-      "url": "https://github.com/ZoliQua/Saecula-Strategy-Game/pull/46"
-    }
-  ],
+  "new_since_last_check": [],
   "last_7_days": [
     {
       "id": "pr_opened:ZoliQua/Saecula-Strategy-Game:48:2027-01-01T11:46:34Z",
@@ -1669,17 +1635,6 @@
       "title": "bajnait8-dot/Dental-CBCT-Viewer",
       "number": null,
       "url": "https://github.com/bajnait8-dot/Dental-CBCT-Viewer"
-    },
-    {
-      "id": "star:ZoliQua/Dental-CAD-Designer:gribiahmed1-sudo:2026-12-25T21:43:18Z",
-      "type": "star",
-      "repo": "ZoliQua/Dental-CAD-Designer",
-      "at": "2026-12-25T21:43:18Z",
-      "detected_at": "2026-12-25T21:50:06.361Z",
-      "actor": "gribiahmed1-sudo",
-      "title": null,
-      "number": null,
-      "url": "https://github.com/gribiahmed1-sudo"
     }
   ],
   "attention": [
@@ -1758,12 +1713,12 @@
       "url": "https://github.com/ZoliQua/Star-Tracker/issues/1",
       "author": "github-actions[bot]",
       "author_is_owner": false,
-      "comments": 11,
+      "comments": 12,
       "labels": [
         "star-tracker-digest"
       ],
       "created_at": "2026-12-26T23:20:10Z",
-      "updated_at": "2026-12-31T22:29:48Z",
+      "updated_at": "2027-01-01T13:26:22Z",
       "age_days": 5
     },
     {
@@ -1783,7 +1738,7 @@
       ],
       "created_at": "2026-12-26T20:58:55Z",
       "updated_at": "2026-12-27T12:07:30Z",
-      "age_days": 5
+      "age_days": 6
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#32",
@@ -1802,7 +1757,7 @@
       ],
       "created_at": "2026-12-26T20:54:10Z",
       "updated_at": "2026-12-26T21:16:36Z",
-      "age_days": 5
+      "age_days": 6
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#29",
@@ -1821,7 +1776,7 @@
       ],
       "created_at": "2026-12-26T20:54:03Z",
       "updated_at": "2026-12-26T21:16:31Z",
-      "age_days": 5
+      "age_days": 6
     },
     {
       "id": "pr:ZoliQua/Dental-CBCT-Viewer#27",
@@ -1840,7 +1795,7 @@
       ],
       "created_at": "2026-12-26T20:54:00Z",
       "updated_at": "2026-12-26T20:54:21Z",
-      "age_days": 5
+      "age_days": 6
     },
     {
       "id": "issue:ZoliQua/Praxisterkep#7",
