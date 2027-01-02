@@ -6,7 +6,7 @@
     <atom:link href="https://zoliqua.github.io/Star-Tracker/api/rss.hu.xml" rel="self" type="application/rss+xml"/>
     <description>Új starok, forkok, fork-fejlesztések, issue-k és PR-ek, naponta kétszer ellenőrizve.</description>
     <language>hu</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:32:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:58:16 GMT</lastBuildDate>
     <ttl>720</ttl>
     <item>
       <title>ZoliQua PR-t nyitott (#48 „feat: M42 visible loads and battlefield remains”): Saecula-Strategy-Game</title>
